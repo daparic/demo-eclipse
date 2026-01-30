@@ -1,0 +1,2827 @@
+
+=== Parasoft C/C++test - Code Coverage Report ===
+
+> /home/dx/src/demo-eclipse/BaseDisplay.cpp:8:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    True     True    |   A
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:100:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:106:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:128:22
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:133:14
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    True    |   A B
+    False True     False   |   - B
+    True  False    False   |   A -
+  Additional 3 combination(s) possible.
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:138:14
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    False   |   - B
+    False True     True    |   A B
+    True  Any      False   |   A -
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:150:20
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:152:13
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:159:20
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:160:13
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:161:13
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:168:20
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:169:13
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:170:13
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:203:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:215:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:230:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:244:14
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:266:14
+  MCDC=0% 0/3
+  Condition A: Not Covered
+  Condition B: Not Covered
+  Condition C: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B     C        Outcome
+    --    --    --       --      |   - - - -
+  Missing condition values:
+    A     B     C        Outcome
+    False False Any      False   |   A - B -
+    False True  False    False   |   - A - C
+    False True  True     True    |   - - B C
+    True  Any   Any      True    |   A A - -
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:273:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:278:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:283:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:288:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:443:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:499:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1577:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1597:27
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1606:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1609:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1610:64
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1612:55
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1614:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1615:53
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1617:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/stl_bvector.h:1618:73
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4167:24
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4168:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4170:18
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4171:41
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4194:24
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4195:34
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4197:18
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4198:41
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4218:24
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4220:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4222:18
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/basic_string.h:4223:41
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/decide.cpp:3:9
+  MCDC=0% 0/3
+  Condition A: Not Covered
+  Condition B: Not Covered
+  Condition C: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B     C        Outcome
+    --    --    --       --      |   - - - -
+  Missing condition values:
+    A     B     C        Outcome
+    False Any   Any      False   |   A A - -
+    True  False False    False   |   - - B C
+    True  False True     True    |   A - - C
+    True  True  Any      True    |   - A B -
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:607:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:634:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:644:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:646:16
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:652:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:677:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:683:49
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/hashtable_policy.h:685:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/exception_ptr.h:163:16
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/exception_ptr.h:174:16
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/exception_ptr.h:179:16
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/exception_ptr.h:199:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/exception_ptr.h:207:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/ATM.cpp:13:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    False    True    |   A
+  Missing condition values:
+    A        Outcome
+    True     False   |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/ATM.cpp:21:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:270:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:460:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:578:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:603:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:605:23
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:606:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_classes.h:607:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h:29:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h:34:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h:36:16
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/main.cpp:27:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/main.cpp:46:17
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/main.cpp:64:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/main.cpp:76:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/main.cpp:84:9
+  MCDC=0% 0/3
+  Condition A: Not Covered
+  Condition B: Not Covered
+  Condition C: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B     C        Outcome
+    --    --    --       --      |   - - - -
+  Missing condition values:
+    A     B     C        Outcome
+    False Any   Any      False   |   A A - -
+    True  False False    False   |   - - B C
+    True  False True     True    |   A - - C
+    True  True  Any      True    |   - A B -
+  ==========================================================
+> /usr/include/c++/13/ext/atomicity.h:52:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/atomicity.h:98:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/atomicity.h:108:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/cyclone.h:23:13
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    False   |   A B
+    False True     True    |   - B
+    True  Any      True    |   A -
+  ==========================================================
+> /home/dx/src/demo-eclipse/cyclone.h:26:13
+  MCDC=0% 0/4
+  Condition A: Not Covered
+  Condition B: Not Covered
+  Condition C: Not Covered
+  Condition D: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B     C     D        Outcome
+    --    --    --    --       --      |   - - - -
+  Missing condition values:
+    A     B     C     D        Outcome
+    False False Any   Any      False   |   A B - -
+    False True  False Any      False   |   - - C -
+    False True  True  False    False   |   - - - D
+    False True  True  True     True    |   - B C D
+    True  Any   True  True     True    |   A - - -
+  Additional 3 combination(s) possible.
+  ==========================================================
+> /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-04.cpp:10:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/dbutil.cpp:8:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/dbutil.cpp:12:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio2.h:249:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio2.h:252:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio2.h:255:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdlib.h:41:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdlib.h:88:7
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:147:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:149:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:158:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:160:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:202:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:204:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:213:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:215:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:280:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:282:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:292:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/ext/concurrence.h:302:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:228:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:234:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:289:16
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:290:16
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:291:16
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:301:16
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:302:16
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/c++/13/bits/atomic_base.h:303:16
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/c++/13/system_error:161:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:172:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:176:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:282:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:326:12
+  MCDC=0% 0/3
+  Condition A: Not Covered
+  Condition B: Not Covered
+  Condition C: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B     C        Outcome
+    --    --    --       --      |   - - - -
+  Missing condition values:
+    A     B     C        Outcome
+    False False Any      False   |   A - B -
+    False True  False    False   |   - A - C
+    False True  True     True    |   - - B C
+    True  Any   Any      True    |   A A - -
+  ==========================================================
+> /usr/include/c++/13/system_error:415:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:451:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/c++/13/system_error:467:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    False   |   A B
+    False True     True    |   - B
+    True  Any      True    |   A -
+  ==========================================================
+> /usr/include/c++/13/system_error:483:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/c++/13/system_error:510:12
+  MCDC=0% 0/3
+  Condition A: Not Covered
+  Condition B: Not Covered
+  Condition C: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B     C        Outcome
+    --    --    --       --      |   - - - -
+  Missing condition values:
+    A     B     C        Outcome
+    False False Any      False   |   A - B -
+    False True  False    False   |   - A - C
+    False True  True     True    |   - - B C
+    True  Any   Any      True    |   A A - -
+  ==========================================================
+> /usr/include/c++/13/system_error:519:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    False   |   A B
+    False True     True    |   - B
+    True  Any      True    |   A -
+  ==========================================================
+> /usr/include/c++/13/system_error:526:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:531:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:536:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/system_error:542:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:104:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:115:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:177:9
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    False   |   A B
+    False True     True    |   - B
+    True  Any      True    |   A -
+  ==========================================================
+> /usr/include/c++/13/typeinfo:178:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:187:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:195:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:196:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:198:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/typeinfo:206:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:63:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:72:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:99:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:109:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:119:7
+  MCDC=0% 0/1
+  Condition A: Not Covered   (not coverable)
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --
+  Missing condition values:
+    A        Outcome
+    --       --
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:132:7
+  MCDC=0% 0/1
+  Condition A: Not Covered   (not coverable)
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --
+  Missing condition values:
+    A        Outcome
+    --       --
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:148:7
+  MCDC=0% 0/1
+  Condition A: Not Covered   (not coverable)
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --
+  Missing condition values:
+    A        Outcome
+    --       --
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:167:7
+  MCDC=0% 0/1
+  Condition A: Not Covered   (not coverable)
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --
+  Missing condition values:
+    A        Outcome
+    --       --
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h:246:7
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /usr/include/c++/13/bits/std_function.h:243:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    False    False   |   A
+  Missing condition values:
+    A        Outcome
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/std_function.h:244:2
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/std_function.h:247:36
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:417:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:429:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    False    False   |   A
+  Missing condition values:
+    A        Outcome
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:441:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:548:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:560:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:572:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:820:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:833:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:846:23
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:949:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:962:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/char_traits.h:975:23
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/pthread.h:578:37
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/pthread.h:1342:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:44:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:50:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:59:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    True    |   A B
+    True  True     False   |   - B
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h:69:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-50.cpp:8:21
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-50.cpp:12:37
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/functional_hash.h:125:143
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/functional_hash.h:246:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/functional_hash.h:258:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:699:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:732:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:739:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:748:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:757:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:768:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h:778:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/memory_resource.h:86:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/memory_resource.h:102:12
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    --    --       --      |   - -
+  Missing condition values:
+    A     B        Outcome
+    False False    False   |   A B
+    False True     True    |   - B
+    True  Any      True    |   A -
+  ==========================================================
+> /usr/include/c++/13/bits/memory_resource.h:108:12
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:58:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:58:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:68:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:68:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:75:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:75:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:93:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:93:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:103:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:103:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:110:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:110:29
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:130:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/x86_64-linux-gnu/bits/stdio.h:137:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/align.h:64:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/align.h:69:7
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/wchar.h:356:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:246:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:258:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:275:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:280:14
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:295:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:298:15
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:309:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:337:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:350:8
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:359:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/shared_ptr_base.h:374:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:882:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:909:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:911:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:911:27
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:915:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:941:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:944:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:975:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:975:23
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:977:10
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:977:27
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:981:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    True    |   A
+    True     False   |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:1117:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:1117:23
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:1171:6
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/locale_facets.h:1171:23
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/nested_exception.h:78:11
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/ios_base.h:588:13
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/ios_base.h:854:24
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /usr/include/c++/13/bits/ios_base.h:875:24
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    --       --      |   -
+  Missing condition values:
+    A        Outcome
+    False    False   |   A
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/Bank.cpp:18:9
+  MCDC=0% 0/1
+  Condition A: Not Covered
+  ==========================================================
+  Tested condition values:
+    A        Outcome
+    False    False   |   A
+  Missing condition values:
+    A        Outcome
+    True     True    |   A
+  ==========================================================
+> /home/dx/src/demo-eclipse/Bank.cpp:22:9
+  MCDC=0% 0/2
+  Condition A: Not Covered
+  Condition B: Not Covered
+  ==========================================================
+  Tested condition values:
+    A     B        Outcome
+    False Any      False   |   A -
+  Missing condition values:
+    A     B        Outcome
+    True  False    False   |   - B
+    True  True     True    |   A B
+  ==========================================================

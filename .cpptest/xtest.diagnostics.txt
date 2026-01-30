@@ -1,4 +1,4 @@
-Diagnostics file initialized on Fri Jan 30 20:14:06 PST 2026
+Diagnostics file initialized on Fri Jan 30 20:54:57 PST 2026
 
 ================================================================================================
 SERVICE: com.parasoft.xtest.lic.client.internal.service.LicenseService@77b14724
@@ -70,7 +70,7 @@ License requirements statuses:
 
 
 ================================================================================================
-SERVICE: com.parasoft.xtest.common.telemetry.TelemetryReporter@6e1bb020
+SERVICE: com.parasoft.xtest.common.telemetry.TelemetryReporter@799defdb
 CONTEXT: com.parasoft.cpptest.coverage.common.services.ServiceContextWithConsole@5d9b7a8a
 LICENSE ENABLED: 
 ================================================================================================
@@ -93,13 +93,13 @@ Services provider profiler (COUNT > 1):
 | getService(IProfilerStatisticsService) | 3     | 0.0       |
 | getService(IProfilerService)           | 3     | 0.0       |
 | getService(ITelemetryReporter$Factory) | 2     | 0.0       |
-| getService(IApplication)               | 48    | 0.002     |
-| getService(ILicenseService)            | 4     | 0.024     |
-| getService(ISystemService)             | 3     | 0.039     |
-| getServices(IPreferences)              | 3     | 0.067     |
-| getService(ITelemetryReporter)         | 3     | 0.306     |
+| getService(IApplication)               | 48    | 0.001     |
+| getService(ILicenseService)            | 4     | 0.049     |
+| getService(ISystemService)             | 3     | 0.082     |
+| getServices(IPreferences)              | 3     | 0.086     |
+| getService(ITelemetryReporter)         | 3     | 0.479     |
 + -------------------------------------- + ----- + --------- +
-TOTAL: 0.438
+TOTAL: 0.697
 ================================================================================================
 SERVICES INSTANCES COUNT
 ================================================================================================
@@ -129,26 +129,30 @@ License Profiler
 + ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
 | NAME                                                         | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
 + ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
-| LicenseModule.initializeModule                               | 1     | 0.203     | 0.203   | 0.203   | 0.203   |
-| IntLicManager.getState[C++Test]                              | 38    | 0.181     | 0.0     | 0.09    | 0.004   |
-| LicenseService.isEnabled[Main]                               | 2     | 0.176     | 0.084   | 0.092   | 0.088   |
-| IntLicManager.activateLicense                                | 1     | 0.091     | 0.091   | 0.091   | 0.091   |
-| IntLicManager.WAIT[main]                                     | 1     | 0.087     | 0.087   | 0.087   | 0.087   |
-| IntLicManager.WAIT[ServiceDiagnosticCollector Thread]        | 1     | 0.082     | 0.082   | 0.082   | 0.082   |
-| IntLicManager.activateFinished                               | 1     | 0.01      | 0.01    | 0.01    | 0.01    |
-| IntLicManager.checkFinished                                  | 1     | 0.007     | 0.007   | 0.007   | 0.007   |
-| LicenseService.isEnabled[Flow-Analysis]                      | 1     | 0.002     | 0.002   | 0.002   | 0.002   |
-| LicenseService.isEnabled[Mass-Creation]                      | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
-| LicenseService.isEnabled[Automation]                         | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
-| LicenseService.isEnabled[API-Test-Creation]                  | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseModule.initializeModule                               | 1     | 0.401     | 0.401   | 0.401   | 0.401   |
+| IntLicManager.getState[C++Test]                              | 38    | 0.251     | 0.0     | 0.112   | 0.006   |
+| LicenseService.isEnabled[Main]                               | 2     | 0.22      | 0.106   | 0.114   | 0.11    |
+| IntLicManager.activateLicense                                | 1     | 0.114     | 0.114   | 0.114   | 0.114   |
+| IntLicManager.WAIT[main]                                     | 1     | 0.108     | 0.108   | 0.108   | 0.108   |
+| IntLicManager.WAIT[ServiceDiagnosticCollector Thread]        | 1     | 0.105     | 0.105   | 0.105   | 0.105   |
+| IntLicManager.activateFinished                               | 1     | 0.032     | 0.032   | 0.032   | 0.032   |
+| IntLicManager.checkFinished                                  | 1     | 0.024     | 0.024   | 0.024   | 0.024   |
+| LicenseService.isEnabled[Email-Reports]                      | 1     | 0.014     | 0.014   | 0.014   | 0.014   |
+| LicenseService.isEnabled[Coding-Standards]                   | 1     | 0.005     | 0.005   | 0.005   | 0.005   |
+| LicenseService.isEnabled[Flow-Analysis]                      | 1     | 0.004     | 0.004   | 0.004   | 0.004   |
+| LicenseService.isEnabled[Self-Healing]                       | 1     | 0.003     | 0.003   | 0.003   | 0.003   |
+| LicenseService.isEnabled[Change-Based-Testing]               | 1     | 0.002     | 0.002   | 0.002   | 0.002   |
 | LicenseService.isEnabled[CT-Extended-Coverage]               | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Security]                           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Command-Line-Execution]             | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Team-Share-Edit]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Team-Share-Access]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Mass-Creation]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Automation]                         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Performance-Benchmarking]           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Native-Tests-Import]                | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Embedded-Testing]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[API-Test-Creation]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Runtime-Error-Detection]            | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Code-Review]                        | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Coverage]                           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
@@ -157,7 +161,6 @@ License Profiler
 | LicenseService.isEnabled[Enforce-Max-Errors]                 | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Rule-Wizard]                        | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | IntLicManager.getState[C++Test CT Core]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
-| LicenseService.isEnabled[Email-Reports]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Quick-Fix]                          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Unit-Testing]                       | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Max-Unit-Test-Bulk-Testables-Value] | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
@@ -168,8 +171,6 @@ License Profiler
 | LicenseService.isEnabled[Team-Share-Results-Upload]          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Application-Monitoring]             | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseServiceModules .statusChanged                         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
-| LicenseService.isEnabled[Coding-Standards]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
-| LicenseService.isEnabled[Change-Based-Testing]               | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Sniffer]                            | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Bug-Detective]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[Generate-Recommendations]           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
@@ -178,37 +179,36 @@ License Profiler
 | LicenseService.isEnabled[Parameterization]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | IntLicManager.getState[C++Test CT Extended Coverage]         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 | LicenseService.isEnabled[CT-Basic-Coverage]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
-| LicenseService.isEnabled[Self-Healing]                       | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
 + ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
-TOTAL: 0.842s
+TOTAL: 1.283s
 
 Async Call Profiler
 + ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
 | NAME                                        | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
 + ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
-| InternalLicenseManager.activateLicense:428  | 1     | 0.102     | 0.102   | 0.102   | 0.102   |
-| AsyncCallHandler.startThread                | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| InternalLicenseManager.activateLicense:428  | 1     | 0.147     | 0.147   | 0.147   | 0.147   |
+| AsyncCallHandler.startThread                | 1     | 0.003     | 0.003   | 0.003   | 0.003   |
 | InternalLicenseManager.invokeAsyncCall:1247 | 40    | 0.0       | 0.0     | 0.0     | 0.0     |
 + ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
-TOTAL: 0.102s
+TOTAL: 0.15s
 
 VM Info Profiler
 + ------ + ----- + --------- + ------- + ------- + ------- +
 | NAME   | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
 + ------ + ----- + --------- + ------- + ------- + ------- +
-| Docker | 1     | 0.042     | 0.042   | 0.042   | 0.042   |
-| Azure  | 1     | 0.006     | 0.006   | 0.006   | 0.006   |
+| Docker | 1     | 0.06      | 0.06    | 0.06    | 0.06    |
+| Azure  | 1     | 0.007     | 0.007   | 0.007   | 0.007   |
 + ------ + ----- + --------- + ------- + ------- + ------- +
-TOTAL: 0.048s
+TOTAL: 0.067s
 
 Default Profiler
 + ------------------------- + ----- + --------- + ------- + ------- + ------- +
 | NAME                      | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
 + ------------------------- + ----- + --------- + ------- + ------- + ------- +
-| CryptUtil.decryptPassword | 1     | 0.003     | 0.003   | 0.003   | 0.003   |
-| CryptUtil.encryptPassword | 2     | 0.0       | 0.0     | 0.0     | 0.0     |
+| CryptUtil.decryptPassword | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| CryptUtil.encryptPassword | 2     | 0.001     | 0.0     | 0.0     | 0.0     |
 + ------------------------- + ----- + --------- + ------- + ------- + ------- +
-TOTAL: 0.003s
+TOTAL: 0.002s
 ================================================================================================
 MEMORY STATISTICS
 ================================================================================================
@@ -216,9 +216,9 @@ MEMORY STATISTICS
 + -------------- + --------- +
 | Memory Metric  | Size [MB] |
 + -------------- + --------- +
-| Current memory | 27        |
+| Current memory | 20        |
 | Max memory     | 4167      |
-| Total memory   | 27        |
+| Total memory   | 20        |
 + -------------- + --------- +
 ================================================================================================
 LOG ISSUES

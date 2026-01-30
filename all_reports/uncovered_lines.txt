@@ -1,0 +1,609 @@
+
+=== Parasoft C/C++test - Code Coverage Report ===
+
+* Lines not covered
+
+> /home/dx/src/demo-eclipse/include/BaseDisplay.h
+> /usr/include/c++/13/string_view
+  > std::hash<std::basic_string_view<char, std::char_traits<char>>>::operator ()(const std::basic_string_view<char, std::char_traits<char>> &) const: 788
+  > std::hash<std::basic_string_view<char16_t, std::char_traits<char16_t>>>::operator ()(const std::basic_string_view<char16_t, std::char_traits<char16_t>> &) const: 833
+  > std::hash<std::basic_string_view<char32_t, std::char_traits<char32_t>>>::operator ()(const std::basic_string_view<char32_t, std::char_traits<char32_t>> &) const: 848
+  > std::hash<std::basic_string_view<wchar_t, std::char_traits<wchar_t>>>::operator ()(const std::basic_string_view<wchar_t, std::char_traits<wchar_t>> &) const: 802
+> /home/dx/src/demo-eclipse/BaseDisplay.cpp
+  > BaseDisplay::showBalance(double): 16
+> /usr/include/c++/13/bits/stl_bvector.h
+  > std::_Bit_const_iterator::_Bit_const_iterator(): 423
+  > std::_Bit_const_iterator::_Bit_const_iterator(const std::_Bit_iterator &): 431
+  > std::_Bit_const_iterator::_Bit_const_iterator(unsigned long *, unsigned int): 427
+  > std::_Bit_const_iterator::_M_const_cast() const: 436
+  > std::_Bit_const_iterator::operator *() const: 442, 443
+  > std::_Bit_const_iterator::operator ++(): 450, 451
+  > std::_Bit_const_iterator::operator ++(int): 458, 459, 460
+  > std::_Bit_const_iterator::operator +=(long): 484, 485
+  > std::_Bit_const_iterator::operator --(): 467, 468
+  > std::_Bit_const_iterator::operator --(int): 475, 476, 477
+  > std::_Bit_const_iterator::operator -=(long): 492, 493
+  > std::_Bit_const_iterator::operator [](long) const: 499
+  > std::_Bit_iterator::_Bit_iterator(): 313
+  > std::_Bit_iterator::_Bit_iterator(unsigned long *, unsigned int): 317
+  > std::_Bit_iterator::_M_const_cast() const: 322
+  > std::_Bit_iterator::operator *() const: 328, 329
+  > std::_Bit_iterator::operator ++(): 336, 337
+  > std::_Bit_iterator::operator ++(int): 344, 345, 346
+  > std::_Bit_iterator::operator +=(long): 370, 371
+  > std::_Bit_iterator::operator --(): 353, 354
+  > std::_Bit_iterator::operator --(int): 361, 362, 363
+  > std::_Bit_iterator::operator -=(long): 378, 379
+  > std::_Bit_iterator::operator [](long) const: 385
+  > std::_Bit_iterator_base::_Bit_iterator_base(unsigned long *, unsigned int): 196
+  > std::_Bit_iterator_base::_M_assume_normalized() const: 189, 190
+  > std::_Bit_iterator_base::_M_bump_down(): 214, 215, 217, 218
+  > std::_Bit_iterator_base::_M_bump_up(): 202, 203, 205, 206
+  > std::_Bit_iterator_base::_M_incr(long): 226, 227, 228, 229, 230, 232, 233, 235
+  > std::_Bit_reference::_Bit_reference(): 92
+  > std::_Bit_reference::_Bit_reference(unsigned long *, unsigned long): 89
+  > std::_Bit_reference::flip(): 143
+  > std::_Bit_reference::operator <(const std::_Bit_reference&) const: 138
+  > std::_Bit_reference::operator =(bool): 106, 107, 109, 110
+  > std::_Bit_reference::operator =(const std::_Bit_reference&): 128
+  > std::_Bit_reference::operator ==(const std::_Bit_reference&) const: 133
+  > std::_Bit_reference::operator bool() const: 100
+  > std::__fill_a1(std::_Bit_iterator, std::_Bit_iterator, const bool &): 1606, 1608, 1609, 1610, 1612, 1614, 1615, 1617, 1618
+  > std::__fill_bvector(unsigned long *, unsigned int, unsigned int, bool): 1573, 1574, 1575, 1577, 1578, 1580
+  > std::__fill_bvector_n(unsigned long *, unsigned long, bool): 1597
+  > std::operator !=(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 273
+  > std::operator +(const std::_Bit_const_iterator &, long): 505, 506, 507
+  > std::operator +(const std::_Bit_iterator &, long): 391, 392, 393
+  > std::operator +(long, const std::_Bit_const_iterator &): 522
+  > std::operator +(long, const std::_Bit_iterator &): 399
+  > std::operator -(const std::_Bit_const_iterator &, long): 514, 515, 516
+  > std::operator -(const std::_Bit_iterator &, long): 405, 406, 407
+  > std::operator -(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 294, 295, 296
+  > std::operator <(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 264, 265, 266
+  > std::operator <=(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 283
+  > std::operator ==(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 242, 243, 244
+  > std::operator >(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 278
+  > std::operator >=(const std::_Bit_iterator_base &, const std::_Bit_iterator_base &): 288
+  > std::swap(bool &, std::_Bit_reference): 168, 169, 170
+  > std::swap(std::_Bit_reference, bool &): 159, 160, 161
+  > std::swap(std::_Bit_reference, std::_Bit_reference): 150, 151, 152
+> /usr/include/c++/13/bits/basic_string.h
+  > std::__cxx11::stod(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *): 4151
+  > std::__cxx11::stod(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *): 4303
+  > std::__cxx11::stof(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *): 4147
+  > std::__cxx11::stof(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *): 4299
+  > std::__cxx11::stoi(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *, int): 4121
+  > std::__cxx11::stoi(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *, int): 4273
+  > std::__cxx11::stol(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *, int): 4126
+  > std::__cxx11::stol(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *, int): 4278
+  > std::__cxx11::stold(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *): 4155
+  > std::__cxx11::stold(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *): 4307
+  > std::__cxx11::stoll(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *, int): 4136
+  > std::__cxx11::stoll(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *, int): 4288
+  > std::__cxx11::stoul(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *, int): 4131
+  > std::__cxx11::stoul(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *, int): 4283
+  > std::__cxx11::stoull(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, unsigned long *, int): 4141
+  > std::__cxx11::stoull(const std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t>> &, unsigned long *, int): 4293
+  > std::__cxx11::to_string(double): 4253, 4255
+  > std::__cxx11::to_string(float): 4243, 4245
+  > std::__cxx11::to_string(int): 4167, 4168, 4169, 4170, 4171, 4172
+  > std::__cxx11::to_string(long double): 4263, 4265
+  > std::__cxx11::to_string(long long): 4218, 4219, 4221, 4222, 4223, 4224
+  > std::__cxx11::to_string(long): 4194, 4195, 4196, 4197, 4198, 4199
+  > std::__cxx11::to_string(unsigned int): 4182, 4183, 4184
+  > std::__cxx11::to_string(unsigned long long): 4231, 4232, 4233
+  > std::__cxx11::to_string(unsigned long): 4209, 4210, 4211
+  > std::__cxx11::to_wstring(double): 4365, 4367
+  > std::__cxx11::to_wstring(float): 4355, 4357
+  > std::__cxx11::to_wstring(int): 4314
+  > std::__cxx11::to_wstring(long double): 4375, 4377
+  > std::__cxx11::to_wstring(long long): 4340
+  > std::__cxx11::to_wstring(long): 4327
+  > std::__cxx11::to_wstring(unsigned int): 4320
+  > std::__cxx11::to_wstring(unsigned long long): 4347
+  > std::__cxx11::to_wstring(unsigned long): 4333
+  > std::literals::string_literals::operator ""s[abi:cxx11](const char *, unsigned long): 4488
+  > std::literals::string_literals::operator ""s[abi:cxx11](const char16_t *, unsigned long): 4505
+  > std::literals::string_literals::operator ""s[abi:cxx11](const char32_t *, unsigned long): 4510
+  > std::literals::string_literals::operator ""s[abi:cxx11](const wchar_t *, unsigned long): 4493
+> /home/dx/src/demo-eclipse/decide.cpp
+  > decide2(bool, bool, bool): 3, 4, 6
+> /usr/include/c++/13/exception
+  > std::bad_exception::bad_exception(): 54
+> /home/dx/src/demo-eclipse/misc/bbb/ccc/CODSTA-MCPP-45.cpp
+  > Fn(): 3
+> /home/dx/src/demo-eclipse/misc/bbb/ccc/CODSTA-MCPP-57.cpp
+  > f2(): 9, 10, 11
+> /usr/include/c++/13/bits/hashtable_policy.h
+  > std::__detail::_Hash_node_base::_Hash_node_base(): 313
+  > std::__detail::_Hash_node_base::_Hash_node_base(std::__detail::_Hash_node_base*): 315
+  > std::__detail::_Mask_range_hashing::operator ()(unsigned long, unsigned long) const: 598
+  > std::__detail::_Mod_range_hashing::operator ()(unsigned long, unsigned long) const: 528
+  > std::__detail::_Power2_rehash_policy::_M_bkt_for_elements(unsigned long) const: 667
+  > std::__detail::_Power2_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long): 677, 682, 685, 686, 690, 692, 695
+  > std::__detail::_Power2_rehash_policy::_M_next_bkt(unsigned long): 634, 638, 640, 641, 642, 644, 645, 646, 650, 652, 656, 658, 661
+  > std::__detail::_Power2_rehash_policy::_M_reset(): 706
+  > std::__detail::_Power2_rehash_policy::_M_reset(unsigned long): 710
+  > std::__detail::_Power2_rehash_policy::_M_state() const: 702
+  > std::__detail::_Power2_rehash_policy::_Power2_rehash_policy(float): 623
+  > std::__detail::_Power2_rehash_policy::max_load_factor() const: 627
+  > std::__detail::_Prime_rehash_policy::_M_bkt_for_elements(unsigned long) const: 558
+  > std::__detail::_Prime_rehash_policy::_M_reset(): 576
+  > std::__detail::_Prime_rehash_policy::_M_reset(unsigned long): 580
+  > std::__detail::_Prime_rehash_policy::_M_state() const: 572
+  > std::__detail::_Prime_rehash_policy::_Prime_rehash_policy(float): 545
+  > std::__detail::_Prime_rehash_policy::max_load_factor() const: 549
+  > std::__detail::__clp2(unsigned long): 605, 607, 608, 609, 613
+> /home/dx/src/demo-eclipse/include/Account.h
+  > Account::Account(): 13, 14
+  > Account::Account(double): 18, 19
+  > Account::getAccountNumber() const: 28
+  > Account::getBalance(): 24
+  > Account::getPassword(): 41
+  > Account::setAccountNumber(int): 33
+  > Account::setPassword(const char *): 37
+> /usr/include/c++/13/cstdlib
+  > __gnu_cxx::div(long long, long long): 218
+  > std::div(long, long): 181
+> /usr/include/c++/13/bits/exception_ptr.h
+  > std::__exception_ptr::exception_ptr::exception_ptr(): 191
+  > std::__exception_ptr::exception_ptr::exception_ptr(const std::__exception_ptr::exception_ptr&): 199, 200
+  > std::__exception_ptr::exception_ptr::exception_ptr(std::__exception_ptr::exception_ptr&&): 125
+  > std::__exception_ptr::exception_ptr::exception_ptr(std::nullptr_t): 121
+  > std::__exception_ptr::exception_ptr::operator =(const std::__exception_ptr::exception_ptr&): 215, 216
+  > std::__exception_ptr::exception_ptr::operator =(std::__exception_ptr::exception_ptr&&): 142, 143
+  > std::__exception_ptr::exception_ptr::operator bool() const: 163
+  > std::__exception_ptr::exception_ptr::swap(std::__exception_ptr::exception_ptr&): 223, 224, 225
+  > std::__exception_ptr::exception_ptr::~exception_ptr(): 207, 208
+  > std::__exception_ptr::operator !=(const std::__exception_ptr::exception_ptr &, const std::__exception_ptr::exception_ptr &): 179
+  > std::__exception_ptr::operator ==(const std::__exception_ptr::exception_ptr &, const std::__exception_ptr::exception_ptr &): 174
+  > std::__exception_ptr::swap(std::__exception_ptr::exception_ptr &, std::__exception_ptr::exception_ptr &): 231
+> /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h
+  > std::__terminate(): 321, 322
+> /home/dx/src/demo-eclipse/misc/CODSTA-MCPP-17_c-3.cpp
+  > g1(int): 5
+> /usr/include/c++/13/bits/std_abs.h
+  > std::abs(long long): 61
+  > std::abs(long): 56
+> /home/dx/src/demo-eclipse/ATM.cpp
+  > ATM::fillUserRequest(ATM::UserRequest, double): 21, 22, 25, 27, 29
+  > ATM::makeDeposit(double): 42, 43, 44
+  > ATM::showBalance(): 35, 36, 37
+  > ATM::withdraw(double): 49, 50, 51
+> /usr/include/c++/13/bits/locale_classes.h
+  > std::locale::_Impl::_M_add_reference(): 571
+  > std::locale::_Impl::_M_check_same_name(): 602, 603, 605, 606, 607
+  > std::locale::_Impl::_M_remove_reference(): 577, 578, 580, 582, 584
+  > std::locale::facet::_M_add_reference() const: 453
+  > std::locale::facet::_M_remove_reference() const: 459, 460, 462, 464, 466
+  > std::locale::facet::facet(unsigned long): 410
+  > std::locale::id::id(): 524
+  > std::locale::locale(const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &): 167
+  > std::locale::locale(const std::locale&, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &, int): 182
+  > std::locale::operator !=(const std::locale&) const: 270
+> /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h
+  > bsearch(): 23, 24, 25, 27, 28, 29, 31, 32, 33, 34, 35, 36, 37, 44, 51
+> /home/dx/src/demo-eclipse/main.cpp
+  > addnum(int, int): 76, 77, 79
+  > calculateAverageSalary(int): 39, 40
+  > createNewPerson(char *, int): 26, 27, 28, 30, 31, 32, 33, 34
+  > decide(bool, bool, bool): 84, 85, 87
+  > displayPersonalInfo(Person *): 18, 19, 20
+  > processFile(_IO_FILE *, Person **): 56
+  > processStaff(Person **, int): 45, 46, 47, 49
+  > test_db(): 61, 62, 63, 64, 65, 66, 68, 69, 70, 71
+> /usr/include/c++/13/ext/atomicity.h
+  > __gnu_cxx::__atomic_add(volatile int *, int): 71
+  > __gnu_cxx::__atomic_add_dispatch(int *, int): 108, 109, 111
+  > __gnu_cxx::__atomic_add_single(int *, int): 92
+  > __gnu_cxx::__exchange_and_add(volatile int *, int): 66
+  > __gnu_cxx::__exchange_and_add_dispatch(int *, int): 98, 99, 101
+  > __gnu_cxx::__exchange_and_add_single(int *, int): 84, 85, 86
+  > __gnu_cxx::__is_single_threaded(): 52
+> /home/dx/src/demo-eclipse/cyclone.h
+  > Cyclone::doit(int, int): 13, 15, 17, 19, 21, 23, 24, 26, 27, 30, 31
+> /usr/include/c++/13/bits/predefined_ops.h
+  > __gnu_cxx::__ops::_Iter_less_val::_Iter_less_val(__gnu_cxx::__ops::_Iter_less_iter): 63
+  > __gnu_cxx::__ops::_Val_less_iter::_Val_less_iter(__gnu_cxx::__ops::_Iter_less_iter): 92
+  > __gnu_cxx::__ops::__iter_comp_val(__gnu_cxx::__ops::_Iter_equal_to_iter): 142
+  > __gnu_cxx::__ops::__iter_comp_val(__gnu_cxx::__ops::_Iter_less_iter): 80
+  > __gnu_cxx::__ops::__iter_equal_to_iter(): 123
+  > __gnu_cxx::__ops::__iter_equal_to_val(): 137
+  > __gnu_cxx::__ops::__iter_less_val(): 75
+  > __gnu_cxx::__ops::__val_comp_iter(__gnu_cxx::__ops::_Iter_less_iter): 109
+  > __gnu_cxx::__ops::__val_less_iter(): 104
+> /home/dx/src/demo-eclipse/misc/CODSTA-MCPP-11_a_cpp11-4.cpp
+  > foo(): 7
+> /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-04.cpp
+  > bar(const char *): 4
+  > goo(const char *): 10, 12, 15, 17
+> /home/dx/src/demo-eclipse/dbutil.cpp
+  > retrievePersonFromDB(int): 6, 7, 8, 9, 11, 12, 14
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-31.cpp
+  > operator delete (void *): 6
+  > operator delete (void *, std::align_val_t): 11
+> /usr/include/x86_64-linux-gnu/bits/stdio2.h
+  > __asprintf(): 145
+  > asprintf(): 137
+  > dprintf(): 117
+  > fgets(): 198, 199, 200, 201, 202, 203
+  > fgets_unlocked(): 223, 224, 225, 226, 227, 228
+  > fprintf(): 79
+  > fread(): 210, 211, 212, 213, 214, 215
+  > fread_unlocked(): 238, 239, 242, 247, 248, 249, 250, 252, 254, 255, 256, 257, 259, 262, 264, 265, 266
+  > obstack_printf(): 153
+  > obstack_vprintf(): 176
+  > printf(): 86
+  > snprintf(): 54
+  > sprintf(): 30
+  > vasprintf(): 169
+  > vdprintf(): 128
+  > vfprintf(): 109
+  > vprintf(): 99
+  > vsnprintf(): 68
+  > vsprintf(): 44
+> /usr/include/x86_64-linux-gnu/bits/stdlib.h
+  > mbstowcs(): 120, 121, 123
+  > ptsname_r(): 67
+  > realpath(): 39, 41, 42, 48
+  > wcstombs(): 146
+  > wctomb(): 88, 90, 91
+> /usr/include/c++/13/ext/concurrence.h
+  > __gnu_cxx::__concurrence_broadcast_error::what() const: 85
+  > __gnu_cxx::__concurrence_lock_error::what() const: 69
+  > __gnu_cxx::__concurrence_unlock_error::what() const: 77
+  > __gnu_cxx::__concurrence_wait_error::what() const: 93
+  > __gnu_cxx::__cond::__cond(): 262
+  > __gnu_cxx::__cond::broadcast(): 280, 282, 283
+  > __gnu_cxx::__cond::wait(__gnu_cxx::__mutex *): 292, 293
+  > __gnu_cxx::__cond::wait_recursive(__gnu_cxx::__recursive_mutex *): 302, 305
+  > __gnu_cxx::__mutex::__mutex(): 129
+  > __gnu_cxx::__mutex::gthread_mutex(): 167
+  > __gnu_cxx::__mutex::lock(): 147, 149, 150
+  > __gnu_cxx::__mutex::unlock(): 158, 160, 161
+  > __gnu_cxx::__recursive_mutex::__recursive_mutex(): 184
+  > __gnu_cxx::__recursive_mutex::gthread_recursive_mutex(): 222
+  > __gnu_cxx::__recursive_mutex::lock(): 202, 204, 205
+  > __gnu_cxx::__recursive_mutex::unlock(): 213, 215, 216
+  > __gnu_cxx::__scoped_lock::__scoped_lock(__gnu_cxx::__mutex &): 241
+  > __gnu_cxx::__scoped_lock::~__scoped_lock(): 244
+  > __gnu_cxx::__throw_concurrence_broadcast_error(): 108
+  > __gnu_cxx::__throw_concurrence_lock_error(): 99
+  > __gnu_cxx::__throw_concurrence_unlock_error(): 103
+  > __gnu_cxx::__throw_concurrence_wait_error(): 112
+> /usr/include/c++/13/tuple
+  > std::tuple<>::swap(std::tuple<>&): 1220
+> /usr/include/c++/13/bits/exception.h
+  > std::exception::exception(): 62
+> /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-42.cpp
+  > moo(bool): 3
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-53.h
+  > fooo(): 9, 10
+> /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-48.cpp
+  > divide(int, int, int &): 3, 4
+> /home/dx/src/demo-eclipse/misc/bbb/ccc/CODSTA-MCPP-40.h
+  > car(): 10
+> /usr/include/c++/13/bits/atomic_base.h
+  > std::atomic_flag::clear(std::memory_order): 287, 289, 290, 291, 293
+  > std::atomic_flag::clear(std::memory_order) volatile: 299, 301, 302, 303, 305
+  > std::atomic_flag::test_and_set(std::memory_order): 228
+  > std::atomic_flag::test_and_set(std::memory_order) volatile: 234
+  > std::atomic_signal_fence(std::memory_order): 148
+  > std::atomic_thread_fence(std::memory_order): 144
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-103.cpp
+  > f(): 4, 5
+> /usr/include/c++/13/system_error
+  > std::_V2::error_category::operator !=(const std::_V2::error_category&) const: 176
+  > std::_V2::error_category::operator <(const std::_V2::error_category&) const: 172
+  > std::_V2::error_category::operator ==(const std::_V2::error_category&) const: 161
+  > std::error_code::assign(int, const std::_V2::error_category &): 251, 252
+  > std::error_code::category() const: 267
+  > std::error_code::clear(): 257
+  > std::error_code::error_code(): 231
+  > std::error_code::error_code(int, const std::_V2::error_category &): 234
+  > std::error_code::message[abi:cxx11]() const: 277
+  > std::error_code::operator bool() const: 282
+  > std::error_code::value() const: 262
+  > std::error_condition::assign(int, const std::_V2::error_category &): 385, 386
+  > std::error_condition::category() const: 404
+  > std::error_condition::clear(): 392
+  > std::error_condition::error_condition(): 363
+  > std::error_condition::error_condition(int, const std::_V2::error_category &): 367
+  > std::error_condition::message[abi:cxx11]() const: 410
+  > std::error_condition::operator bool() const: 415
+  > std::error_condition::value() const: 399
+  > std::hash<std::error_code>::operator ()(const std::error_code &) const: 613, 614
+  > std::hash<std::error_condition>::operator ()(const std::error_condition &) const: 630, 631
+  > std::make_error_code(std::errc): 303
+  > std::make_error_condition(std::errc): 436
+  > std::operator !=(const std::error_code &, const std::error_code &): 526
+  > std::operator !=(const std::error_code &, const std::error_condition &): 531
+  > std::operator !=(const std::error_condition &, const std::error_code &): 536
+  > std::operator !=(const std::error_condition &, const std::error_condition &): 542
+  > std::operator <(const std::error_code &, const std::error_code &): 326
+  > std::operator <(const std::error_condition &, const std::error_condition &): 510
+  > std::operator ==(const std::error_code &, const std::error_code &): 451
+  > std::operator ==(const std::error_code &, const std::error_condition &): 467
+  > std::operator ==(const std::error_condition &, const std::error_code &): 519
+  > std::operator ==(const std::error_condition &, const std::error_condition &): 483
+  > std::system_error::code() const: 590
+  > std::system_error::system_error(int, const std::_V2::error_category &): 576
+  > std::system_error::system_error(int, const std::_V2::error_category &, const char *): 572
+  > std::system_error::system_error(int, const std::_V2::error_category &, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &): 580
+  > std::system_error::system_error(std::error_code): 563
+  > std::system_error::system_error(std::error_code, const char *): 569
+  > std::system_error::system_error(std::error_code, const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> &): 566
+> /usr/include/c++/13/typeinfo
+  > std::bad_cast::bad_cast(): 223
+  > std::bad_typeid::bad_typeid(): 240
+  > std::type_info::before(const std::type_info&) const: 177, 178, 187
+  > std::type_info::hash_code() const: 122
+  > std::type_info::name() const: 104
+  > std::type_info::operator !=(const std::type_info&) const: 115
+  > std::type_info::operator ==(const std::type_info&) const: 195, 196, 198, 199, 206
+  > std::type_info::type_info(const char *): 152
+> /usr/include/stdlib.h
+  > atoi(): 483
+  > atol(): 488
+  > atoll(): 495
+> /usr/include/x86_64-linux-gnu/bits/byteswap.h
+  > __bswap_16(): 37
+  > __bswap_32(): 52
+  > __bswap_64(): 73
+> /home/dx/src/demo-eclipse/Account.cpp
+  > Account::debit(double): 12, 13
+  > Account::deposit(double): 5, 6
+> /usr/include/x86_64-linux-gnu/bits/uintn-identity.h
+  > __uint16_identity(): 35
+  > __uint32_identity(): 41
+  > __uint64_identity(): 47
+> /usr/include/x86_64-linux-gnu/bits/wchar2.h
+  > fgetws(): 213, 214, 215, 216, 217, 218
+  > fgetws_unlocked(): 225, 226, 227, 228, 229, 231
+  > fwprintf(): 186
+  > mbsnrtowcs(): 276
+  > mbsrtowcs(): 256
+  > swprintf(): 147, 148, 149, 151
+  > vfwprintf(): 206
+  > vswprintf(): 166, 167, 168, 170
+  > vwprintf(): 199
+  > wcpcpy(): 71, 72, 73, 74
+  > wcpncpy(): 90
+  > wcrtomb(): 246, 248, 249
+  > wcscat(): 98, 99, 100, 101
+  > wcscpy(): 62, 63, 64, 65
+  > wcslcat(): 132, 136, 138
+  > wcslcpy(): 119, 123, 125
+  > wcsncat(): 108, 109, 110, 111
+  > wcsncpy(): 81
+  > wcsnrtombs(): 285
+  > wcsrtombs(): 265
+  > wmemcpy(): 27
+  > wmemmove(): 35
+  > wmempcpy(): 45
+  > wmemset(): 54
+  > wprintf(): 180
+> /usr/include/c++/13/bits/std_function.h
+  > std::_Any_data::_M_access(): 85
+  > std::_Any_data::_M_access() const: 86
+  > std::_Function_base::_M_empty() const: 247
+  > std::_Function_base::~_Function_base(): 244
+  > std::_Function_handler<void, void>::_M_manager(std::_Any_data &, const std::_Any_data &, std::_Manager_operation): 310
+> /usr/include/c++/13/bits/alloc_traits.h
+  > std::allocator_traits<std::allocator<void>>::select_on_container_copy_construction(const std::allocator<void>&): 689
+> /usr/include/c++/13/memory
+  > std::declare_no_pointers(char *, unsigned long): 132
+  > std::declare_reachable(void *): 123
+  > std::get_pointer_safety(): 140
+  > std::undeclare_no_pointers(char *, unsigned long): 136
+> /usr/include/c++/13/bits/uses_allocator.h
+  > std::__uses_alloc0::_Sink::operator =(const void *): 81
+> /usr/include/c++/13/bits/char_traits.h
+  > std::char_traits<char16_t>::assign(char16_t *, unsigned long, char16_t): 846, 847, 848
+  > std::char_traits<char16_t>::copy(char16_t *, const char16_t *, unsigned long): 833, 834, 839
+  > std::char_traits<char16_t>::move(char16_t *, const char16_t *, unsigned long): 820, 821, 826
+  > std::char_traits<char32_t>::assign(char32_t *, unsigned long, char32_t): 975, 976, 977
+  > std::char_traits<char32_t>::copy(char32_t *, const char32_t *, unsigned long): 962, 963, 968
+  > std::char_traits<char32_t>::move(char32_t *, const char32_t *, unsigned long): 949, 950, 955
+  > std::char_traits<char>::assign(char *, unsigned long, char): 441, 442, 447
+  > std::char_traits<char>::copy(char *, const char *, unsigned long): 430
+  > std::char_traits<char>::move(char *, const char *, unsigned long): 417, 418, 423
+  > std::char_traits<wchar_t>::assign(wchar_t *, unsigned long, wchar_t): 572, 573, 578
+  > std::char_traits<wchar_t>::copy(wchar_t *, const wchar_t *, unsigned long): 560, 561, 566
+  > std::char_traits<wchar_t>::move(wchar_t *, const wchar_t *, unsigned long): 548, 549, 554
+> /usr/include/pthread.h
+  > __pthread_cleanup_class::__defer(): 580
+  > __pthread_cleanup_class::__pthread_cleanup_class(void (*)(void *), void *): 577
+  > __pthread_cleanup_class::__restore() const: 582
+  > __pthread_cleanup_class::__setdoit(int): 579
+  > __pthread_cleanup_class::~__pthread_cleanup_class(): 578
+  > pthread_equal(): 1342
+> /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h
+  > std::ctype<char>::is(const char *, const char *, unsigned short *) const: 50, 51, 52
+  > std::ctype<char>::is(unsigned short, char) const: 44
+  > std::ctype<char>::scan_is(unsigned short, const char *, const char *) const: 59, 61, 62
+  > std::ctype<char>::scan_not(unsigned short, const char *, const char *) const: 69, 71, 72
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-50.cpp
+  > f1(): 5, 6, 7, 8, 10, 12, 14
+> /usr/include/c++/13/bits/functional_hash.h
+  > std::_Fnv_hash_impl::hash(const void *, unsigned long, unsigned long): 225
+  > std::_Hash_impl::hash(const void *, unsigned long, unsigned long): 206
+  > std::hash<bool>::operator ()(bool) const: 125
+  > std::hash<char16_t>::operator ()(char16_t) const: 145
+  > std::hash<char32_t>::operator ()(char32_t) const: 148
+  > std::hash<char>::operator ()(char) const: 128
+  > std::hash<double>::operator ()(double) const: 258
+  > std::hash<float>::operator ()(float) const: 246
+  > std::hash<int>::operator ()(int) const: 154
+  > std::hash<long long>::operator ()(long long) const: 160
+  > std::hash<long>::operator ()(long) const: 157
+  > std::hash<short>::operator ()(short) const: 151
+  > std::hash<signed char>::operator ()(signed char) const: 131
+  > std::hash<std::nullptr_t>::operator ()(std::nullptr_t) const: 277
+  > std::hash<unsigned char>::operator ()(unsigned char) const: 134
+  > std::hash<unsigned int>::operator ()(unsigned int) const: 166
+  > std::hash<unsigned long long>::operator ()(unsigned long long) const: 172
+  > std::hash<unsigned long>::operator ()(unsigned long) const: 169
+  > std::hash<unsigned short>::operator ()(unsigned short) const: 163
+  > std::hash<wchar_t>::operator ()(wchar_t) const: 137
+> /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-15_b-3.h
+  > A::f(): 11, 12
+  > A::f2(): 6
+> /usr/include/c++/13/new
+  > operator delete (void *, void *): 180
+  > operator delete[] (void *, void *): 181
+  > operator new (unsigned long, void *): 175
+  > operator new[] (unsigned long, void *): 177
+  > std::bad_alloc::bad_alloc(): 58
+  > std::bad_array_new_length::bad_array_new_length(): 77
+> /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h
+  > __gthread_active_p(): 302
+  > __gthread_cond_broadcast(pthread_cond_t *): 853
+  > __gthread_cond_destroy(pthread_cond_t *): 885
+  > __gthread_cond_signal(pthread_cond_t *): 859
+  > __gthread_cond_timedwait(pthread_cond_t *, pthread_mutex_t *, const timespec *): 872
+  > __gthread_cond_wait(pthread_cond_t *, pthread_mutex_t *): 865
+  > __gthread_cond_wait_recursive(pthread_cond_t *, pthread_mutex_t *): 879
+  > __gthread_create(unsigned long *, void *(*)(void *), void *): 663
+  > __gthread_detach(unsigned long): 675
+  > __gthread_equal(unsigned long, unsigned long): 681
+  > __gthread_getspecific(unsigned int): 720
+  > __gthread_join(unsigned long, void **): 669
+  > __gthread_key_create(unsigned int *, void (*)(void *)): 708
+  > __gthread_key_delete(unsigned int): 714
+  > __gthread_mutex_destroy(pthread_mutex_t *): 739, 740, 742
+  > __gthread_mutex_init_function(pthread_mutex_t *): 732, 733
+  > __gthread_mutex_lock(pthread_mutex_t *): 748, 749, 751
+  > __gthread_mutex_timedlock(pthread_mutex_t *, const timespec *): 768, 769, 771
+  > __gthread_mutex_trylock(pthread_mutex_t *): 757, 758, 760
+  > __gthread_mutex_unlock(pthread_mutex_t *): 778, 779, 781
+  > __gthread_once(int *, void (*)()): 699, 700, 702
+  > __gthread_recursive_mutex_destroy(pthread_mutex_t *): 838
+  > __gthread_recursive_mutex_lock(pthread_mutex_t *): 811
+  > __gthread_recursive_mutex_timedlock(pthread_mutex_t *, const timespec *): 825
+  > __gthread_recursive_mutex_trylock(pthread_mutex_t *): 817
+  > __gthread_recursive_mutex_unlock(pthread_mutex_t *): 832
+  > __gthread_self(): 687
+  > __gthread_setspecific(unsigned int, const void *): 726
+  > __gthread_yield(): 693
+> /usr/include/x86_64-linux-gnu/bits/stdlib-float.h
+  > atof(): 27
+> /usr/include/c++/13/bits/memory_resource.h
+  > std::pmr::memory_resource::allocate(unsigned long, unsigned long): 76
+  > std::pmr::memory_resource::deallocate(void *, unsigned long, unsigned long): 81
+  > std::pmr::memory_resource::is_equal(const std::pmr::memory_resource&) const: 86
+  > std::pmr::operator !=(const std::pmr::memory_resource &, const std::pmr::memory_resource &): 108
+  > std::pmr::operator ==(const std::pmr::memory_resource &, const std::pmr::memory_resource &): 102
+> /usr/include/x86_64-linux-gnu/bits/stdio.h
+  > feof_unlocked(): 130
+  > ferror_unlocked(): 137
+  > fgetc_unlocked(): 58
+  > fputc_unlocked(): 93
+  > getc_unlocked(): 68
+  > getchar(): 49
+  > getchar_unlocked(): 75
+  > getline(): 120
+  > putc_unlocked(): 103
+  > putchar(): 84
+  > putchar_unlocked(): 110
+> /usr/include/c++/13/bits/align.h
+  > std::align(unsigned long, unsigned long, void *&, unsigned long &): 64, 65, 66, 67, 68, 69, 70, 73, 74
+> /home/dx/src/demo-eclipse/misc/BD-PB-NORETURN.cpp
+> /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h
+  > std::__convert_from_v(__locale_struct *const &, char *, int, const char *, ...): 80, 93, 94, 97, 102, 105, 113
+> /usr/include/wchar.h
+  > btowc(): 344
+  > mbrlen(): 356
+  > wctob(): 350
+> /usr/include/c++/13/bits/shared_ptr_base.h
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)0>::_M_add_ref_copy(): 289
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)0>::_M_add_ref_lock_nothrow(): 246, 247, 248, 249
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)0>::_M_get_use_count() const: 381
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)0>::_M_release(): 295, 297, 298, 299
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)0>::_M_weak_add_ref(): 368
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)0>::_M_weak_release(): 374, 375
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)1>::_M_add_ref_lock_nothrow(): 257, 258, 260, 261, 263
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)1>::_M_release(): 308, 309, 311
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_add_ref_lock_nothrow(): 272, 275, 276, 280, 283
+  > std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2>::_M_release(): 319, 321, 324, 328, 329, 331, 332, 333, 334, 336, 337, 343, 344, 345, 346, 347, 348, 350, 353, 354, 359, 361
+  > std::_Sp_counted_ptr<std::nullptr_t, (__gnu_cxx::_Lock_policy)0>::_M_dispose(): 447
+  > std::_Sp_counted_ptr<std::nullptr_t, (__gnu_cxx::_Lock_policy)1>::_M_dispose(): 451
+  > std::_Sp_counted_ptr<std::nullptr_t, (__gnu_cxx::_Lock_policy)2>::_M_dispose(): 455
+  > std::_Sp_make_shared_tag::_S_ti(): 566, 567
+  > std::__throw_bad_weak_ptr(): 96
+> /home/dx/src/demo-eclipse/misc/CODSTA-MCPP-01-3.cpp
+  > Foo::addnum(int, int): 5
+> /usr/include/c++/13/bits/locale_facets.h
+  > std::ctype<char>::do_narrow(char, char) const: 1143
+  > std::ctype<char>::do_narrow(const char *, const char *, char, char *) const: 1171, 1172, 1173
+  > std::ctype<char>::do_widen(char) const: 1093
+  > std::ctype<char>::do_widen(const char *, const char *, char *) const: 1117, 1118, 1119
+  > std::ctype<char>::narrow(char, char) const: 941, 942, 943, 944, 945, 946
+  > std::ctype<char>::narrow(const char *, const char *, char, char *) const: 975, 977, 978, 979, 981, 982, 983
+  > std::ctype<char>::table() const: 992
+  > std::ctype<char>::tolower(char *, const char *) const: 861
+  > std::ctype<char>::tolower(char) const: 844
+  > std::ctype<char>::toupper(char *, const char *) const: 828
+  > std::ctype<char>::toupper(char) const: 811
+  > std::ctype<char>::widen(char) const: 882, 883, 884, 885
+  > std::ctype<char>::widen(const char *, const char *, char *) const: 909, 911, 912, 913, 915, 916, 917
+> /usr/include/c++/13/bits/nested_exception.h
+  > std::nested_exception::nested_exception(): 65
+  > std::nested_exception::nested_ptr() const: 86
+  > std::nested_exception::rethrow_nested() const: 78, 79, 80
+> /usr/include/c++/13/bits/ios_base.h
+  > std::boolalpha(std::ios_base &): 923, 924
+  > std::dec(std::ios_base &): 1061, 1062
+  > std::defaultfloat(std::ios_base &): 1114, 1115
+  > std::fixed(std::ios_base &): 1086, 1087
+  > std::hex(std::ios_base &): 1069, 1070
+  > std::hexfloat(std::ios_base &): 1106, 1107
+  > std::internal(std::ios_base &): 1036, 1037
+  > std::ios_base::_Callback_list::_Callback_list(void (*)(std::ios_base::event, std::ios_base&, int), int, std::ios_base::_Callback_list*): 576
+  > std::ios_base::_Callback_list::_M_add_reference(): 579
+  > std::ios_base::_Callback_list::_M_remove_reference(): 586, 587, 588, 590, 592
+  > std::ios_base::_M_getloc() const: 818
+  > std::ios_base::_Words::_Words(): 609
+  > std::ios_base::flags() const: 663
+  > std::ios_base::flags(std::_Ios_Fmtflags): 675, 676, 677
+  > std::ios_base::getloc() const: 807
+  > std::ios_base::iword(int): 854, 856
+  > std::ios_base::precision() const: 733
+  > std::ios_base::precision(long): 743, 744, 745
+  > std::ios_base::pword(int): 875, 877
+  > std::ios_base::setf(std::_Ios_Fmtflags): 691, 692, 693
+  > std::ios_base::setf(std::_Ios_Fmtflags, std::_Ios_Fmtflags): 708, 709, 710, 711
+  > std::ios_base::unsetf(std::_Ios_Fmtflags): 722
+  > std::ios_base::width() const: 756
+  > std::ios_base::width(long): 766, 767, 768
+  > std::left(std::ios_base &): 1044, 1045
+  > std::make_error_code(std::io_errc): 215
+  > std::make_error_condition(std::io_errc): 220
+  > std::noboolalpha(std::ios_base &): 931, 932
+  > std::noshowbase(std::ios_base &): 947, 948
+  > std::noshowpoint(std::ios_base &): 963, 964
+  > std::noshowpos(std::ios_base &): 979, 980
+  > std::noskipws(std::ios_base &): 995, 996
+  > std::nounitbuf(std::ios_base &): 1027, 1028
+  > std::nouppercase(std::ios_base &): 1011, 1012
+  > std::oct(std::ios_base &): 1077, 1078
+  > std::operator &=(std::_Ios_Fmtflags &, std::_Ios_Fmtflags): 104
+  > std::operator &=(std::_Ios_Iostate &, std::_Ios_Iostate): 187
+  > std::operator &=(std::_Ios_Openmode &, std::_Ios_Openmode): 147
+  > std::operator ^=(std::_Ios_Fmtflags &, std::_Ios_Fmtflags): 108
+  > std::operator ^=(std::_Ios_Iostate &, std::_Ios_Iostate): 191
+  > std::operator ^=(std::_Ios_Openmode &, std::_Ios_Openmode): 151
+  > std::operator |=(std::_Ios_Fmtflags &, std::_Ios_Fmtflags): 100
+  > std::operator |=(std::_Ios_Iostate &, std::_Ios_Iostate): 183
+  > std::operator |=(std::_Ios_Openmode &, std::_Ios_Openmode): 143
+  > std::right(std::ios_base &): 1052, 1053
+  > std::scientific(std::ios_base &): 1094, 1095
+  > std::showbase(std::ios_base &): 939, 940
+  > std::showpoint(std::ios_base &): 955, 956
+  > std::showpos(std::ios_base &): 971, 972
+  > std::skipws(std::ios_base &): 987, 988
+  > std::unitbuf(std::ios_base &): 1019, 1020
+  > std::uppercase(std::ios_base &): 1003, 1004
+> /home/dx/src/demo-eclipse/Bank.cpp
+  > Bank::addAccount(): 35, 36, 37, 38
+  > Bank::getAccount(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>): 20, 25

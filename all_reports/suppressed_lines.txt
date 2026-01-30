@@ -1,0 +1,7 @@
+
+=== Parasoft C/C++test - Code Coverage Report ===
+
+* Suppressed lines
+
+No suppressed lines detected.
+

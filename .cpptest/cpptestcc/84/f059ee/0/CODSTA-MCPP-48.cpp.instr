@@ -13,14 +13,14 @@ struct __CPTR_Dummy_Type {
 
 
 
-struct __CPTR_Finalizer_4109280699_482472_208426541
+struct __CPTR_Finalizer_4109280699_490368_210876466
 {
-    __CPTR_Finalizer_4109280699_482472_208426541()
+    __CPTR_Finalizer_4109280699_490368_210876466()
     {
         cpptestAutoFinalizerConstructor();
     }
 
-    ~__CPTR_Finalizer_4109280699_482472_208426541()
+    ~__CPTR_Finalizer_4109280699_490368_210876466()
     {
         cpptestAutoFinalizerDestructor();
     }
@@ -40,10 +40,10 @@ struct __CPTR_Finalizer_4109280699_482472_208426541
 static unsigned char _coverage_code[_coverage_code_size];
 
 EXTERN_C_LINKAGE_START
-CppTestCoverageInfo __CPTR_cui_4109280699_482472_208426541 = 
+CppTestCoverageInfo __CPTR_cui_4109280699_490368_210876466 = 
 {
     /*id=*/0U,
-    /*externalId=*/{187, 165, 168, 92, 12, 0, 0, 0}, 
+    /*externalId=*/{187, 165, 128, 123, 12, 0, 0, 0}, 
     /*idAssociationWasSent=*/0,
     /*prev=*/0, 
     /*covDataUnitSize=*/_coverage_data_unit_size,
@@ -55,7 +55,7 @@ CppTestCoverageInfo __CPTR_cui_4109280699_482472_208426541 =
 };
 EXTERN_C_LINKAGE_END
 
-#define __CPTR_cui &__CPTR_cui_4109280699_482472_208426541
+#define __CPTR_cui &__CPTR_cui_4109280699_490368_210876466
 
 
 #define _cpptest_strdata_var(id, bogus) _cpptest_strdata[id]
@@ -78,7 +78,7 @@ return dividend / divisor;
 
 
 #if CPPTEST_USE_GLOBAL_AUTO_FINALIZER
-static __CPTR_Finalizer_4109280699_482472_208426541 __CPTR_finalizer;
+static __CPTR_Finalizer_4109280699_490368_210876466 __CPTR_finalizer;
 #endif
 
 

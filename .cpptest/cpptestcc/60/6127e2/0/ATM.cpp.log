@@ -1,11 +1,11 @@
-[2026-01-30 20:13:44][482272][../libs/cpptestcc/src/Cpptestcc.cc:458] [cpptestcc] Command line: /opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/bin/engine/bin/cpptestcc1 -compiler gcc_13-64 -line-coverage -- g++ -g -D_FORTIFY_SOURCE=2 -O2 -std=c++17 -Wall -DSUPPORTS_CPP17 -Iinclude -o obj/ATM.o -c ATM.cpp 
-[2026-01-30 20:13:44][482272][../libs/cpptestcc/src/Coverage.cc:198] [cpptestcc] Preparing code instrumentation for ATM.cpp
-[2026-01-30 20:13:44][482272][../libs/cpptestcc/src/Coverage.cc:203] [cpptestcc] Source file path (absolute): /home/dx/src/demo-eclipse/ATM.cpp
-[2026-01-30 20:13:44][482272][../libs/cpptestcc/src/Coverage.cc:204] [cpptestcc] Source file path (relative): ATM.cpp
-[2026-01-30 20:13:44][482272][../libs/cpptestcc/src/CmdlnTools.cc:388] [cpptestcc] Executing xharness for file: ATM.cpp
-[2026-01-30 20:13:44][482272][../libs/cpptestcc/src/CmdlnTools.cc:120] [cpptestcc] Executing command: "/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/bin/engine/bin/xharness" "--dtp=true" "--input=ATM.cpp" "--outputFileName=./.cpptest/cpptestcc/1769775224148_482272/0/ATM.cpp" "--compiler-cfg-file=/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/bin/engine/etc/compilers/gcc_13-64/cpp.psrc" "--preprocessorExecutable=g++" "--psrc=./.cpptest/cpptestcc/1769775224148_482272/0/xharness.psrc"  --native-options-start -g -D_FORTIFY_SOURCE=2 -O2 -std=c++17 -Wall -DSUPPORTS_CPP17 -Iinclude -o obj/ATM.o -c  --native-options-end
-[2026-01-30 20:13:45][482272][../libs/cpptestcc/src/CmdlnTools.cc:155] [cpptestcc] Command finished with exit status: 0
-[2026-01-30 20:13:45][482272][../libs/cpptestcc/src/CmdlnTools.cc:140] xharness=0
-[2026-01-30 20:13:45][482272][../libs/cpptestcc/src/CmdlnTools.cc:120] [cpptestcc] Executing command: g++ -I/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/runtime/include -g -D_FORTIFY_SOURCE=2 -O2 -std=c++17 -DSUPPORTS_CPP17 -Iinclude -o obj/ATM.o -c ./.cpptest/cpptestcc/1769775224148_482272/0/ATM.cpp 
-[2026-01-30 20:13:46][482272][../libs/cpptestcc/src/CmdlnTools.cc:155] [cpptestcc] Command finished with exit status: 0
-[2026-01-30 20:13:46][482272][../libs/cpptestcc/src/CmdlnTools.cc:140] compiler=0
+[2026-01-30 20:54:32][490155][../libs/cpptestcc/src/Cpptestcc.cc:458] [cpptestcc] Command line: /opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/bin/engine/bin/cpptestcc1 -compiler gcc_13-64 -line-coverage -statement-coverage -block-coverage -decision-coverage -simple-condition-coverage -mcdc-coverage -call-coverage -- g++ -g -D_FORTIFY_SOURCE=2 -O2 -std=c++17 -Wall -DSUPPORTS_CPP17 -Iinclude -o obj/ATM.o -c ATM.cpp 
+[2026-01-30 20:54:32][490155][../libs/cpptestcc/src/Coverage.cc:198] [cpptestcc] Preparing code instrumentation for ATM.cpp
+[2026-01-30 20:54:32][490155][../libs/cpptestcc/src/Coverage.cc:203] [cpptestcc] Source file path (absolute): /home/dx/src/demo-eclipse/ATM.cpp
+[2026-01-30 20:54:32][490155][../libs/cpptestcc/src/Coverage.cc:204] [cpptestcc] Source file path (relative): ATM.cpp
+[2026-01-30 20:54:32][490155][../libs/cpptestcc/src/CmdlnTools.cc:388] [cpptestcc] Executing xharness for file: ATM.cpp
+[2026-01-30 20:54:32][490155][../libs/cpptestcc/src/CmdlnTools.cc:120] [cpptestcc] Executing command: "/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/bin/engine/bin/xharness" "--dtp=true" "--input=ATM.cpp" "--outputFileName=./.cpptest/cpptestcc/1769777672842_490155/0/ATM.cpp" "--compiler-cfg-file=/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/bin/engine/etc/compilers/gcc_13-64/cpp.psrc" "--preprocessorExecutable=g++" "--psrc=./.cpptest/cpptestcc/1769777672842_490155/0/xharness.psrc"  --native-options-start -g -D_FORTIFY_SOURCE=2 -O2 -std=c++17 -Wall -DSUPPORTS_CPP17 -Iinclude -o obj/ATM.o -c  --native-options-end
+[2026-01-30 20:54:34][490155][../libs/cpptestcc/src/CmdlnTools.cc:155] [cpptestcc] Command finished with exit status: 0
+[2026-01-30 20:54:34][490155][../libs/cpptestcc/src/CmdlnTools.cc:140] xharness=0
+[2026-01-30 20:54:34][490155][../libs/cpptestcc/src/CmdlnTools.cc:120] [cpptestcc] Executing command: g++ -I/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/runtime/include -g -D_FORTIFY_SOURCE=2 -O2 -std=c++17 -DSUPPORTS_CPP17 -Iinclude -o obj/ATM.o -c ./.cpptest/cpptestcc/1769777672842_490155/0/ATM.cpp 
+[2026-01-30 20:54:34][490155][../libs/cpptestcc/src/CmdlnTools.cc:155] [cpptestcc] Command finished with exit status: 0
+[2026-01-30 20:54:34][490155][../libs/cpptestcc/src/CmdlnTools.cc:140] compiler=0

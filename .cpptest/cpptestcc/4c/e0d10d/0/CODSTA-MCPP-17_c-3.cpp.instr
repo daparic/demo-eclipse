@@ -13,14 +13,14 @@ struct __CPTR_Dummy_Type {
 
 
 
-struct __CPTR_Finalizer_3168738522_482409_208422864
+struct __CPTR_Finalizer_3168738522_490274_210872046
 {
-    __CPTR_Finalizer_3168738522_482409_208422864()
+    __CPTR_Finalizer_3168738522_490274_210872046()
     {
         cpptestAutoFinalizerConstructor();
     }
 
-    ~__CPTR_Finalizer_3168738522_482409_208422864()
+    ~__CPTR_Finalizer_3168738522_490274_210872046()
     {
         cpptestAutoFinalizerDestructor();
     }
@@ -34,16 +34,16 @@ struct __CPTR_Finalizer_3168738522_482409_208422864
     
 
 
-#define _coverage_code_size (1 + (429) / (sizeof(unsigned char) * 8))
-#define _coverage_func_data_offset 276
+#define _coverage_code_size (1 + (773) / (sizeof(unsigned char) * 8))
+#define _coverage_func_data_offset 620
 
 static unsigned char _coverage_code[_coverage_code_size];
 
 EXTERN_C_LINKAGE_START
-CppTestCoverageInfo __CPTR_cui_3168738522_482409_208422864 = 
+CppTestCoverageInfo __CPTR_cui_3168738522_490274_210872046 = 
 {
     /*id=*/0U,
-    /*externalId=*/{218, 28, 105, 92, 12, 0, 0, 0}, 
+    /*externalId=*/{218, 28, 34, 123, 12, 0, 0, 0}, 
     /*idAssociationWasSent=*/0,
     /*prev=*/0, 
     /*covDataUnitSize=*/_coverage_data_unit_size,
@@ -55,7 +55,7 @@ CppTestCoverageInfo __CPTR_cui_3168738522_482409_208422864 =
 };
 EXTERN_C_LINKAGE_END
 
-#define __CPTR_cui &__CPTR_cui_3168738522_482409_208422864
+#define __CPTR_cui &__CPTR_cui_3168738522_490274_210872046
 
 
 #define _cpptest_strdata_var(id, bogus) _cpptest_strdata[id]
@@ -84,7 +84,7 @@ typedef __decltype((nullptr)) nullptr_t;
 __attribute((__noreturn__, __always_inline__)) inline void __terminate() noexcept 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 1);cpptestCoverageStmt(1U, 1 + 0, __CPTR_cui, 1);
 void terminate() noexcept __attribute((__noreturn__)); cpptestCoverageStmt(2U, 1 + 0, __CPTR_cui, 1);
-terminate(); 
+((void)cpptestCoverageCall(1U, 1 + 2, __CPTR_cui, 1), terminate()); 
 } 
 #pragma GCC visibility pop
 }
@@ -5078,7 +5078,7 @@ struct __uses_alloc_base { };
 
 struct __uses_alloc0 : public __uses_alloc_base { 
 
-struct _Sink { void operator=(const void *) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 2);cpptestCoverageStmt(1U, 3 + 0, __CPTR_cui, 2);} } _M_a; 
+struct _Sink { void operator=(const void *) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 2);cpptestCoverageStmt(1U, 4 + 0, __CPTR_cui, 2);} } _M_a; 
 }; 
 
 template < typename _Alloc > 
@@ -6112,7 +6112,7 @@ template<> class tuple< >  {
 
 
 
-public: void swap(std::tuple< >  &) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 3);cpptestCoverageStmt(1U, 4 + 0, __CPTR_cui, 3);} 
+public: void swap(std::tuple< >  &) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 3);cpptestCoverageStmt(1U, 5 + 0, __CPTR_cui, 3);} 
 # 1226
 tuple() = default;
 
@@ -7061,55 +7061,55 @@ operator () (_Tp * __p) const noexcept
 { return reinterpret_cast < size_t > (__p) ; } 
 } ;
 # 125 "/usr/include/c++/13/bits/functional_hash.h" 3
-template<> struct hash< bool>  : public __hash_base< size_t, bool>  { size_t operator()(bool __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 4);cpptestCoverageStmt(1U, 5 + 0, __CPTR_cui, 4);return static_cast< size_t>(__val); } }; 
+template<> struct hash< bool>  : public __hash_base< size_t, bool>  { size_t operator()(bool __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 4);cpptestCoverageStmt(1U, 6 + 0, __CPTR_cui, 4);return static_cast< size_t>((bool)cpptestCoverageCond((__val), 1, 6 + 1, 6 + 2, __CPTR_cui, _CppTest_funcId, 4)); } }; 
 
 
-template<> struct hash< char>  : public __hash_base< size_t, char>  { size_t operator()(char __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 5);cpptestCoverageStmt(1U, 6 + 0, __CPTR_cui, 5);return static_cast< size_t>(__val); } }; 
+template<> struct hash< char>  : public __hash_base< size_t, char>  { size_t operator()(char __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 5);cpptestCoverageStmt(1U, 9 + 0, __CPTR_cui, 5);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< signed char>  : public __hash_base< size_t, signed char>  { size_t operator()(signed char __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 6);cpptestCoverageStmt(1U, 7 + 0, __CPTR_cui, 6);return static_cast< size_t>(__val); } }; 
+template<> struct hash< signed char>  : public __hash_base< size_t, signed char>  { size_t operator()(signed char __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 6);cpptestCoverageStmt(1U, 10 + 0, __CPTR_cui, 6);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< unsigned char>  : public __hash_base< size_t, unsigned char>  { size_t operator()(unsigned char __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 7);cpptestCoverageStmt(1U, 8 + 0, __CPTR_cui, 7);return static_cast< size_t>(__val); } }; 
+template<> struct hash< unsigned char>  : public __hash_base< size_t, unsigned char>  { size_t operator()(unsigned char __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 7);cpptestCoverageStmt(1U, 11 + 0, __CPTR_cui, 7);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< wchar_t>  : public __hash_base< size_t, wchar_t>  { size_t operator()(wchar_t __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 8);cpptestCoverageStmt(1U, 9 + 0, __CPTR_cui, 8);return static_cast< size_t>(__val); } }; 
+template<> struct hash< wchar_t>  : public __hash_base< size_t, wchar_t>  { size_t operator()(wchar_t __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 8);cpptestCoverageStmt(1U, 12 + 0, __CPTR_cui, 8);return static_cast< size_t>(__val); } }; 
 # 145
-template<> struct hash< char16_t>  : public __hash_base< size_t, char16_t>  { size_t operator()(char16_t __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 9);cpptestCoverageStmt(1U, 10 + 0, __CPTR_cui, 9);return static_cast< size_t>(__val); } }; 
+template<> struct hash< char16_t>  : public __hash_base< size_t, char16_t>  { size_t operator()(char16_t __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 9);cpptestCoverageStmt(1U, 13 + 0, __CPTR_cui, 9);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< char32_t>  : public __hash_base< size_t, char32_t>  { size_t operator()(char32_t __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 10);cpptestCoverageStmt(1U, 11 + 0, __CPTR_cui, 10);return static_cast< size_t>(__val); } }; 
+template<> struct hash< char32_t>  : public __hash_base< size_t, char32_t>  { size_t operator()(char32_t __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 10);cpptestCoverageStmt(1U, 14 + 0, __CPTR_cui, 10);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< short>  : public __hash_base< size_t, short>  { size_t operator()(short __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 11);cpptestCoverageStmt(1U, 12 + 0, __CPTR_cui, 11);return static_cast< size_t>(__val); } }; 
+template<> struct hash< short>  : public __hash_base< size_t, short>  { size_t operator()(short __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 11);cpptestCoverageStmt(1U, 15 + 0, __CPTR_cui, 11);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< int>  : public __hash_base< size_t, int>  { size_t operator()(int __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 12);cpptestCoverageStmt(1U, 13 + 0, __CPTR_cui, 12);return static_cast< size_t>(__val); } }; 
+template<> struct hash< int>  : public __hash_base< size_t, int>  { size_t operator()(int __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 12);cpptestCoverageStmt(1U, 16 + 0, __CPTR_cui, 12);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< long>  : public __hash_base< size_t, long>  { size_t operator()(long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 13);cpptestCoverageStmt(1U, 14 + 0, __CPTR_cui, 13);return static_cast< size_t>(__val); } }; 
+template<> struct hash< long>  : public __hash_base< size_t, long>  { size_t operator()(long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 13);cpptestCoverageStmt(1U, 17 + 0, __CPTR_cui, 13);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< long long>  : public __hash_base< size_t, long long>  { size_t operator()(long long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 14);cpptestCoverageStmt(1U, 15 + 0, __CPTR_cui, 14);return static_cast< size_t>(__val); } }; 
+template<> struct hash< long long>  : public __hash_base< size_t, long long>  { size_t operator()(long long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 14);cpptestCoverageStmt(1U, 18 + 0, __CPTR_cui, 14);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< unsigned short>  : public __hash_base< size_t, unsigned short>  { size_t operator()(unsigned short __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 15);cpptestCoverageStmt(1U, 16 + 0, __CPTR_cui, 15);return static_cast< size_t>(__val); } }; 
+template<> struct hash< unsigned short>  : public __hash_base< size_t, unsigned short>  { size_t operator()(unsigned short __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 15);cpptestCoverageStmt(1U, 19 + 0, __CPTR_cui, 15);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< unsigned>  : public __hash_base< size_t, unsigned>  { size_t operator()(unsigned __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 16);cpptestCoverageStmt(1U, 17 + 0, __CPTR_cui, 16);return static_cast< size_t>(__val); } }; 
+template<> struct hash< unsigned>  : public __hash_base< size_t, unsigned>  { size_t operator()(unsigned __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 16);cpptestCoverageStmt(1U, 20 + 0, __CPTR_cui, 16);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< unsigned long>  : public __hash_base< size_t, unsigned long>  { size_t operator()(unsigned long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 17);cpptestCoverageStmt(1U, 18 + 0, __CPTR_cui, 17);return static_cast< size_t>(__val); } }; 
+template<> struct hash< unsigned long>  : public __hash_base< size_t, unsigned long>  { size_t operator()(unsigned long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 17);cpptestCoverageStmt(1U, 21 + 0, __CPTR_cui, 17);return static_cast< size_t>(__val); } }; 
 
 
-template<> struct hash< unsigned long long>  : public __hash_base< size_t, unsigned long long>  { size_t operator()(unsigned long long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 18);cpptestCoverageStmt(1U, 19 + 0, __CPTR_cui, 18);return static_cast< size_t>(__val); } }; 
+template<> struct hash< unsigned long long>  : public __hash_base< size_t, unsigned long long>  { size_t operator()(unsigned long long __val) const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 18);cpptestCoverageStmt(1U, 22 + 0, __CPTR_cui, 18);return static_cast< size_t>(__val); } }; 
 # 201 "/usr/include/c++/13/bits/functional_hash.h" 3
 struct _Hash_impl { 
 
 
 static size_t hash(const void *__ptr, size_t __clength, size_t 
 __seed = static_cast< size_t>(0xc70f6907UL)) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 19);cpptestCoverageStmt(1U, 20 + 0, __CPTR_cui, 19);return _Hash_bytes(__ptr, __clength, __seed); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 19);cpptestCoverageStmt(1U, 23 + 0, __CPTR_cui, 19);return ((void)cpptestCoverageCall(1U, 23 + 1, __CPTR_cui, 19), _Hash_bytes(__ptr, __clength, __seed)); } 
 
 template < typename _Tp > 
 static size_t 
@@ -7128,7 +7128,7 @@ struct _Fnv_hash_impl {
 
 static size_t hash(const void *__ptr, size_t __clength, size_t 
 __seed = static_cast< size_t>(2166136261UL)) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 20);cpptestCoverageStmt(1U, 21 + 0, __CPTR_cui, 20);return _Fnv_hash_bytes(__ptr, __clength, __seed); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 20);cpptestCoverageStmt(1U, 25 + 0, __CPTR_cui, 20);return ((void)cpptestCoverageCall(1U, 25 + 1, __CPTR_cui, 20), _Fnv_hash_bytes(__ptr, __clength, __seed)); } 
 
 template < typename _Tp > 
 static size_t 
@@ -7147,9 +7147,9 @@ template<> struct hash< float>  : public __hash_base< size_t, float>  {
 
 
 size_t operator()(float __val) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 21);cpptestCoverageStmt(1U, 22 + 0, __CPTR_cui, 21);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 21);cpptestCoverageStmt(1U, 27 + 0, __CPTR_cui, 21);
 
-return (__val != (0.0F)) ? std::_Hash_impl::hash(__val) : 0; 
+return (bool)cpptestCoverageCond((__val != (0.0F)), 1, 27 + 1, 27 + 2, __CPTR_cui, _CppTest_funcId, 21) ? ((void)cpptestCoverageCall(1U, 27 + 3, __CPTR_cui, 21), std::_Hash_impl::hash(__val)) : 0; 
 } 
 }; 
 
@@ -7159,9 +7159,9 @@ template<> struct hash< double>  : public __hash_base< size_t, double>  {
 
 
 size_t operator()(double __val) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 22);cpptestCoverageStmt(1U, 23 + 0, __CPTR_cui, 22);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 22);cpptestCoverageStmt(1U, 31 + 0, __CPTR_cui, 22);
 
-return (__val != (0.0)) ? std::_Hash_impl::hash(__val) : 0; 
+return (bool)cpptestCoverageCond((__val != (0.0)), 1, 31 + 1, 31 + 2, __CPTR_cui, _CppTest_funcId, 22) ? ((void)cpptestCoverageCall(1U, 31 + 3, __CPTR_cui, 22), std::_Hash_impl::hash(__val)) : 0; 
 } 
 }; 
 
@@ -7180,7 +7180,7 @@ template<> struct hash< nullptr_t>  : public __hash_base< size_t, nullptr_t>  {
 
 
 size_t operator()(nullptr_t) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 23);cpptestCoverageStmt(1U, 24 + 0, __CPTR_cui, 23);return 0; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 23);cpptestCoverageStmt(1U, 35 + 0, __CPTR_cui, 23);return 0; } 
 }; 
 # 294 "/usr/include/c++/13/bits/functional_hash.h" 3
 template < typename _Hash > 
@@ -7510,7 +7510,7 @@ namespace std __attribute((__visibility__("default"))) {
 class exception { 
 
 
-public: exception() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 24);cpptestCoverageStmt(1U, 25 + 0, __CPTR_cui, 24);} 
+public: exception() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 24);cpptestCoverageStmt(1U, 36 + 0, __CPTR_cui, 24);} 
 virtual ~exception() noexcept; 
 
 exception(const exception &) = default;
@@ -7536,7 +7536,7 @@ namespace std {
 class bad_alloc : public exception { 
 
 
-public: bad_alloc() throw() { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 25);cpptestCoverageStmt(1U, 26 + 0, __CPTR_cui, 25);} 
+public: bad_alloc() throw() { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 25);cpptestCoverageStmt(1U, 37 + 0, __CPTR_cui, 25);} 
 
 
 bad_alloc(const bad_alloc &) = default;
@@ -7555,7 +7555,7 @@ virtual const char *what() const throw();
 class bad_array_new_length : public bad_alloc { 
 
 
-public: bad_array_new_length() throw() { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 26);cpptestCoverageStmt(1U, 27 + 0, __CPTR_cui, 26);} 
+public: bad_array_new_length() throw() { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 26);cpptestCoverageStmt(1U, 38 + 0, __CPTR_cui, 26);} 
 
 
 
@@ -7638,13 +7638,13 @@ void operator delete(void *, std::size_t, std::align_val_t) noexcept __attribute
 void operator delete[](void *, std::size_t, std::align_val_t) noexcept __attribute((__externally_visible__)); 
 # 174
 [[__nodiscard__]] inline void *operator new(std::size_t, void *__p) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 27);cpptestCoverageStmt(1U, 28 + 0, __CPTR_cui, 27);return __p; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 27);cpptestCoverageStmt(1U, 39 + 0, __CPTR_cui, 27);return __p; } 
 [[__nodiscard__]] inline void *operator new[](std::size_t, void *__p) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 28);cpptestCoverageStmt(1U, 29 + 0, __CPTR_cui, 28);return __p; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 28);cpptestCoverageStmt(1U, 40 + 0, __CPTR_cui, 28);return __p; } 
 
 
-inline void operator delete(void *, void *) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 29);cpptestCoverageStmt(1U, 30 + 0, __CPTR_cui, 29);} 
-inline void operator delete[](void *, void *) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 30);cpptestCoverageStmt(1U, 31 + 0, __CPTR_cui, 30);} 
+inline void operator delete(void *, void *) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 29);cpptestCoverageStmt(1U, 41 + 0, __CPTR_cui, 29);} 
+inline void operator delete[](void *, void *) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 30);cpptestCoverageStmt(1U, 42 + 0, __CPTR_cui, 30);} 
 
 }
 
@@ -7704,7 +7704,7 @@ public: virtual ~type_info();
 
 
 const char *name() const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 31);cpptestCoverageStmt(1U, 32 + 0, __CPTR_cui, 31);return (__name[0] == '*') ? __name + 1 : __name; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 31);cpptestCoverageStmt(1U, 43 + 0, __CPTR_cui, 31);return (bool)cpptestCoverageCond((__name[0] == '*'), 1, 43 + 1, 43 + 2, __CPTR_cui, _CppTest_funcId, 31) ? __name + 1 : __name; } 
 
 
 
@@ -7715,14 +7715,14 @@ inline bool operator==(const type_info & __arg) const noexcept;
 
 
 bool operator!=(const type_info &__arg) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 32);cpptestCoverageStmt(1U, 33 + 0, __CPTR_cui, 32);return !this->operator==(__arg); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 32);cpptestCoverageStmt(1U, 46 + 0, __CPTR_cui, 32);return !cpptestCoverageCond((this->operator==(__arg)), 1, 46 + 1, 46 + 2, __CPTR_cui, _CppTest_funcId, 32); } 
 
 
 
 size_t hash_code() const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 33);cpptestCoverageStmt(1U, 34 + 0, __CPTR_cui, 33);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 33);cpptestCoverageStmt(1U, 49 + 0, __CPTR_cui, 33);
 
-return _Hash_bytes(this->name(), __builtin_strlen(this->name()), static_cast< size_t>(0xc70f6907UL)); 
+return ((void)cpptestCoverageCall(1U, 49 + 1, __CPTR_cui, 33), _Hash_bytes(((void)cpptestCoverageCall(2U, 49 + 1, __CPTR_cui, 33), this->name()), __builtin_strlen(((void)cpptestCoverageCall(3U, 49 + 1, __CPTR_cui, 33), this->name())), static_cast< size_t>(0xc70f6907UL))); 
 
 
 
@@ -7746,7 +7746,7 @@ virtual bool __do_upcast(const __cxxabiv1::__class_type_info * __target, void **
 
 protected: const char *__name; 
 
-explicit type_info(const char *__n) : __name(__n) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 34);cpptestCoverageStmt(1U, 35 + 0, __CPTR_cui, 34);} 
+explicit type_info(const char *__n) : __name(__n) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 34);cpptestCoverageStmt(1U, 53 + 0, __CPTR_cui, 34);} 
 
 
 
@@ -7764,10 +7764,10 @@ inline bool type_info::before(const type_info &__arg) const noexcept
 
 
 
-if (((void)cpptestCoverageStmt(1U, 36 + 0, __CPTR_cui, 35), __name[0] != '*' || __arg.__name[0] != '*')) {cpptestCoverageStmt(2U, 36 + 0, __CPTR_cui, 35);
-return __builtin_strcmp(__name, __arg.__name) < 0; }  cpptestCoverageStmt(3U, 36 + 0, __CPTR_cui, 35);
+if (((void)cpptestCoverageStmt(1U, 54 + 0, __CPTR_cui, 35), cpptestCoverageCond((__name[0] != '*'), 1, 54 + 7, 54 + 8, __CPTR_cui, _CppTest_funcId, 35) || cpptestCoverageCond((__arg.__name[0] != '*'), 2, 54 + 9, 54 + 10, __CPTR_cui, _CppTest_funcId, 35))) {cpptestCoverageBlock(2, 54 + 3, __CPTR_cui, _CppTest_funcId, 35);cpptestCoverageStmt(2U, 54 + 0, __CPTR_cui, 35);
+return (bool)cpptestCoverageCond((__builtin_strcmp(__name, __arg.__name) < 0), 3, 54 + 11, 54 + 12, __CPTR_cui, _CppTest_funcId, 35); }  cpptestCoverageBlock(4, 54 + 3, __CPTR_cui, _CppTest_funcId, 35);cpptestCoverageStmt(3U, 54 + 0, __CPTR_cui, 35);
 # 187 "/usr/include/c++/13/typeinfo" 3
-return __name < __arg.__name; 
+return (bool)cpptestCoverageCond((__name < __arg.__name), 4, 54 + 13, 54 + 14, __CPTR_cui, _CppTest_funcId, 35); 
 } 
 
 
@@ -7775,13 +7775,13 @@ return __name < __arg.__name;
 
 inline bool type_info::operator==(const type_info &__arg) const noexcept 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 36);
-if (((void)cpptestCoverageStmt(1U, 39 + 0, __CPTR_cui, 36), std::__is_constant_evaluated())) {cpptestCoverageStmt(2U, 39 + 0, __CPTR_cui, 36);
-return this == &__arg; }  
+if (((void)cpptestCoverageCall(1U, 71 + 26, __CPTR_cui, 36), ((void)cpptestCoverageStmt(1U, 71 + 0, __CPTR_cui, 36), (bool)cpptestCoverageCond((std::__is_constant_evaluated()), 1, 71 + 12, 71 + 13, __CPTR_cui, _CppTest_funcId, 36)))) {cpptestCoverageBlock(2, 71 + 5, __CPTR_cui, _CppTest_funcId, 36);cpptestCoverageStmt(2U, 71 + 0, __CPTR_cui, 36);
+return (bool)cpptestCoverageCond((this == &__arg), 2, 71 + 14, 71 + 15, __CPTR_cui, _CppTest_funcId, 36); }  
 
-if (((void)cpptestCoverageStmt(3U, 39 + 0, __CPTR_cui, 36), __name == __arg.__name)) {cpptestCoverageStmt(4U, 39 + 0, __CPTR_cui, 36);
-return true; }  cpptestCoverageStmt(5U, 39 + 0, __CPTR_cui, 36);
+if (((void)cpptestCoverageBlock(4, 71 + 5, __CPTR_cui, _CppTest_funcId, 36), ((void)cpptestCoverageStmt(3U, 71 + 0, __CPTR_cui, 36), (bool)cpptestCoverageCond((__name == __arg.__name), 3, 71 + 16, 71 + 17, __CPTR_cui, _CppTest_funcId, 36)))) {cpptestCoverageBlock(5, 71 + 5, __CPTR_cui, _CppTest_funcId, 36);cpptestCoverageStmt(4U, 71 + 0, __CPTR_cui, 36);
+return true; }  cpptestCoverageBlock(7, 71 + 5, __CPTR_cui, _CppTest_funcId, 36);cpptestCoverageStmt(5U, 71 + 0, __CPTR_cui, 36);
 # 206
-return __name[0] != '*' && __builtin_strcmp(__name, __arg.name()) == 0; 
+return cpptestCoverageCond((__name[0] != '*'), 4, 71 + 18, 71 + 19, __CPTR_cui, _CppTest_funcId, 36) && cpptestCoverageCond((__builtin_strcmp(__name, ((void)cpptestCoverageCall(2U, 71 + 26, __CPTR_cui, 36), __arg.name())) == 0), 5, 71 + 20, 71 + 21, __CPTR_cui, _CppTest_funcId, 36); 
 
 
 
@@ -7790,7 +7790,7 @@ return __name[0] != '*' && __builtin_strcmp(__name, __arg.name()) == 0;
 class bad_cast : public exception { 
 
 
-public: bad_cast() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 37);cpptestCoverageStmt(1U, 44 + 0, __CPTR_cui, 37);} 
+public: bad_cast() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 37);cpptestCoverageStmt(1U, 99 + 0, __CPTR_cui, 37);} 
 
 
 
@@ -7803,7 +7803,7 @@ virtual const char *what() const noexcept;
 class bad_typeid : public exception { 
 
 
-public: bad_typeid() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 38);cpptestCoverageStmt(1U, 45 + 0, __CPTR_cui, 38);} 
+public: bad_typeid() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 38);cpptestCoverageStmt(1U, 100 + 0, __CPTR_cui, 38);} 
 
 
 
@@ -7916,8 +7916,8 @@ void (_Undefined_class::*_M_member_pointer)(void);
 
 union [[gnu::may_alias]] _Any_data { 
 
-void *_M_access() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 39);cpptestCoverageStmt(1U, 46 + 0, __CPTR_cui, 39);return &((_M_pod_data)[0]); } 
-const void *_M_access() const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 40);cpptestCoverageStmt(1U, 47 + 0, __CPTR_cui, 40);return &((_M_pod_data)[0]); } 
+void *_M_access() noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 39);cpptestCoverageStmt(1U, 101 + 0, __CPTR_cui, 39);return &((_M_pod_data)[0]); } 
+const void *_M_access() const noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 40);cpptestCoverageStmt(1U, 102 + 0, __CPTR_cui, 40);return &((_M_pod_data)[0]); } 
 
 template < typename _Tp > 
 _Tp & 
@@ -8074,11 +8074,11 @@ _Function_base() = default;
 
 ~_Function_base() 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 41);
-if (((void)cpptestCoverageStmt(1U, 48 + 0, __CPTR_cui, 41), _M_manager)) {cpptestCoverageStmt(2U, 48 + 0, __CPTR_cui, 41);
-(_M_manager)(_M_functor, _M_functor, __destroy_functor); }  
+if (((void)cpptestCoverageStmt(1U, 103 + 0, __CPTR_cui, 41), (bool)cpptestCoverageCond(((bool)(_M_manager)), 1, 103 + 5, 103 + 6, __CPTR_cui, _CppTest_funcId, 41))) {cpptestCoverageBlock(2, 103 + 2, __CPTR_cui, _CppTest_funcId, 41);cpptestCoverageStmt(2U, 103 + 0, __CPTR_cui, 41);
+((void)cpptestCoverageCall(1U, 103 + 11, __CPTR_cui, 41), (bool)cpptestCoverageCond(((_M_manager)(_M_functor, _M_functor, __destroy_functor)), 2, 103 + 7, 103 + 8, __CPTR_cui, _CppTest_funcId, 41)); }  cpptestCoverageBlock(3, 103 + 2, __CPTR_cui, _CppTest_funcId, 41);
 } 
 
-bool _M_empty() const { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 42);cpptestCoverageStmt(1U, 50 + 0, __CPTR_cui, 42);return !_M_manager; } 
+bool _M_empty() const { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 42);cpptestCoverageStmt(1U, 115 + 0, __CPTR_cui, 42);return !cpptestCoverageCond(((bool)(_M_manager)), 1, 115 + 1, 115 + 2, __CPTR_cui, _CppTest_funcId, 42); } 
 
 using _Manager_type = bool (*)(_Any_data &, const _Any_data &, _Manager_operation); 
 
@@ -8141,7 +8141,7 @@ template<> class _Function_handler< void, void>  {
 
 
 public: static bool _M_manager(_Any_data &, const _Any_data &, _Manager_operation) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 43);cpptestCoverageStmt(1U, 51 + 0, __CPTR_cui, 43);return false; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 43);cpptestCoverageStmt(1U, 118 + 0, __CPTR_cui, 43);return false; } 
 }; 
 # 317
 template < typename _Signature , typename _Functor , 
@@ -10701,7 +10701,7 @@ struct _Iter_less_val {
 
 constexpr _Iter_less_val() = default;
 # 63
-explicit _Iter_less_val(_Iter_less_iter) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 44);cpptestCoverageStmt(1U, 52 + 0, __CPTR_cui, 44);} 
+explicit _Iter_less_val(_Iter_less_iter) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 44);cpptestCoverageStmt(1U, 119 + 0, __CPTR_cui, 44);} 
 
 template < typename _Iterator , typename _Value > 
 
@@ -10713,19 +10713,19 @@ operator () (_Iterator __it , _Value & __val) const
 
 
 inline _Iter_less_val __iter_less_val() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 45);cpptestCoverageStmt(1U, 53 + 0, __CPTR_cui, 45);return _Iter_less_val(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 45);cpptestCoverageStmt(1U, 120 + 0, __CPTR_cui, 45);return _Iter_less_val(); } 
 
 
 
 inline _Iter_less_val __iter_comp_val(_Iter_less_iter) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 46);cpptestCoverageStmt(1U, 54 + 0, __CPTR_cui, 46);return _Iter_less_val(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 46);cpptestCoverageStmt(1U, 121 + 0, __CPTR_cui, 46);return _Iter_less_val(); } 
 
 struct _Val_less_iter { 
 
 
 constexpr _Val_less_iter() = default;
 # 92
-explicit _Val_less_iter(_Iter_less_iter) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 47);cpptestCoverageStmt(1U, 55 + 0, __CPTR_cui, 47);} 
+explicit _Val_less_iter(_Iter_less_iter) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 47);cpptestCoverageStmt(1U, 122 + 0, __CPTR_cui, 47);} 
 
 template < typename _Value , typename _Iterator > 
 
@@ -10737,12 +10737,12 @@ operator () (_Value & __val , _Iterator __it) const
 
 
 inline _Val_less_iter __val_less_iter() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 48);cpptestCoverageStmt(1U, 56 + 0, __CPTR_cui, 48);return _Val_less_iter(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 48);cpptestCoverageStmt(1U, 123 + 0, __CPTR_cui, 48);return _Val_less_iter(); } 
 
 
 
 inline _Val_less_iter __val_comp_iter(_Iter_less_iter) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 49);cpptestCoverageStmt(1U, 57 + 0, __CPTR_cui, 49);return _Val_less_iter(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 49);cpptestCoverageStmt(1U, 124 + 0, __CPTR_cui, 49);return _Val_less_iter(); } 
 
 struct _Iter_equal_to_iter { 
 
@@ -10756,7 +10756,7 @@ operator () (_Iterator1 __it1 , _Iterator2 __it2) const
 
 
 inline _Iter_equal_to_iter __iter_equal_to_iter() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 50);cpptestCoverageStmt(1U, 58 + 0, __CPTR_cui, 50);return _Iter_equal_to_iter(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 50);cpptestCoverageStmt(1U, 125 + 0, __CPTR_cui, 50);return _Iter_equal_to_iter(); } 
 
 struct _Iter_equal_to_val { 
 
@@ -10770,12 +10770,12 @@ operator () (_Iterator __it , _Value & __val) const
 
 
 inline _Iter_equal_to_val __iter_equal_to_val() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 51);cpptestCoverageStmt(1U, 59 + 0, __CPTR_cui, 51);return _Iter_equal_to_val(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 51);cpptestCoverageStmt(1U, 126 + 0, __CPTR_cui, 51);return _Iter_equal_to_val(); } 
 
 
 
 inline _Iter_equal_to_val __iter_comp_val(_Iter_equal_to_iter) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 52);cpptestCoverageStmt(1U, 60 + 0, __CPTR_cui, 52);return _Iter_equal_to_val(); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 52);cpptestCoverageStmt(1U, 127 + 0, __CPTR_cui, 52);return _Iter_equal_to_val(); } 
 
 template < typename _Compare > 
 struct _Iter_comp_iter 
@@ -13723,7 +13723,7 @@ noexcept (is_nothrow_destructible < _Up > :: value)
 static size_type max_size(const allocator_type &) = delete;
 # 688
 [[__gnu__::__always_inline__]] static allocator_type select_on_container_copy_construction(const allocator_type &__rhs) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 53);cpptestCoverageStmt(1U, 61 + 0, __CPTR_cui, 53);return __rhs; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 53);cpptestCoverageStmt(1U, 128 + 0, __CPTR_cui, 53);return __rhs; } 
 }; 
 # 708 "/usr/include/c++/13/bits/alloc_traits.h" 3
 template < typename _Alloc > 
@@ -14241,9 +14241,9 @@ struct _Hash_node_base {
 
 _Hash_node_base *_M_nxt; 
 
-_Hash_node_base() noexcept : _M_nxt() { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 54);cpptestCoverageStmt(1U, 62 + 0, __CPTR_cui, 54);} 
+_Hash_node_base() noexcept : _M_nxt() { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 54);cpptestCoverageStmt(1U, 129 + 0, __CPTR_cui, 54);} 
 
-_Hash_node_base(_Hash_node_base *__next) noexcept : _M_nxt(__next) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 55);cpptestCoverageStmt(1U, 63 + 0, __CPTR_cui, 55);} 
+_Hash_node_base(_Hash_node_base *__next) noexcept : _M_nxt(__next) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 55);cpptestCoverageStmt(1U, 130 + 0, __CPTR_cui, 55);} 
 }; 
 # 323
 template < typename _Value > 
@@ -14442,7 +14442,7 @@ typedef size_t result_type;
 
 result_type operator()(first_argument_type __num, second_argument_type 
 __den) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 56);cpptestCoverageStmt(1U, 64 + 0, __CPTR_cui, 56);return __num % __den; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 56);cpptestCoverageStmt(1U, 131 + 0, __CPTR_cui, 56);return __num % __den; } 
 }; 
 # 536
 struct _Default_ranged_hash { }; 
@@ -14454,11 +14454,11 @@ struct _Prime_rehash_policy {
 using __has_load_factor = true_type; 
 
 _Prime_rehash_policy(float __z = (1.0)) noexcept : _M_max_load_factor(__z), _M_next_resize((0)) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 57);cpptestCoverageStmt(1U, 65 + 0, __CPTR_cui, 57);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 57);cpptestCoverageStmt(1U, 132 + 0, __CPTR_cui, 57);} 
 
 
 float max_load_factor() const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 58);cpptestCoverageStmt(1U, 66 + 0, __CPTR_cui, 58);return _M_max_load_factor; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 58);cpptestCoverageStmt(1U, 133 + 0, __CPTR_cui, 58);return _M_max_load_factor; } 
 
 
 
@@ -14467,7 +14467,7 @@ size_t _M_next_bkt(size_t __n) const;
 
 
 size_t _M_bkt_for_elements(size_t __n) const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 59);cpptestCoverageStmt(1U, 67 + 0, __CPTR_cui, 59);return __builtin_ceil(__n / (double)(_M_max_load_factor)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 59);cpptestCoverageStmt(1U, 134 + 0, __CPTR_cui, 59);return __builtin_ceil(__n / (double)(_M_max_load_factor)); } 
 # 565
 pair< bool, size_t>  _M_need_rehash(size_t __n_bkt, size_t __n_elt, size_t __n_ins) const; 
 
@@ -14476,15 +14476,15 @@ typedef size_t _State;
 
 
 _State _M_state() const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 60);cpptestCoverageStmt(1U, 68 + 0, __CPTR_cui, 60);return _M_next_resize; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 60);cpptestCoverageStmt(1U, 135 + 0, __CPTR_cui, 60);return _M_next_resize; } 
 
 
 void _M_reset() noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 61);cpptestCoverageStmt(1U, 69 + 0, __CPTR_cui, 61);_M_next_resize = 0; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 61);cpptestCoverageStmt(1U, 136 + 0, __CPTR_cui, 61);_M_next_resize = 0; } 
 
 
 void _M_reset(_State __state) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 62);cpptestCoverageStmt(1U, 70 + 0, __CPTR_cui, 62);_M_next_resize = __state; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 62);cpptestCoverageStmt(1U, 137 + 0, __CPTR_cui, 62);_M_next_resize = __state; } 
 
 static const size_t _S_growth_factor = (2); 
 
@@ -14502,18 +14502,18 @@ typedef size_t result_type;
 
 result_type operator()(first_argument_type __num, second_argument_type 
 __den) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 63);cpptestCoverageStmt(1U, 71 + 0, __CPTR_cui, 63);return __num & (__den - 1); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 63);cpptestCoverageStmt(1U, 138 + 0, __CPTR_cui, 63);return __num & (__den - 1); } 
 }; 
 
 
 
 inline size_t __clp2(size_t __n) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 64);cpptestCoverageStmt(1U, 72 + 0, __CPTR_cui, 64);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 64);cpptestCoverageStmt(1U, 139 + 0, __CPTR_cui, 64);
 using __gnu_cxx::__int_traits;
 
-if (((void)cpptestCoverageStmt(2U, 72 + 0, __CPTR_cui, 64), __n < 2)) {cpptestCoverageStmt(3U, 72 + 0, __CPTR_cui, 64);
-return __n; }  cpptestCoverageStmt(4U, 72 + 0, __CPTR_cui, 64);
-const unsigned __lz = (sizeof(size_t) > sizeof(long)) ? __builtin_clzll(__n - 1ULL) : __builtin_clzl(__n - 1UL); cpptestCoverageStmt(5U, 72 + 0, __CPTR_cui, 64);
+if (((void)cpptestCoverageStmt(2U, 139 + 0, __CPTR_cui, 64), (bool)cpptestCoverageCond((__n < 2), 1, 139 + 9, 139 + 10, __CPTR_cui, _CppTest_funcId, 64))) {cpptestCoverageBlock(2, 139 + 5, __CPTR_cui, _CppTest_funcId, 64);cpptestCoverageStmt(3U, 139 + 0, __CPTR_cui, 64);
+return __n; }  cpptestCoverageBlock(4, 139 + 5, __CPTR_cui, _CppTest_funcId, 64);cpptestCoverageStmt(4U, 139 + 0, __CPTR_cui, 64);
+const unsigned __lz = (sizeof(size_t) > sizeof(long)) ? __builtin_clzll(__n - 1ULL) : __builtin_clzl(__n - 1UL); cpptestCoverageStmt(5U, 139 + 0, __CPTR_cui, 64);
 
 
 
@@ -14527,42 +14527,42 @@ struct _Power2_rehash_policy {
 using __has_load_factor = true_type; 
 
 _Power2_rehash_policy(float __z = (1.0)) noexcept : _M_max_load_factor(__z), _M_next_resize((0)) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 65);cpptestCoverageStmt(1U, 77 + 0, __CPTR_cui, 65);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 65);cpptestCoverageStmt(1U, 152 + 0, __CPTR_cui, 65);} 
 
 
 float max_load_factor() const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 66);cpptestCoverageStmt(1U, 78 + 0, __CPTR_cui, 66);return _M_max_load_factor; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 66);cpptestCoverageStmt(1U, 153 + 0, __CPTR_cui, 66);return _M_max_load_factor; } 
 
 
 
 
 size_t _M_next_bkt(size_t __n) noexcept 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 67);
-if (((void)cpptestCoverageStmt(1U, 79 + 0, __CPTR_cui, 67), __n == 0)) {cpptestCoverageStmt(2U, 79 + 0, __CPTR_cui, 67);
+if (((void)cpptestCoverageStmt(1U, 154 + 0, __CPTR_cui, 67), (bool)cpptestCoverageCond((__n == 0), 1, 154 + 25, 154 + 26, __CPTR_cui, _CppTest_funcId, 67))) {cpptestCoverageBlock(2, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(2U, 154 + 0, __CPTR_cui, 67);
 
 
 
-return 1; }  cpptestCoverageStmt(3U, 79 + 0, __CPTR_cui, 67);
+return 1; }  cpptestCoverageBlock(4, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(3U, 154 + 0, __CPTR_cui, 67);
 
-const auto __max_width = std::min< size_t> (sizeof(size_t), 8); cpptestCoverageStmt(4U, 79 + 0, __CPTR_cui, 67);
-const auto __max_bkt = ((size_t)1 << (__max_width * 8 - 1)); cpptestCoverageStmt(5U, 79 + 0, __CPTR_cui, 67);
-size_t __res = __clp2(__n); 
+const auto __max_width = std::min< size_t> (sizeof(size_t), 8); cpptestCoverageStmt(4U, 154 + 0, __CPTR_cui, 67);
+const auto __max_bkt = ((size_t)1 << (__max_width * 8 - 1)); cpptestCoverageStmt(5U, 154 + 0, __CPTR_cui, 67);
+size_t __res = ((void)cpptestCoverageCall(1U, 154 + 41, __CPTR_cui, 67), __clp2(__n)); 
 
-if (((void)cpptestCoverageStmt(6U, 79 + 0, __CPTR_cui, 67), __res == 0)) {cpptestCoverageStmt(7U, 79 + 0, __CPTR_cui, 67);
+if (((void)cpptestCoverageStmt(6U, 154 + 0, __CPTR_cui, 67), (bool)cpptestCoverageCond((__res == 0), 2, 154 + 27, 154 + 28, __CPTR_cui, _CppTest_funcId, 67))) {cpptestCoverageBlock(5, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(7U, 154 + 0, __CPTR_cui, 67);
 __res = __max_bkt; } else 
-if (((void)cpptestCoverageStmt(8U, 79 + 0, __CPTR_cui, 67), __res == 1)) {cpptestCoverageStmt(9U, 79 + 0, __CPTR_cui, 67);
+if (((void)cpptestCoverageBlock(6, 154 + 13, __CPTR_cui, _CppTest_funcId, 67), ((void)cpptestCoverageStmt(8U, 154 + 0, __CPTR_cui, 67), (bool)cpptestCoverageCond((__res == 1), 3, 154 + 29, 154 + 30, __CPTR_cui, _CppTest_funcId, 67)))) {cpptestCoverageBlock(7, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(9U, 154 + 0, __CPTR_cui, 67);
 
 
 
 __res = 2; }    
 
-if (((void)cpptestCoverageStmt(10U, 79 + 0, __CPTR_cui, 67), __res == __max_bkt)) {cpptestCoverageStmt(11U, 79 + 0, __CPTR_cui, 67);
+if (((void)cpptestCoverageBlock(9, 154 + 13, __CPTR_cui, _CppTest_funcId, 67), ((void)cpptestCoverageStmt(10U, 154 + 0, __CPTR_cui, 67), (bool)cpptestCoverageCond((__res == __max_bkt), 4, 154 + 31, 154 + 32, __CPTR_cui, _CppTest_funcId, 67)))) {cpptestCoverageBlock(10, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(11U, 154 + 0, __CPTR_cui, 67);
 
 
 
-_M_next_resize = (size_t)(-1); } else {cpptestCoverageStmt(12U, 79 + 0, __CPTR_cui, 67);
+_M_next_resize = (size_t)(-1); } else {cpptestCoverageBlock(11, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(12U, 154 + 0, __CPTR_cui, 67);
 
-_M_next_resize = __builtin_floor(__res * (double)(_M_max_load_factor)); }  cpptestCoverageStmt(13U, 79 + 0, __CPTR_cui, 67);
+_M_next_resize = __builtin_floor(__res * (double)(_M_max_load_factor)); }  cpptestCoverageBlock(12, 154 + 13, __CPTR_cui, _CppTest_funcId, 67);cpptestCoverageStmt(13U, 154 + 0, __CPTR_cui, 67);
 
 
 return __res; 
@@ -14571,28 +14571,28 @@ return __res;
 
 
 size_t _M_bkt_for_elements(size_t __n) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 68);cpptestCoverageStmt(1U, 92 + 0, __CPTR_cui, 68);return __builtin_ceil(__n / (double)(_M_max_load_factor)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 68);cpptestCoverageStmt(1U, 196 + 0, __CPTR_cui, 68);return __builtin_ceil(__n / (double)(_M_max_load_factor)); } 
 # 674
 pair< bool, size_t>  _M_need_rehash(size_t __n_bkt, size_t __n_elt, size_t 
 __n_ins) noexcept 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 69);
-if (((void)cpptestCoverageStmt(1U, 93 + 0, __CPTR_cui, 69), __n_elt + __n_ins > _M_next_resize)) 
-{ cpptestCoverageStmt(2U, 93 + 0, __CPTR_cui, 69);
+if (((void)cpptestCoverageStmt(1U, 197 + 0, __CPTR_cui, 69), (bool)cpptestCoverageCond((__n_elt + __n_ins > _M_next_resize), 1, 197 + 14, 197 + 15, __CPTR_cui, _CppTest_funcId, 69))) 
+{ cpptestCoverageBlock(2, 197 + 7, __CPTR_cui, _CppTest_funcId, 69);cpptestCoverageStmt(2U, 197 + 0, __CPTR_cui, 69);
 
 
 
-double __min_bkts = std::max< size_t> (__n_elt + __n_ins, (_M_next_resize) ? 0 : 11) / (double)(_M_max_load_factor); 
+double __min_bkts = ((void)cpptestCoverageCall(1U, 197 + 24, __CPTR_cui, 69), std::max< size_t> (__n_elt + __n_ins, (bool)cpptestCoverageCond(((bool)(_M_next_resize)), 2, 197 + 16, 197 + 17, __CPTR_cui, _CppTest_funcId, 69) ? 0 : 11)) / (double)(_M_max_load_factor); 
 
 
-if (((void)cpptestCoverageStmt(3U, 93 + 0, __CPTR_cui, 69), __min_bkts >= __n_bkt)) {cpptestCoverageStmt(4U, 93 + 0, __CPTR_cui, 69);
-return {true, this->_M_next_bkt(std::max< size_t> (__builtin_floor(__min_bkts) + 1, __n_bkt * _S_growth_factor))}; }  cpptestCoverageStmt(5U, 93 + 0, __CPTR_cui, 69);
+if (((void)cpptestCoverageStmt(3U, 197 + 0, __CPTR_cui, 69), (bool)cpptestCoverageCond((__min_bkts >= __n_bkt), 3, 197 + 18, 197 + 19, __CPTR_cui, _CppTest_funcId, 69))) {cpptestCoverageBlock(3, 197 + 7, __CPTR_cui, _CppTest_funcId, 69);cpptestCoverageStmt(4U, 197 + 0, __CPTR_cui, 69);
+return {true, this->_M_next_bkt(std::max< size_t> (__builtin_floor(__min_bkts) + 1, __n_bkt * _S_growth_factor))}; }  cpptestCoverageBlock(5, 197 + 7, __CPTR_cui, _CppTest_funcId, 69);cpptestCoverageStmt(5U, 197 + 0, __CPTR_cui, 69);
 
 
 
-_M_next_resize = __builtin_floor(__n_bkt * (double)(_M_max_load_factor)); cpptestCoverageStmt(6U, 93 + 0, __CPTR_cui, 69);
+_M_next_resize = __builtin_floor(__n_bkt * (double)(_M_max_load_factor)); cpptestCoverageStmt(6U, 197 + 0, __CPTR_cui, 69);
 
 return {false, 0}; 
-} else {cpptestCoverageStmt(7U, 93 + 0, __CPTR_cui, 69);
+} else {cpptestCoverageBlock(7, 197 + 7, __CPTR_cui, _CppTest_funcId, 69);cpptestCoverageStmt(7U, 197 + 0, __CPTR_cui, 69);
 
 return {false, 0}; }  
 } 
@@ -14601,15 +14601,15 @@ typedef size_t _State;
 
 
 _State _M_state() const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 70);cpptestCoverageStmt(1U, 100 + 0, __CPTR_cui, 70);return _M_next_resize; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 70);cpptestCoverageStmt(1U, 222 + 0, __CPTR_cui, 70);return _M_next_resize; } 
 
 
 void _M_reset() noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 71);cpptestCoverageStmt(1U, 101 + 0, __CPTR_cui, 71);_M_next_resize = 0; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 71);cpptestCoverageStmt(1U, 223 + 0, __CPTR_cui, 71);_M_next_resize = 0; } 
 
 
 void _M_reset(_State __state) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 72);cpptestCoverageStmt(1U, 102 + 0, __CPTR_cui, 72);_M_next_resize = __state; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 72);cpptestCoverageStmt(1U, 224 + 0, __CPTR_cui, 72);_M_next_resize = __state; } 
 
 static const size_t _S_growth_factor = (2); 
 
@@ -20435,17 +20435,17 @@ memory_resource &operator=(const memory_resource &) = default;
 
 [[nodiscard]] void *allocate(size_t __bytes, size_t __alignment = _S_max_align) __attribute((__returns_nonnull__, __alloc_size__(2), __alloc_align__(3 ))) 
 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 73);cpptestCoverageStmt(1U, 103 + 0, __CPTR_cui, 73);return ::operator new(__bytes, this->do_allocate(__bytes, __alignment)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 73);cpptestCoverageStmt(1U, 225 + 0, __CPTR_cui, 73);return ::operator new(__bytes, ((void)cpptestCoverageCall(1U, 225 + 1, __CPTR_cui, 73), this->do_allocate(__bytes, __alignment))); } 
 
 
 void deallocate(void *__p, size_t __bytes, size_t __alignment = _S_max_align) __attribute((__nonnull__)) 
 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 74);cpptestCoverageStmt(1U, 104 + 0, __CPTR_cui, 74);return this->do_deallocate(__p, __bytes, __alignment); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 74);cpptestCoverageStmt(1U, 227 + 0, __CPTR_cui, 74);return ((void)cpptestCoverageCall(1U, 227 + 1, __CPTR_cui, 74), this->do_deallocate(__p, __bytes, __alignment)); } 
 
 
 
 [[nodiscard]] bool is_equal(const memory_resource &__other) const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 75);cpptestCoverageStmt(1U, 105 + 0, __CPTR_cui, 75);return this->do_is_equal(__other); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 75);cpptestCoverageStmt(1U, 229 + 0, __CPTR_cui, 75);return ((void)cpptestCoverageCall(1U, 229 + 3, __CPTR_cui, 75), (bool)cpptestCoverageCond((this->do_is_equal(__other)), 1, 229 + 1, 229 + 2, __CPTR_cui, _CppTest_funcId, 75)); } 
 
 
 
@@ -20461,13 +20461,13 @@ virtual bool do_is_equal(const memory_resource & __other) const noexcept = 0;
 
 
 [[nodiscard]] inline bool operator==(const memory_resource &__a, const memory_resource &__b) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 76);cpptestCoverageStmt(1U, 106 + 0, __CPTR_cui, 76);return &__a == &__b || __a.is_equal(__b); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 76);cpptestCoverageStmt(1U, 233 + 0, __CPTR_cui, 76);return cpptestCoverageCond((&__a == &__b), 1, 233 + 1, 233 + 2, __CPTR_cui, _CppTest_funcId, 76) || ((void)cpptestCoverageCall(1U, 233 + 5, __CPTR_cui, 76), cpptestCoverageCond((__a.is_equal(__b)), 2, 233 + 3, 233 + 4, __CPTR_cui, _CppTest_funcId, 76)); } 
 
 
 
 
 [[nodiscard]] inline bool operator!=(const memory_resource &__a, const memory_resource &__b) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 77);cpptestCoverageStmt(1U, 107 + 0, __CPTR_cui, 77);return !((__a == __b)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 77);cpptestCoverageStmt(1U, 239 + 0, __CPTR_cui, 77);return !cpptestCoverageCond((((__a == __b))), 1, 239 + 1, 239 + 2, __CPTR_cui, _CppTest_funcId, 77); } 
 # 119 "/usr/include/c++/13/bits/memory_resource.h" 3
 template < typename _Tp > 
 class polymorphic_allocator 
@@ -22834,10 +22834,10 @@ _Bit_type _M_mask;
 
 
 _Bit_reference(_Bit_type *__x, _Bit_type __y) : _M_p(__x), _M_mask(__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 78);cpptestCoverageStmt(1U, 108 + 0, __CPTR_cui, 78);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 78);cpptestCoverageStmt(1U, 242 + 0, __CPTR_cui, 78);} 
 
 
-_Bit_reference() noexcept : _M_p((0)), _M_mask((0)) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 79);cpptestCoverageStmt(1U, 109 + 0, __CPTR_cui, 79);} 
+_Bit_reference() noexcept : _M_p((0)), _M_mask((0)) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 79);cpptestCoverageStmt(1U, 243 + 0, __CPTR_cui, 79);} 
 
 
 _Bit_reference(const _Bit_reference &) = default;
@@ -22845,63 +22845,63 @@ _Bit_reference(const _Bit_reference &) = default;
 
 
 [[__nodiscard__]] operator bool() const noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 80);cpptestCoverageStmt(1U, 110 + 0, __CPTR_cui, 80);return !(!(*(_M_p) & _M_mask)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 80);cpptestCoverageStmt(1U, 244 + 0, __CPTR_cui, 80);return !(!cpptestCoverageCond(((bool)(*(_M_p) & _M_mask)), 1, 244 + 1, 244 + 2, __CPTR_cui, _CppTest_funcId, 80)); } 
 
 
 
 _Bit_reference &operator=(bool __x) noexcept 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 81);
-if (((void)cpptestCoverageStmt(1U, 111 + 0, __CPTR_cui, 81), __x)) {cpptestCoverageStmt(2U, 111 + 0, __CPTR_cui, 81);
-*(_M_p) |= _M_mask; } else {cpptestCoverageStmt(3U, 111 + 0, __CPTR_cui, 81);
+if (((void)cpptestCoverageStmt(1U, 247 + 0, __CPTR_cui, 81), (bool)cpptestCoverageCond((__x), 1, 247 + 8, 247 + 9, __CPTR_cui, _CppTest_funcId, 81))) {cpptestCoverageBlock(2, 247 + 4, __CPTR_cui, _CppTest_funcId, 81);cpptestCoverageStmt(2U, 247 + 0, __CPTR_cui, 81);
+*(_M_p) |= _M_mask; } else {cpptestCoverageBlock(3, 247 + 4, __CPTR_cui, _CppTest_funcId, 81);cpptestCoverageStmt(3U, 247 + 0, __CPTR_cui, 81);
 
-*(_M_p) &= ~_M_mask; }  cpptestCoverageStmt(4U, 111 + 0, __CPTR_cui, 81);
+*(_M_p) &= ~_M_mask; }  cpptestCoverageBlock(4, 247 + 4, __CPTR_cui, _CppTest_funcId, 81);cpptestCoverageStmt(4U, 247 + 0, __CPTR_cui, 81);
 return *this; 
 } 
 # 127 "/usr/include/c++/13/bits/stl_bvector.h" 3
 _Bit_reference &operator=(const _Bit_reference &__x) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 82);cpptestCoverageStmt(1U, 115 + 0, __CPTR_cui, 82);return (*this = (bool)__x); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 82);cpptestCoverageStmt(1U, 259 + 0, __CPTR_cui, 82);return (*this = (bool)cpptestCoverageCond(((bool)__x), 1, 259 + 1, 259 + 2, __CPTR_cui, _CppTest_funcId, 82)); } 
 
 
 
 [[__nodiscard__]] bool operator==(const _Bit_reference &__x) const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 83);cpptestCoverageStmt(1U, 116 + 0, __CPTR_cui, 83);return (bool)(*this) == (bool)__x; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunctionCall(__CPTR_cui, 83);cpptestCoverageStmt(1U, 262 + 0, __CPTR_cui, 83);return (bool)cpptestCoverageDec((cpptestCoverageCond(((bool)(*this)), 1, -1, -1, __CPTR_cui, _CppTest_funcId, 83) == cpptestCoverageCond(((bool)__x), 2, -1, -1, __CPTR_cui, _CppTest_funcId, 83)), -1, __CPTR_cui, _CppTest_funcId, 83); } 
 
 
 
 [[__nodiscard__]] bool operator<(const _Bit_reference &__x) const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 84);cpptestCoverageStmt(1U, 117 + 0, __CPTR_cui, 84);return !((bool)(*this)) && (bool)__x; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 84);cpptestCoverageStmt(1U, 263 + 0, __CPTR_cui, 84);return !cpptestCoverageCond(((bool)(*this)), 1, 263 + 1, 263 + 2, __CPTR_cui, _CppTest_funcId, 84) && cpptestCoverageCond(((bool)__x), 2, 263 + 3, 263 + 4, __CPTR_cui, _CppTest_funcId, 84); } 
 
 
 
 void flip() noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 85);cpptestCoverageStmt(1U, 118 + 0, __CPTR_cui, 85);*(_M_p) ^= _M_mask; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 85);cpptestCoverageStmt(1U, 268 + 0, __CPTR_cui, 85);*(_M_p) ^= _M_mask; } 
 
 
 
 
 friend inline void swap(_Bit_reference __x, _Bit_reference __y) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 86);cpptestCoverageStmt(1U, 119 + 0, __CPTR_cui, 86);
-bool __tmp = __x; cpptestCoverageStmt(2U, 119 + 0, __CPTR_cui, 86);
-(__x = __y); cpptestCoverageStmt(3U, 119 + 0, __CPTR_cui, 86);
-(__y = __tmp); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 86);cpptestCoverageStmt(1U, 269 + 0, __CPTR_cui, 86);
+bool __tmp = (bool)cpptestCoverageCond((((bool)__x)), 1, 269 + 3, 269 + 4, __CPTR_cui, _CppTest_funcId, 86); cpptestCoverageStmt(2U, 269 + 0, __CPTR_cui, 86);
+(__x = __y); cpptestCoverageStmt(3U, 269 + 0, __CPTR_cui, 86);
+(__y = (bool)cpptestCoverageCond((__tmp), 2, 269 + 5, 269 + 6, __CPTR_cui, _CppTest_funcId, 86)); 
 } 
 
 
 
 friend inline void swap(_Bit_reference __x, bool &__y) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 87);cpptestCoverageStmt(1U, 122 + 0, __CPTR_cui, 87);
-bool __tmp = __x; cpptestCoverageStmt(2U, 122 + 0, __CPTR_cui, 87);
-(__x = __y); cpptestCoverageStmt(3U, 122 + 0, __CPTR_cui, 87);
-__y = __tmp; 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 87);cpptestCoverageStmt(1U, 276 + 0, __CPTR_cui, 87);
+bool __tmp = (bool)cpptestCoverageCond((((bool)__x)), 1, 276 + 3, 276 + 4, __CPTR_cui, _CppTest_funcId, 87); cpptestCoverageStmt(2U, 276 + 0, __CPTR_cui, 87);
+(__x = (bool)cpptestCoverageCond((__y), 2, 276 + 5, 276 + 6, __CPTR_cui, _CppTest_funcId, 87)); cpptestCoverageStmt(3U, 276 + 0, __CPTR_cui, 87);
+__y = (bool)cpptestCoverageCond((__tmp), 3, 276 + 7, 276 + 8, __CPTR_cui, _CppTest_funcId, 87); 
 } 
 
 
 
 friend inline void swap(bool &__x, _Bit_reference __y) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 88);cpptestCoverageStmt(1U, 125 + 0, __CPTR_cui, 88);
-bool __tmp = __x; cpptestCoverageStmt(2U, 125 + 0, __CPTR_cui, 88);
-__x = __y; cpptestCoverageStmt(3U, 125 + 0, __CPTR_cui, 88);
-(__y = __tmp); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 88);cpptestCoverageStmt(1U, 285 + 0, __CPTR_cui, 88);
+bool __tmp = (bool)cpptestCoverageCond((__x), 1, 285 + 3, 285 + 4, __CPTR_cui, _CppTest_funcId, 88); cpptestCoverageStmt(2U, 285 + 0, __CPTR_cui, 88);
+__x = (bool)cpptestCoverageCond((((bool)__y)), 2, 285 + 5, 285 + 6, __CPTR_cui, _CppTest_funcId, 88); cpptestCoverageStmt(3U, 285 + 0, __CPTR_cui, 88);
+(__y = (bool)cpptestCoverageCond((__tmp), 3, 285 + 7, 285 + 8, __CPTR_cui, _CppTest_funcId, 88)); 
 } 
 
 }; 
@@ -22918,100 +22918,100 @@ unsigned _M_offset;
 
 
 __attribute((__always_inline__)) void _M_assume_normalized() const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 89);cpptestCoverageStmt(1U, 128 + 0, __CPTR_cui, 89);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 89);cpptestCoverageStmt(1U, 294 + 0, __CPTR_cui, 89);
 
-unsigned __ofst = _M_offset; cpptestCoverageStmt(2U, 128 + 0, __CPTR_cui, 89);
+unsigned __ofst = _M_offset; cpptestCoverageStmt(2U, 294 + 0, __CPTR_cui, 89);
 __attribute((__assume__(__ofst < unsigned ( _S_word_bit ) ))) ; 
 
 } 
 
 
 _Bit_iterator_base(_Bit_type *__x, unsigned __y) : _M_p(__x), _M_offset(__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 90);cpptestCoverageStmt(1U, 130 + 0, __CPTR_cui, 90);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 90);cpptestCoverageStmt(1U, 296 + 0, __CPTR_cui, 90);} 
 
 
 
 void _M_bump_up() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 91);cpptestCoverageStmt(1U, 131 + 0, __CPTR_cui, 91);
-this->_M_assume_normalized(); 
-if (((void)cpptestCoverageStmt(2U, 131 + 0, __CPTR_cui, 91), (_M_offset)++ == (int)_S_word_bit - 1)) 
-{ cpptestCoverageStmt(3U, 131 + 0, __CPTR_cui, 91);
-_M_offset = 0; cpptestCoverageStmt(4U, 131 + 0, __CPTR_cui, 91);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 91);cpptestCoverageStmt(1U, 297 + 0, __CPTR_cui, 91);
+((void)cpptestCoverageCall(1U, 297 + 11, __CPTR_cui, 91), this->_M_assume_normalized()); 
+if (((void)cpptestCoverageStmt(2U, 297 + 0, __CPTR_cui, 91), (bool)cpptestCoverageCond(((_M_offset)++ == (int)_S_word_bit - 1), 1, 297 + 7, 297 + 8, __CPTR_cui, _CppTest_funcId, 91))) 
+{ cpptestCoverageBlock(2, 297 + 4, __CPTR_cui, _CppTest_funcId, 91);cpptestCoverageStmt(3U, 297 + 0, __CPTR_cui, 91);
+_M_offset = 0; cpptestCoverageStmt(4U, 297 + 0, __CPTR_cui, 91);
 ++_M_p; 
-}  
+}  cpptestCoverageBlock(3, 297 + 4, __CPTR_cui, _CppTest_funcId, 91);
 } 
 
 
 
 void _M_bump_down() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 92);cpptestCoverageStmt(1U, 135 + 0, __CPTR_cui, 92);
-this->_M_assume_normalized(); 
-if (((void)cpptestCoverageStmt(2U, 135 + 0, __CPTR_cui, 92), (_M_offset)-- == 0)) 
-{ cpptestCoverageStmt(3U, 135 + 0, __CPTR_cui, 92);
-_M_offset = (int)_S_word_bit - 1; cpptestCoverageStmt(4U, 135 + 0, __CPTR_cui, 92);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 92);cpptestCoverageStmt(1U, 309 + 0, __CPTR_cui, 92);
+((void)cpptestCoverageCall(1U, 309 + 11, __CPTR_cui, 92), this->_M_assume_normalized()); 
+if (((void)cpptestCoverageStmt(2U, 309 + 0, __CPTR_cui, 92), (bool)cpptestCoverageCond(((_M_offset)-- == 0), 1, 309 + 7, 309 + 8, __CPTR_cui, _CppTest_funcId, 92))) 
+{ cpptestCoverageBlock(2, 309 + 4, __CPTR_cui, _CppTest_funcId, 92);cpptestCoverageStmt(3U, 309 + 0, __CPTR_cui, 92);
+_M_offset = (int)_S_word_bit - 1; cpptestCoverageStmt(4U, 309 + 0, __CPTR_cui, 92);
 --_M_p; 
-}  
+}  cpptestCoverageBlock(3, 309 + 4, __CPTR_cui, _CppTest_funcId, 92);
 } 
 
 
 
 void _M_incr(ptrdiff_t __i) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 93);cpptestCoverageStmt(1U, 139 + 0, __CPTR_cui, 93);
-this->_M_assume_normalized(); cpptestCoverageStmt(2U, 139 + 0, __CPTR_cui, 93);
-difference_type __n = __i + _M_offset; cpptestCoverageStmt(3U, 139 + 0, __CPTR_cui, 93);
-_M_p += __n / (int)_S_word_bit; cpptestCoverageStmt(4U, 139 + 0, __CPTR_cui, 93);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 93);cpptestCoverageStmt(1U, 321 + 0, __CPTR_cui, 93);
+((void)cpptestCoverageCall(1U, 321 + 15, __CPTR_cui, 93), this->_M_assume_normalized()); cpptestCoverageStmt(2U, 321 + 0, __CPTR_cui, 93);
+difference_type __n = __i + _M_offset; cpptestCoverageStmt(3U, 321 + 0, __CPTR_cui, 93);
+_M_p += __n / (int)_S_word_bit; cpptestCoverageStmt(4U, 321 + 0, __CPTR_cui, 93);
 __n = __n % (int)_S_word_bit; 
-if (((void)cpptestCoverageStmt(5U, 139 + 0, __CPTR_cui, 93), __n < 0)) 
-{ cpptestCoverageStmt(6U, 139 + 0, __CPTR_cui, 93);
-__n += (int)_S_word_bit; cpptestCoverageStmt(7U, 139 + 0, __CPTR_cui, 93);
+if (((void)cpptestCoverageStmt(5U, 321 + 0, __CPTR_cui, 93), (bool)cpptestCoverageCond((__n < 0), 1, 321 + 11, 321 + 12, __CPTR_cui, _CppTest_funcId, 93))) 
+{ cpptestCoverageBlock(2, 321 + 8, __CPTR_cui, _CppTest_funcId, 93);cpptestCoverageStmt(6U, 321 + 0, __CPTR_cui, 93);
+__n += (int)_S_word_bit; cpptestCoverageStmt(7U, 321 + 0, __CPTR_cui, 93);
 --_M_p; 
-}  cpptestCoverageStmt(8U, 139 + 0, __CPTR_cui, 93);
+}  cpptestCoverageBlock(3, 321 + 8, __CPTR_cui, _CppTest_funcId, 93);cpptestCoverageStmt(8U, 321 + 0, __CPTR_cui, 93);
 _M_offset = static_cast< unsigned>(__n); 
 } 
 
 
 
 [[__nodiscard__]] friend inline bool operator==(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 94);cpptestCoverageStmt(1U, 147 + 0, __CPTR_cui, 94);
-__x._M_assume_normalized(); cpptestCoverageStmt(2U, 147 + 0, __CPTR_cui, 94);
-__y._M_assume_normalized(); cpptestCoverageStmt(3U, 147 + 0, __CPTR_cui, 94);
-return __x._M_p == __y._M_p && __x._M_offset == __y._M_offset; 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 94);cpptestCoverageStmt(1U, 337 + 0, __CPTR_cui, 94);
+((void)cpptestCoverageCall(1U, 337 + 7, __CPTR_cui, 94), __x._M_assume_normalized()); cpptestCoverageStmt(2U, 337 + 0, __CPTR_cui, 94);
+((void)cpptestCoverageCall(2U, 337 + 7, __CPTR_cui, 94), __y._M_assume_normalized()); cpptestCoverageStmt(3U, 337 + 0, __CPTR_cui, 94);
+return cpptestCoverageCond((__x._M_p == __y._M_p), 1, 337 + 3, 337 + 4, __CPTR_cui, _CppTest_funcId, 94) && cpptestCoverageCond((__x._M_offset == __y._M_offset), 2, 337 + 5, 337 + 6, __CPTR_cui, _CppTest_funcId, 94); 
 } 
 # 262 "/usr/include/c++/13/bits/stl_bvector.h" 3
 [[__nodiscard__]] friend inline bool operator<(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 95);cpptestCoverageStmt(1U, 150 + 0, __CPTR_cui, 95);
-__x._M_assume_normalized(); cpptestCoverageStmt(2U, 150 + 0, __CPTR_cui, 95);
-__y._M_assume_normalized(); cpptestCoverageStmt(3U, 150 + 0, __CPTR_cui, 95);
-return __x._M_p < __y._M_p || (__x._M_p == __y._M_p && __x._M_offset < __y._M_offset); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 95);cpptestCoverageStmt(1U, 346 + 0, __CPTR_cui, 95);
+((void)cpptestCoverageCall(1U, 346 + 9, __CPTR_cui, 95), __x._M_assume_normalized()); cpptestCoverageStmt(2U, 346 + 0, __CPTR_cui, 95);
+((void)cpptestCoverageCall(2U, 346 + 9, __CPTR_cui, 95), __y._M_assume_normalized()); cpptestCoverageStmt(3U, 346 + 0, __CPTR_cui, 95);
+return cpptestCoverageCond((__x._M_p < __y._M_p), 1, 346 + 3, 346 + 4, __CPTR_cui, _CppTest_funcId, 95) || (cpptestCoverageCond((__x._M_p == __y._M_p), 2, 346 + 5, 346 + 6, __CPTR_cui, _CppTest_funcId, 95) && cpptestCoverageCond((__x._M_offset < __y._M_offset), 3, 346 + 7, 346 + 8, __CPTR_cui, _CppTest_funcId, 95)); 
 
 } 
 
 
 
 [[__nodiscard__]] friend inline bool operator!=(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 96);cpptestCoverageStmt(1U, 153 + 0, __CPTR_cui, 96);return !((__x == __y)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 96);cpptestCoverageStmt(1U, 357 + 0, __CPTR_cui, 96);return !cpptestCoverageCond((((__x == __y))), 1, 357 + 1, 357 + 2, __CPTR_cui, _CppTest_funcId, 96); } 
 
 
 
 [[__nodiscard__]] friend inline bool operator>(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 97);cpptestCoverageStmt(1U, 154 + 0, __CPTR_cui, 97);return (__y < __x); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 97);cpptestCoverageStmt(1U, 360 + 0, __CPTR_cui, 97);return (bool)cpptestCoverageCond(((__y < __x)), 1, 360 + 1, 360 + 2, __CPTR_cui, _CppTest_funcId, 97); } 
 
 
 
 [[__nodiscard__]] friend inline bool operator<=(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 98);cpptestCoverageStmt(1U, 155 + 0, __CPTR_cui, 98);return !((__y < __x)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 98);cpptestCoverageStmt(1U, 363 + 0, __CPTR_cui, 98);return !cpptestCoverageCond((((__y < __x))), 1, 363 + 1, 363 + 2, __CPTR_cui, _CppTest_funcId, 98); } 
 
 
 
 [[__nodiscard__]] friend inline bool operator>=(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 99);cpptestCoverageStmt(1U, 156 + 0, __CPTR_cui, 99);return !((__x < __y)); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 99);cpptestCoverageStmt(1U, 366 + 0, __CPTR_cui, 99);return !cpptestCoverageCond((((__x < __y))), 1, 366 + 1, 366 + 2, __CPTR_cui, _CppTest_funcId, 99); } 
 
 
 
 friend inline ptrdiff_t operator-(const _Bit_iterator_base &__x, const _Bit_iterator_base &__y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 100);cpptestCoverageStmt(1U, 157 + 0, __CPTR_cui, 100);
-__x._M_assume_normalized(); cpptestCoverageStmt(2U, 157 + 0, __CPTR_cui, 100);
-__y._M_assume_normalized(); cpptestCoverageStmt(3U, 157 + 0, __CPTR_cui, 100);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 100);cpptestCoverageStmt(1U, 369 + 0, __CPTR_cui, 100);
+((void)cpptestCoverageCall(1U, 369 + 3, __CPTR_cui, 100), __x._M_assume_normalized()); cpptestCoverageStmt(2U, 369 + 0, __CPTR_cui, 100);
+((void)cpptestCoverageCall(2U, 369 + 3, __CPTR_cui, 100), __y._M_assume_normalized()); cpptestCoverageStmt(3U, 369 + 0, __CPTR_cui, 100);
 return (((int)_S_word_bit * (__x._M_p - __y._M_p) + __x._M_offset) - __y._M_offset); 
 
 } 
@@ -23029,100 +23029,100 @@ typedef _Bit_reference *pointer;
 typedef _Bit_iterator iterator; 
 
 
-_Bit_iterator() : _Bit_iterator_base(0, 0) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 101);cpptestCoverageStmt(1U, 160 + 0, __CPTR_cui, 101);} 
+_Bit_iterator() : _Bit_iterator_base(0, 0) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 101);cpptestCoverageStmt(1U, 374 + 0, __CPTR_cui, 101);} 
 
 
 _Bit_iterator(_Bit_type *__x, unsigned __y) : _Bit_iterator_base(__x, __y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 102);cpptestCoverageStmt(1U, 161 + 0, __CPTR_cui, 102);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 102);cpptestCoverageStmt(1U, 375 + 0, __CPTR_cui, 102);} 
 
 
 
 iterator _M_const_cast() const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 103);cpptestCoverageStmt(1U, 162 + 0, __CPTR_cui, 103);return *this; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 103);cpptestCoverageStmt(1U, 376 + 0, __CPTR_cui, 103);return *this; } 
 
 
 
 [[__nodiscard__]] reference operator*() const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 104);cpptestCoverageStmt(1U, 163 + 0, __CPTR_cui, 104);
-this->_M_assume_normalized(); cpptestCoverageStmt(2U, 163 + 0, __CPTR_cui, 104);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 104);cpptestCoverageStmt(1U, 377 + 0, __CPTR_cui, 104);
+((void)cpptestCoverageCall(1U, 377 + 2, __CPTR_cui, 104), this->_M_assume_normalized()); cpptestCoverageStmt(2U, 377 + 0, __CPTR_cui, 104);
 return reference(_M_p, 1UL << _M_offset); 
 } 
 
 
 
 iterator &operator++() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 105);cpptestCoverageStmt(1U, 165 + 0, __CPTR_cui, 105);
-this->_M_bump_up(); cpptestCoverageStmt(2U, 165 + 0, __CPTR_cui, 105);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 105);cpptestCoverageStmt(1U, 380 + 0, __CPTR_cui, 105);
+((void)cpptestCoverageCall(1U, 380 + 2, __CPTR_cui, 105), this->_M_bump_up()); cpptestCoverageStmt(2U, 380 + 0, __CPTR_cui, 105);
 return *this; 
 } 
 
 
 
 iterator operator++(int) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 106);cpptestCoverageStmt(1U, 167 + 0, __CPTR_cui, 106);
-iterator __tmp = *this; cpptestCoverageStmt(2U, 167 + 0, __CPTR_cui, 106);
-this->_M_bump_up(); cpptestCoverageStmt(3U, 167 + 0, __CPTR_cui, 106);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 106);cpptestCoverageStmt(1U, 383 + 0, __CPTR_cui, 106);
+iterator __tmp = *this; cpptestCoverageStmt(2U, 383 + 0, __CPTR_cui, 106);
+((void)cpptestCoverageCall(1U, 383 + 3, __CPTR_cui, 106), this->_M_bump_up()); cpptestCoverageStmt(3U, 383 + 0, __CPTR_cui, 106);
 return __tmp; 
 } 
 
 
 
 iterator &operator--() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 107);cpptestCoverageStmt(1U, 170 + 0, __CPTR_cui, 107);
-this->_M_bump_down(); cpptestCoverageStmt(2U, 170 + 0, __CPTR_cui, 107);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 107);cpptestCoverageStmt(1U, 387 + 0, __CPTR_cui, 107);
+((void)cpptestCoverageCall(1U, 387 + 2, __CPTR_cui, 107), this->_M_bump_down()); cpptestCoverageStmt(2U, 387 + 0, __CPTR_cui, 107);
 return *this; 
 } 
 
 
 
 iterator operator--(int) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 108);cpptestCoverageStmt(1U, 172 + 0, __CPTR_cui, 108);
-iterator __tmp = *this; cpptestCoverageStmt(2U, 172 + 0, __CPTR_cui, 108);
-this->_M_bump_down(); cpptestCoverageStmt(3U, 172 + 0, __CPTR_cui, 108);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 108);cpptestCoverageStmt(1U, 390 + 0, __CPTR_cui, 108);
+iterator __tmp = *this; cpptestCoverageStmt(2U, 390 + 0, __CPTR_cui, 108);
+((void)cpptestCoverageCall(1U, 390 + 3, __CPTR_cui, 108), this->_M_bump_down()); cpptestCoverageStmt(3U, 390 + 0, __CPTR_cui, 108);
 return __tmp; 
 } 
 
 
 
 iterator &operator+=(difference_type __i) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 109);cpptestCoverageStmt(1U, 175 + 0, __CPTR_cui, 109);
-this->_M_incr(__i); cpptestCoverageStmt(2U, 175 + 0, __CPTR_cui, 109);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 109);cpptestCoverageStmt(1U, 394 + 0, __CPTR_cui, 109);
+((void)cpptestCoverageCall(1U, 394 + 2, __CPTR_cui, 109), this->_M_incr(__i)); cpptestCoverageStmt(2U, 394 + 0, __CPTR_cui, 109);
 return *this; 
 } 
 
 
 
 iterator &operator-=(difference_type __i) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 110);cpptestCoverageStmt(1U, 177 + 0, __CPTR_cui, 110);
-(*this += -__i); cpptestCoverageStmt(2U, 177 + 0, __CPTR_cui, 110);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 110);cpptestCoverageStmt(1U, 397 + 0, __CPTR_cui, 110);
+(*this += -__i); cpptestCoverageStmt(2U, 397 + 0, __CPTR_cui, 110);
 return *this; 
 } 
 
 
 
 [[__nodiscard__]] reference operator[](difference_type __i) const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 111);cpptestCoverageStmt(1U, 179 + 0, __CPTR_cui, 111);return (*((*this + __i))); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 111);cpptestCoverageStmt(1U, 399 + 0, __CPTR_cui, 111);return (*((*this + __i))); } 
 
 
 
 [[__nodiscard__]] friend inline iterator operator+(const _Bit_iterator::iterator &__x, std::iterator< std::random_access_iterator_tag, bool> ::difference_type __n) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 112);cpptestCoverageStmt(1U, 180 + 0, __CPTR_cui, 112);
-iterator __tmp = __x; cpptestCoverageStmt(2U, 180 + 0, __CPTR_cui, 112);
-(__tmp += __n); cpptestCoverageStmt(3U, 180 + 0, __CPTR_cui, 112);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 112);cpptestCoverageStmt(1U, 400 + 0, __CPTR_cui, 112);
+iterator __tmp = __x; cpptestCoverageStmt(2U, 400 + 0, __CPTR_cui, 112);
+(__tmp += __n); cpptestCoverageStmt(3U, 400 + 0, __CPTR_cui, 112);
 return __tmp; 
 } 
 
 
 
 [[__nodiscard__]] friend inline iterator operator+(std::iterator< std::random_access_iterator_tag, bool> ::difference_type __n, const _Bit_iterator::iterator &__x) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 113);cpptestCoverageStmt(1U, 183 + 0, __CPTR_cui, 113);return (__x + __n); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 113);cpptestCoverageStmt(1U, 403 + 0, __CPTR_cui, 113);return (__x + __n); } 
 
 
 
 [[__nodiscard__]] friend inline iterator operator-(const _Bit_iterator::iterator &__x, std::iterator< std::random_access_iterator_tag, bool> ::difference_type __n) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 114);cpptestCoverageStmt(1U, 184 + 0, __CPTR_cui, 114);
-iterator __tmp = __x; cpptestCoverageStmt(2U, 184 + 0, __CPTR_cui, 114);
-(__tmp -= __n); cpptestCoverageStmt(3U, 184 + 0, __CPTR_cui, 114);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 114);cpptestCoverageStmt(1U, 404 + 0, __CPTR_cui, 114);
+iterator __tmp = __x; cpptestCoverageStmt(2U, 404 + 0, __CPTR_cui, 114);
+(__tmp -= __n); cpptestCoverageStmt(3U, 404 + 0, __CPTR_cui, 114);
 return __tmp; 
 } 
 }; 
@@ -23139,106 +23139,106 @@ typedef const bool *pointer;
 typedef _Bit_const_iterator const_iterator; 
 
 
-_Bit_const_iterator() : _Bit_iterator_base(0, 0) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 115);cpptestCoverageStmt(1U, 187 + 0, __CPTR_cui, 115);} 
+_Bit_const_iterator() : _Bit_iterator_base(0, 0) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 115);cpptestCoverageStmt(1U, 407 + 0, __CPTR_cui, 115);} 
 
 
 _Bit_const_iterator(_Bit_type *__x, unsigned __y) : _Bit_iterator_base(__x, __y) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 116);cpptestCoverageStmt(1U, 188 + 0, __CPTR_cui, 116);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 116);cpptestCoverageStmt(1U, 408 + 0, __CPTR_cui, 116);} 
 
 
 _Bit_const_iterator(const _Bit_iterator &__x) : _Bit_iterator_base(__x._M_p, __x._M_offset) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 117);cpptestCoverageStmt(1U, 189 + 0, __CPTR_cui, 117);} 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 117);cpptestCoverageStmt(1U, 409 + 0, __CPTR_cui, 117);} 
 
 
 
 _Bit_iterator _M_const_cast() const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 118);cpptestCoverageStmt(1U, 190 + 0, __CPTR_cui, 118);return _Bit_iterator(_M_p, _M_offset); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 118);cpptestCoverageStmt(1U, 410 + 0, __CPTR_cui, 118);return _Bit_iterator(_M_p, _M_offset); } 
 
 
 
 [[__nodiscard__]] const_reference operator*() const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 119);cpptestCoverageStmt(1U, 191 + 0, __CPTR_cui, 119);
-this->_M_assume_normalized(); cpptestCoverageStmt(2U, 191 + 0, __CPTR_cui, 119);
-return _Bit_reference(_M_p, 1UL << _M_offset); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 119);cpptestCoverageStmt(1U, 411 + 0, __CPTR_cui, 119);
+((void)cpptestCoverageCall(1U, 411 + 4, __CPTR_cui, 119), this->_M_assume_normalized()); cpptestCoverageStmt(2U, 411 + 0, __CPTR_cui, 119);
+return (bool)cpptestCoverageCond((((bool)_Bit_reference(_M_p, 1UL << _M_offset))), 1, 411 + 2, 411 + 3, __CPTR_cui, _CppTest_funcId, 119); 
 } 
 
 
 
 const_iterator &operator++() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 120);cpptestCoverageStmt(1U, 193 + 0, __CPTR_cui, 120);
-this->_M_bump_up(); cpptestCoverageStmt(2U, 193 + 0, __CPTR_cui, 120);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 120);cpptestCoverageStmt(1U, 416 + 0, __CPTR_cui, 120);
+((void)cpptestCoverageCall(1U, 416 + 2, __CPTR_cui, 120), this->_M_bump_up()); cpptestCoverageStmt(2U, 416 + 0, __CPTR_cui, 120);
 return *this; 
 } 
 
 
 
 const_iterator operator++(int) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 121);cpptestCoverageStmt(1U, 195 + 0, __CPTR_cui, 121);
-const_iterator __tmp = *this; cpptestCoverageStmt(2U, 195 + 0, __CPTR_cui, 121);
-this->_M_bump_up(); cpptestCoverageStmt(3U, 195 + 0, __CPTR_cui, 121);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 121);cpptestCoverageStmt(1U, 419 + 0, __CPTR_cui, 121);
+const_iterator __tmp = *this; cpptestCoverageStmt(2U, 419 + 0, __CPTR_cui, 121);
+((void)cpptestCoverageCall(1U, 419 + 3, __CPTR_cui, 121), this->_M_bump_up()); cpptestCoverageStmt(3U, 419 + 0, __CPTR_cui, 121);
 return __tmp; 
 } 
 
 
 
 const_iterator &operator--() 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 122);cpptestCoverageStmt(1U, 198 + 0, __CPTR_cui, 122);
-this->_M_bump_down(); cpptestCoverageStmt(2U, 198 + 0, __CPTR_cui, 122);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 122);cpptestCoverageStmt(1U, 423 + 0, __CPTR_cui, 122);
+((void)cpptestCoverageCall(1U, 423 + 2, __CPTR_cui, 122), this->_M_bump_down()); cpptestCoverageStmt(2U, 423 + 0, __CPTR_cui, 122);
 return *this; 
 } 
 
 
 
 const_iterator operator--(int) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 123);cpptestCoverageStmt(1U, 200 + 0, __CPTR_cui, 123);
-const_iterator __tmp = *this; cpptestCoverageStmt(2U, 200 + 0, __CPTR_cui, 123);
-this->_M_bump_down(); cpptestCoverageStmt(3U, 200 + 0, __CPTR_cui, 123);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 123);cpptestCoverageStmt(1U, 426 + 0, __CPTR_cui, 123);
+const_iterator __tmp = *this; cpptestCoverageStmt(2U, 426 + 0, __CPTR_cui, 123);
+((void)cpptestCoverageCall(1U, 426 + 3, __CPTR_cui, 123), this->_M_bump_down()); cpptestCoverageStmt(3U, 426 + 0, __CPTR_cui, 123);
 return __tmp; 
 } 
 
 
 
 const_iterator &operator+=(difference_type __i) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 124);cpptestCoverageStmt(1U, 203 + 0, __CPTR_cui, 124);
-this->_M_incr(__i); cpptestCoverageStmt(2U, 203 + 0, __CPTR_cui, 124);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 124);cpptestCoverageStmt(1U, 430 + 0, __CPTR_cui, 124);
+((void)cpptestCoverageCall(1U, 430 + 2, __CPTR_cui, 124), this->_M_incr(__i)); cpptestCoverageStmt(2U, 430 + 0, __CPTR_cui, 124);
 return *this; 
 } 
 
 
 
 const_iterator &operator-=(difference_type __i) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 125);cpptestCoverageStmt(1U, 205 + 0, __CPTR_cui, 125);
-(*this += -__i); cpptestCoverageStmt(2U, 205 + 0, __CPTR_cui, 125);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 125);cpptestCoverageStmt(1U, 433 + 0, __CPTR_cui, 125);
+(*this += -__i); cpptestCoverageStmt(2U, 433 + 0, __CPTR_cui, 125);
 return *this; 
 } 
 
 
 
 [[__nodiscard__]] const_reference operator[](difference_type __i) const 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 126);cpptestCoverageStmt(1U, 207 + 0, __CPTR_cui, 126);return (*((*this + __i))); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 126);cpptestCoverageStmt(1U, 435 + 0, __CPTR_cui, 126);return (bool)cpptestCoverageCond(((*((*this + __i)))), 1, 435 + 1, 435 + 2, __CPTR_cui, _CppTest_funcId, 126); } 
 
 
 
 [[__nodiscard__]] friend inline const_iterator operator+(const _Bit_const_iterator::const_iterator &__x, std::iterator< std::random_access_iterator_tag, bool> ::difference_type __n) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 127);cpptestCoverageStmt(1U, 208 + 0, __CPTR_cui, 127);
-const_iterator __tmp = __x; cpptestCoverageStmt(2U, 208 + 0, __CPTR_cui, 127);
-(__tmp += __n); cpptestCoverageStmt(3U, 208 + 0, __CPTR_cui, 127);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 127);cpptestCoverageStmt(1U, 438 + 0, __CPTR_cui, 127);
+const_iterator __tmp = __x; cpptestCoverageStmt(2U, 438 + 0, __CPTR_cui, 127);
+(__tmp += __n); cpptestCoverageStmt(3U, 438 + 0, __CPTR_cui, 127);
 return __tmp; 
 } 
 
 
 
 [[__nodiscard__]] friend inline const_iterator operator-(const _Bit_const_iterator::const_iterator &__x, std::iterator< std::random_access_iterator_tag, bool> ::difference_type __n) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 128);cpptestCoverageStmt(1U, 211 + 0, __CPTR_cui, 128);
-const_iterator __tmp = __x; cpptestCoverageStmt(2U, 211 + 0, __CPTR_cui, 128);
-(__tmp -= __n); cpptestCoverageStmt(3U, 211 + 0, __CPTR_cui, 128);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 128);cpptestCoverageStmt(1U, 441 + 0, __CPTR_cui, 128);
+const_iterator __tmp = __x; cpptestCoverageStmt(2U, 441 + 0, __CPTR_cui, 128);
+(__tmp -= __n); cpptestCoverageStmt(3U, 441 + 0, __CPTR_cui, 128);
 return __tmp; 
 } 
 
 
 
 [[__nodiscard__]] friend inline const_iterator operator+(std::iterator< std::random_access_iterator_tag, bool> ::difference_type __n, const _Bit_const_iterator::const_iterator &__x) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 129);cpptestCoverageStmt(1U, 214 + 0, __CPTR_cui, 129);return (__x + __n); } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 129);cpptestCoverageStmt(1U, 444 + 0, __CPTR_cui, 129);return (__x + __n); } 
 }; 
 
 template < typename _Alloc > 
@@ -24121,21 +24121,21 @@ void data () = delete ;
 # 1570
 inline void __fill_bvector(_Bit_type *__v, unsigned __first, unsigned __last, bool 
 __x) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 130);cpptestCoverageStmt(1U, 215 + 0, __CPTR_cui, 130);
-const _Bit_type __fmask = ~0x0UL << __first; cpptestCoverageStmt(2U, 215 + 0, __CPTR_cui, 130);
-const _Bit_type __lmask = ~0x0UL >> ((_S_word_bit) - __last); cpptestCoverageStmt(3U, 215 + 0, __CPTR_cui, 130);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 130);cpptestCoverageStmt(1U, 445 + 0, __CPTR_cui, 130);
+const _Bit_type __fmask = ~0x0UL << __first; cpptestCoverageStmt(2U, 445 + 0, __CPTR_cui, 130);
+const _Bit_type __lmask = ~0x0UL >> ((_S_word_bit) - __last); cpptestCoverageStmt(3U, 445 + 0, __CPTR_cui, 130);
 const _Bit_type __mask = __fmask & __lmask; 
 
-if (((void)cpptestCoverageStmt(4U, 215 + 0, __CPTR_cui, 130), __x)) {cpptestCoverageStmt(5U, 215 + 0, __CPTR_cui, 130);
-*__v |= __mask; } else {cpptestCoverageStmt(6U, 215 + 0, __CPTR_cui, 130);
+if (((void)cpptestCoverageStmt(4U, 445 + 0, __CPTR_cui, 130), (bool)cpptestCoverageCond((__x), 1, 445 + 10, 445 + 11, __CPTR_cui, _CppTest_funcId, 130))) {cpptestCoverageBlock(2, 445 + 6, __CPTR_cui, _CppTest_funcId, 130);cpptestCoverageStmt(5U, 445 + 0, __CPTR_cui, 130);
+*__v |= __mask; } else {cpptestCoverageBlock(3, 445 + 6, __CPTR_cui, _CppTest_funcId, 130);cpptestCoverageStmt(6U, 445 + 0, __CPTR_cui, 130);
 
-*__v &= ~__mask; }  
+*__v &= ~__mask; }  cpptestCoverageBlock(4, 445 + 6, __CPTR_cui, _CppTest_funcId, 130);
 } 
 # 1587
 __attribute((__nonnull__)) inline void __fill_bvector_n(_Bit_type *__p, size_t __n, bool __x) noexcept 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 131);cpptestCoverageStmt(1U, 221 + 0, __CPTR_cui, 131);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 131);cpptestCoverageStmt(1U, 459 + 0, __CPTR_cui, 131);
 # 1597 "/usr/include/c++/13/bits/stl_bvector.h" 3
-__builtin_memset(__p, __x ? ~0 : 0, __n * sizeof(_Bit_type)); 
+__builtin_memset(__p, (bool)cpptestCoverageCond((__x), 1, 459 + 1, 459 + 2, __CPTR_cui, _CppTest_funcId, 131) ? ~0 : 0, __n * sizeof(_Bit_type)); 
 } 
 
 
@@ -24144,19 +24144,19 @@ __builtin_memset(__p, __x ? ~0 : 0, __n * sizeof(_Bit_type));
 inline void __fill_a1(_Bit_iterator __first, _Bit_iterator 
 __last, const bool &__x) 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 132);
-if (((void)cpptestCoverageStmt(1U, 222 + 0, __CPTR_cui, 132), __first._M_p != __last._M_p)) 
-{ cpptestCoverageStmt(2U, 222 + 0, __CPTR_cui, 132);
+if (((void)cpptestCoverageStmt(1U, 462 + 0, __CPTR_cui, 132), (bool)cpptestCoverageCond((__first._M_p != __last._M_p), 1, 462 + 19, 462 + 20, __CPTR_cui, _CppTest_funcId, 132))) 
+{ cpptestCoverageBlock(2, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);cpptestCoverageStmt(2U, 462 + 0, __CPTR_cui, 132);
 _Bit_type *__first_p = __first._M_p; 
-if (((void)cpptestCoverageStmt(3U, 222 + 0, __CPTR_cui, 132), __first._M_offset != 0)) {cpptestCoverageStmt(4U, 222 + 0, __CPTR_cui, 132);
-__fill_bvector(__first_p++, __first._M_offset, _S_word_bit, __x); }  cpptestCoverageStmt(5U, 222 + 0, __CPTR_cui, 132);
+if (((void)cpptestCoverageStmt(3U, 462 + 0, __CPTR_cui, 132), (bool)cpptestCoverageCond((__first._M_offset != 0), 2, 462 + 21, 462 + 22, __CPTR_cui, _CppTest_funcId, 132))) {cpptestCoverageBlock(3, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);cpptestCoverageStmt(4U, 462 + 0, __CPTR_cui, 132);
+((void)cpptestCoverageCall(1U, 462 + 43, __CPTR_cui, 132), __fill_bvector(__first_p++, __first._M_offset, _S_word_bit, (bool)cpptestCoverageCond((__x), 3, 462 + 23, 462 + 24, __CPTR_cui, _CppTest_funcId, 132))); }  cpptestCoverageBlock(4, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);cpptestCoverageStmt(5U, 462 + 0, __CPTR_cui, 132);
 
-__fill_bvector_n(__first_p, __last._M_p - __first_p, __x); 
+((void)cpptestCoverageCall(2U, 462 + 43, __CPTR_cui, 132), __fill_bvector_n(__first_p, __last._M_p - __first_p, (bool)cpptestCoverageCond((__x), 4, 462 + 25, 462 + 26, __CPTR_cui, _CppTest_funcId, 132))); 
 
-if (((void)cpptestCoverageStmt(6U, 222 + 0, __CPTR_cui, 132), __last._M_offset != 0)) {cpptestCoverageStmt(7U, 222 + 0, __CPTR_cui, 132);
-__fill_bvector(__last._M_p, 0, __last._M_offset, __x); }  
+if (((void)cpptestCoverageStmt(6U, 462 + 0, __CPTR_cui, 132), (bool)cpptestCoverageCond((__last._M_offset != 0), 5, 462 + 27, 462 + 28, __CPTR_cui, _CppTest_funcId, 132))) {cpptestCoverageBlock(5, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);cpptestCoverageStmt(7U, 462 + 0, __CPTR_cui, 132);
+((void)cpptestCoverageCall(3U, 462 + 43, __CPTR_cui, 132), __fill_bvector(__last._M_p, 0, __last._M_offset, (bool)cpptestCoverageCond((__x), 6, 462 + 29, 462 + 30, __CPTR_cui, _CppTest_funcId, 132))); }  cpptestCoverageBlock(6, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);
 } else 
-if (((void)cpptestCoverageStmt(8U, 222 + 0, __CPTR_cui, 132), __first._M_offset != __last._M_offset)) {cpptestCoverageStmt(9U, 222 + 0, __CPTR_cui, 132);
-__fill_bvector(__first._M_p, __first._M_offset, __last._M_offset, __x); }    
+if (((void)cpptestCoverageBlock(7, 462 + 9, __CPTR_cui, _CppTest_funcId, 132), ((void)cpptestCoverageStmt(8U, 462 + 0, __CPTR_cui, 132), (bool)cpptestCoverageCond((__first._M_offset != __last._M_offset), 7, 462 + 31, 462 + 32, __CPTR_cui, _CppTest_funcId, 132)))) {cpptestCoverageBlock(8, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);cpptestCoverageStmt(9U, 462 + 0, __CPTR_cui, 132);
+((void)cpptestCoverageCall(4U, 462 + 43, __CPTR_cui, 132), __fill_bvector(__first._M_p, __first._M_offset, __last._M_offset, (bool)cpptestCoverageCond((__x), 8, 462 + 33, 462 + 34, __CPTR_cui, _CppTest_funcId, 132))); }    cpptestCoverageBlock(10, 462 + 9, __CPTR_cui, _CppTest_funcId, 132);
 } 
 
 
@@ -27341,20 +27341,20 @@ extern _Float32x strtof32x_l(const char * __nptr, char ** __endptr, locale_t __l
 extern _Float64x strtof64x_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
 # 481 "/usr/include/stdlib.h" 3
 __attribute((__gnu_inline__)) extern inline int  __attribute((__leaf__)) atoi(const char *__nptr) noexcept(true) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 133);cpptestCoverageStmt(1U, 231 + 0, __CPTR_cui, 133);
-return (int)strtol(__nptr, (char **)__null, 10); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 133);cpptestCoverageStmt(1U, 509 + 0, __CPTR_cui, 133);
+return (int)((void)cpptestCoverageCall(1U, 509 + 1, __CPTR_cui, 133), strtol(__nptr, (char **)__null, 10)); 
 } 
 
 __attribute((__gnu_inline__)) extern inline long  __attribute((__leaf__)) atol(const char *__nptr) noexcept(true) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 134);cpptestCoverageStmt(1U, 232 + 0, __CPTR_cui, 134);
-return strtol(__nptr, (char **)__null, 10); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 134);cpptestCoverageStmt(1U, 511 + 0, __CPTR_cui, 134);
+return ((void)cpptestCoverageCall(1U, 511 + 1, __CPTR_cui, 134), strtol(__nptr, (char **)__null, 10)); 
 } 
 
 
 
 __extension__ __attribute((__gnu_inline__)) extern inline long long  __attribute((__leaf__)) atoll(const char *__nptr) noexcept(true) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 135);cpptestCoverageStmt(1U, 233 + 0, __CPTR_cui, 135);
-return strtoll(__nptr, (char **)__null, 10); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 135);cpptestCoverageStmt(1U, 513 + 0, __CPTR_cui, 135);
+return ((void)cpptestCoverageCall(1U, 513 + 1, __CPTR_cui, 135), strtoll(__nptr, (char **)__null, 10)); 
 } 
 # 505 "/usr/include/stdlib.h" 3
 extern char *l64a(long __n) noexcept(true) __attribute((__warn_unused_result__)); 
@@ -27565,7 +27565,7 @@ typedef __uint64_t u_int64_t;
 typedef long register_t __attribute((__mode__(__word__))); 
 # 34 "/usr/include/x86_64-linux-gnu/bits/byteswap.h" 3
 static inline __uint16_t __bswap_16(__uint16_t __bsx) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 136);cpptestCoverageStmt(1U, 234 + 0, __CPTR_cui, 136);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 136);cpptestCoverageStmt(1U, 515 + 0, __CPTR_cui, 136);
 
 return __builtin_bswap16(__bsx); 
 
@@ -27574,7 +27574,7 @@ return __builtin_bswap16(__bsx);
 } 
 # 49
 static inline __uint32_t __bswap_32(__uint32_t __bsx) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 137);cpptestCoverageStmt(1U, 235 + 0, __CPTR_cui, 137);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 137);cpptestCoverageStmt(1U, 516 + 0, __CPTR_cui, 137);
 
 return __builtin_bswap32(__bsx); 
 
@@ -27583,7 +27583,7 @@ return __builtin_bswap32(__bsx);
 } 
 # 70 "/usr/include/x86_64-linux-gnu/bits/byteswap.h" 3
 __extension__ static inline __uint64_t __bswap_64(__uint64_t __bsx) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 138);cpptestCoverageStmt(1U, 236 + 0, __CPTR_cui, 138);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 138);cpptestCoverageStmt(1U, 517 + 0, __CPTR_cui, 138);
 
 return __builtin_bswap64(__bsx); 
 
@@ -27592,19 +27592,19 @@ return __builtin_bswap64(__bsx);
 } 
 # 33 "/usr/include/x86_64-linux-gnu/bits/uintn-identity.h" 3
 static inline __uint16_t __uint16_identity(__uint16_t __x) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 139);cpptestCoverageStmt(1U, 237 + 0, __CPTR_cui, 139);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 139);cpptestCoverageStmt(1U, 518 + 0, __CPTR_cui, 139);
 return __x; 
 } 
 
 
 static inline __uint32_t __uint32_identity(__uint32_t __x) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 140);cpptestCoverageStmt(1U, 238 + 0, __CPTR_cui, 140);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 140);cpptestCoverageStmt(1U, 519 + 0, __CPTR_cui, 140);
 return __x; 
 } 
 
 
 static inline __uint64_t __uint64_identity(__uint64_t __x) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 141);cpptestCoverageStmt(1U, 239 + 0, __CPTR_cui, 141);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 141);cpptestCoverageStmt(1U, 520 + 0, __CPTR_cui, 141);
 return __x; 
 } 
 # 8 "/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h" 3
@@ -28077,24 +28077,24 @@ extern __attribute((gnu_inline)) inline void *bsearch(const void * __key, const 
 # 20 "/usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h" 3
 __attribute((__gnu_inline__)) extern inline void *bsearch(const void *__key, const void *__base, size_t __nmemb, size_t __size, __compar_fn_t 
 __compar) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 142);cpptestCoverageStmt(1U, 240 + 0, __CPTR_cui, 142);
-size_t __l, __u, __idx; cpptestCoverageStmt(2U, 240 + 0, __CPTR_cui, 142);
-const void *__p; cpptestCoverageStmt(3U, 240 + 0, __CPTR_cui, 142);
-int __comparison; cpptestCoverageStmt(4U, 240 + 0, __CPTR_cui, 142);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 142);cpptestCoverageStmt(1U, 521 + 0, __CPTR_cui, 142);
+size_t __l, __u, __idx; cpptestCoverageStmt(2U, 521 + 0, __CPTR_cui, 142);
+const void *__p; cpptestCoverageStmt(3U, 521 + 0, __CPTR_cui, 142);
+int __comparison; cpptestCoverageStmt(4U, 521 + 0, __CPTR_cui, 142);
 
-__l = 0; cpptestCoverageStmt(5U, 240 + 0, __CPTR_cui, 142);
+__l = 0; cpptestCoverageStmt(5U, 521 + 0, __CPTR_cui, 142);
 __u = __nmemb; 
-while (((void)cpptestCoverageStmt(6U, 240 + 0, __CPTR_cui, 142), __l < __u)) 
-{ cpptestCoverageStmt(7U, 240 + 0, __CPTR_cui, 142);
-__idx = (__l + __u) / 2; cpptestCoverageStmt(8U, 240 + 0, __CPTR_cui, 142);
-__p = (const void *)(((const char *)__base) + (__idx * __size)); cpptestCoverageStmt(9U, 240 + 0, __CPTR_cui, 142);
-__comparison = (*__compar)(__key, __p); 
-if (((void)cpptestCoverageStmt(10U, 240 + 0, __CPTR_cui, 142), __comparison < 0)) {cpptestCoverageStmt(11U, 240 + 0, __CPTR_cui, 142);
+while (((void)cpptestCoverageBlock(2, 521 + 15, __CPTR_cui, _CppTest_funcId, 142), ((void)cpptestCoverageStmt(6U, 521 + 0, __CPTR_cui, 142), (bool)cpptestCoverageCond((__l < __u), 1, 521 + 26, 521 + 27, __CPTR_cui, _CppTest_funcId, 142)))) 
+{ cpptestCoverageBlock(3, 521 + 15, __CPTR_cui, _CppTest_funcId, 142);cpptestCoverageStmt(7U, 521 + 0, __CPTR_cui, 142);
+__idx = (__l + __u) / 2; cpptestCoverageStmt(8U, 521 + 0, __CPTR_cui, 142);
+__p = (const void *)(((const char *)__base) + (__idx * __size)); cpptestCoverageStmt(9U, 521 + 0, __CPTR_cui, 142);
+__comparison = ((void)cpptestCoverageCall(1U, 521 + 38, __CPTR_cui, 142), (*__compar)(__key, __p)); 
+if (((void)cpptestCoverageStmt(10U, 521 + 0, __CPTR_cui, 142), (bool)cpptestCoverageCond((__comparison < 0), 2, 521 + 28, 521 + 29, __CPTR_cui, _CppTest_funcId, 142))) {cpptestCoverageBlock(4, 521 + 15, __CPTR_cui, _CppTest_funcId, 142);cpptestCoverageStmt(11U, 521 + 0, __CPTR_cui, 142);
 __u = __idx; } else 
-if (((void)cpptestCoverageStmt(12U, 240 + 0, __CPTR_cui, 142), __comparison > 0)) {cpptestCoverageStmt(13U, 240 + 0, __CPTR_cui, 142);
+if (((void)cpptestCoverageBlock(5, 521 + 15, __CPTR_cui, _CppTest_funcId, 142), ((void)cpptestCoverageStmt(12U, 521 + 0, __CPTR_cui, 142), (bool)cpptestCoverageCond((__comparison > 0), 3, 521 + 30, 521 + 31, __CPTR_cui, _CppTest_funcId, 142)))) {cpptestCoverageBlock(6, 521 + 15, __CPTR_cui, _CppTest_funcId, 142);cpptestCoverageStmt(13U, 521 + 0, __CPTR_cui, 142);
 __l = __idx + 1; } else 
 
-{ cpptestCoverageStmt(14U, 240 + 0, __CPTR_cui, 142);
+{ cpptestCoverageBlock(7, 521 + 15, __CPTR_cui, _CppTest_funcId, 142);cpptestCoverageStmt(14U, 521 + 0, __CPTR_cui, 142);
 
 #pragma GCC diagnostic push
 #pragma GCC diagnostic ignored "-Wcast-qual"
@@ -28103,8 +28103,8 @@ return (void *)__p;
 
 #pragma GCC diagnostic pop
 
-}    
-}  cpptestCoverageStmt(15U, 240 + 0, __CPTR_cui, 142);
+}    cpptestCoverageBlock(10, 521 + 15, __CPTR_cui, _CppTest_funcId, 142);
+}  cpptestCoverageBlock(11, 521 + 15, __CPTR_cui, _CppTest_funcId, 142);cpptestCoverageStmt(15U, 521 + 0, __CPTR_cui, 142);
 
 return __null; 
 } 
@@ -28198,8 +28198,8 @@ extern int getpt();
 extern int getloadavg(double  __loadavg[], int __nelem) noexcept(true) __attribute((__nonnull__(1))); 
 # 25 "/usr/include/x86_64-linux-gnu/bits/stdlib-float.h" 3
 __attribute((__gnu_inline__)) extern inline double  __attribute((__leaf__)) atof(const char *__nptr) noexcept(true) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 143);cpptestCoverageStmt(1U, 255 + 0, __CPTR_cui, 143);
-return strtod(__nptr, (char **)__null); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 143);cpptestCoverageStmt(1U, 560 + 0, __CPTR_cui, 143);
+return ((void)cpptestCoverageCall(1U, 560 + 1, __CPTR_cui, 143), strtod(__nptr, (char **)__null)); 
 } 
 # 23 "/usr/include/x86_64-linux-gnu/bits/stdlib.h" 3
 extern char *__realpath_chk(const char * __name, char * __resolved, size_t __resolvedlen) noexcept(true) __attribute((__warn_unused_result__)); 
@@ -28211,13 +28211,13 @@ extern char *__realpath_alias(const char * __name, char * __resolved) noexcept(t
 extern char *__realpath_chk_warn(const char * __name, char * __resolved, size_t __resolvedlen) noexcept(true) __asm__("__realpath_chk") __attribute((__warn_unused_result__)) __attribute((__warning__("second argument of realpath must be either NULL or at least PATH_MAX bytes long buffer"))); 
 # 37
 __attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) __attribute((__leaf__)) extern inline char *realpath(const char *__name, char *__resolved) noexcept(true) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 144);cpptestCoverageStmt(1U, 256 + 0, __CPTR_cui, 144);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 144);cpptestCoverageStmt(1U, 562 + 0, __CPTR_cui, 144);
 size_t sz = __builtin_object_size(__resolved, 2 > 1); 
 
-if (((void)cpptestCoverageStmt(2U, 256 + 0, __CPTR_cui, 144), sz == (size_t)(-1))) {cpptestCoverageStmt(3U, 256 + 0, __CPTR_cui, 144);
-return __realpath_alias(__name, __resolved); }  cpptestCoverageStmt(4U, 256 + 0, __CPTR_cui, 144);
+if (((void)cpptestCoverageStmt(2U, 562 + 0, __CPTR_cui, 144), (bool)cpptestCoverageCond((sz == (size_t)(-1)), 1, 562 + 8, 562 + 9, __CPTR_cui, _CppTest_funcId, 144))) {cpptestCoverageBlock(2, 562 + 4, __CPTR_cui, _CppTest_funcId, 144);cpptestCoverageStmt(3U, 562 + 0, __CPTR_cui, 144);
+return ((void)cpptestCoverageCall(1U, 562 + 12, __CPTR_cui, 144), __realpath_alias(__name, __resolved)); }  cpptestCoverageBlock(4, 562 + 4, __CPTR_cui, _CppTest_funcId, 144);cpptestCoverageStmt(4U, 562 + 0, __CPTR_cui, 144);
 # 48
-return __realpath_chk(__name, __resolved, sz); 
+return ((void)cpptestCoverageCall(2U, 562 + 12, __CPTR_cui, 144), __realpath_chk(__name, __resolved, sz)); 
 } 
 
 
@@ -28230,8 +28230,8 @@ extern int __ptsname_r_alias(int __fd, char * __buf, size_t __buflen) noexcept(t
 extern int __ptsname_r_chk_warn(int __fd, char * __buf, size_t __buflen, size_t __nreal) noexcept(true) __asm__("__ptsname_r_chk") __attribute((__nonnull__(2))) __attribute((__warning__("ptsname_r called with buflen bigger than size of buf"))); 
 # 65
 __attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) ptsname_r(int __fd, char *__buf, size_t __buflen) noexcept(true) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 145);cpptestCoverageStmt(1U, 260 + 0, __CPTR_cui, 145);
-return (((__builtin_constant_p(__builtin_object_size(__buf, 2 > 1)) && (__builtin_object_size(__buf, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__buflen)))0 < (__typeof__((__buflen)))(-1) || (__builtin_constant_p(__buflen) && (__buflen) > 0)) && __builtin_constant_p((((unsigned long)(__buflen)) <= ((__builtin_object_size(__buf, 2 > 1))) / ((sizeof(char)))))) && (((unsigned long)(__buflen)) <= ((__builtin_object_size(__buf, 2 > 1))) / ((sizeof(char)))))) ? __ptsname_r_alias(__fd, __buf, __buflen) : (((((__typeof__((__buflen)))0 < (__typeof__((__buflen)))(-1) || (__builtin_constant_p(__buflen) && (__buflen) > 0)) && __builtin_constant_p((((unsigned long)(__buflen)) <= (__builtin_object_size(__buf, 2 > 1)) / (sizeof(char))))) && !(((unsigned long)(__buflen)) <= (__builtin_object_size(__buf, 2 > 1)) / (sizeof(char)))) ? __ptsname_r_chk_warn(__fd, __buf, __buflen, __builtin_object_size(__buf, 2 > 1)) : __ptsname_r_chk(__fd, __buf, __buflen, __builtin_object_size(__buf, 2 > 1)))); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 145);cpptestCoverageStmt(1U, 576 + 0, __CPTR_cui, 145);
+return (((__builtin_constant_p(__builtin_object_size(__buf, 2 > 1)) && (__builtin_object_size(__buf, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__buflen)))0 < (__typeof__((__buflen)))(-1) || (__builtin_constant_p(__buflen) && (__buflen) > 0)) && __builtin_constant_p((((unsigned long)(__buflen)) <= ((__builtin_object_size(__buf, 2 > 1))) / ((sizeof(char)))))) && (((unsigned long)(__buflen)) <= ((__builtin_object_size(__buf, 2 > 1))) / ((sizeof(char)))))) ? ((void)cpptestCoverageCall(1U, 576 + 1, __CPTR_cui, 145), __ptsname_r_alias(__fd, __buf, __buflen)) : (((((__typeof__((__buflen)))0 < (__typeof__((__buflen)))(-1) || (__builtin_constant_p(__buflen) && (__buflen) > 0)) && __builtin_constant_p((((unsigned long)(__buflen)) <= (__builtin_object_size(__buf, 2 > 1)) / (sizeof(char))))) && !(((unsigned long)(__buflen)) <= (__builtin_object_size(__buf, 2 > 1)) / (sizeof(char)))) ? ((void)cpptestCoverageCall(2U, 576 + 1, __CPTR_cui, 145), __ptsname_r_chk_warn(__fd, __buf, __buflen, __builtin_object_size(__buf, 2 > 1))) : ((void)cpptestCoverageCall(3U, 576 + 1, __CPTR_cui, 145), __ptsname_r_chk(__fd, __buf, __buflen, __builtin_object_size(__buf, 2 > 1))))); 
 
 
 } 
@@ -28246,10 +28246,10 @@ extern int __wctomb_alias(char * __s, wchar_t __wchar) noexcept(true) __asm__("w
 __attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) extern inline int  __attribute((__leaf__)) wctomb(char *__s, wchar_t __wchar) noexcept(true) 
 { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 146);
 # 88
-if (((void)cpptestCoverageStmt(1U, 261 + 0, __CPTR_cui, 146), __builtin_object_size(__s, 2 > 1) != (size_t)(-1) && 16 > __builtin_object_size(__s, 2 > 1))) {cpptestCoverageStmt(2U, 261 + 0, __CPTR_cui, 146);
+if (((void)cpptestCoverageStmt(1U, 580 + 0, __CPTR_cui, 146), cpptestCoverageCond((__builtin_object_size(__s, 2 > 1) != (size_t)(-1)), 1, 580 + 7, 580 + 8, __CPTR_cui, _CppTest_funcId, 146) && cpptestCoverageCond((16 > __builtin_object_size(__s, 2 > 1)), 2, 580 + 9, 580 + 10, __CPTR_cui, _CppTest_funcId, 146))) {cpptestCoverageBlock(2, 580 + 3, __CPTR_cui, _CppTest_funcId, 146);cpptestCoverageStmt(2U, 580 + 0, __CPTR_cui, 146);
 
-return __wctomb_chk(__s, __wchar, __builtin_object_size(__s, 2 > 1)); }  cpptestCoverageStmt(3U, 261 + 0, __CPTR_cui, 146);
-return __wctomb_alias(__s, __wchar); 
+return ((void)cpptestCoverageCall(1U, 580 + 13, __CPTR_cui, 146), __wctomb_chk(__s, __wchar, __builtin_object_size(__s, 2 > 1))); }  cpptestCoverageBlock(4, 580 + 3, __CPTR_cui, _CppTest_funcId, 146);cpptestCoverageStmt(3U, 580 + 0, __CPTR_cui, 146);
+return ((void)cpptestCoverageCall(2U, 580 + 13, __CPTR_cui, 146), __wctomb_alias(__s, __wchar)); 
 } 
 
 
@@ -28271,11 +28271,11 @@ extern size_t __mbstowcs_chk_warn(wchar_t * __dst, const char * __src, size_t __
 # 117
 __attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline size_t  __attribute((__leaf__)) mbstowcs(wchar_t *__dst, const char *__src, size_t __len) noexcept(true) 
 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 147);
-if (((void)cpptestCoverageStmt(1U, 264 + 0, __CPTR_cui, 147), __builtin_constant_p(__dst == __null) && __dst == __null)) {cpptestCoverageStmt(2U, 264 + 0, __CPTR_cui, 147);
-return __mbstowcs_nulldst(__dst, __src, __len); } else {cpptestCoverageStmt(3U, 264 + 0, __CPTR_cui, 147);
+{ unsigned int _CppTest_funcId = cpptestCoverageFunctionCall(__CPTR_cui, 147);
+if (((void)cpptestCoverageStmt(1U, 595 + 0, __CPTR_cui, 147), (bool)cpptestCoverageDec((__builtin_constant_p(__dst == __null) && __dst == __null), 1, __CPTR_cui, _CppTest_funcId, 147))) {cpptestCoverageBlock(2, 595 + 3, __CPTR_cui, _CppTest_funcId, 147);cpptestCoverageStmt(2U, 595 + 0, __CPTR_cui, 147);
+return ((void)cpptestCoverageCall(1U, 595 + 9, __CPTR_cui, 147), __mbstowcs_nulldst(__dst, __src, __len)); } else {cpptestCoverageBlock(4, 595 + 3, __CPTR_cui, _CppTest_funcId, 147);cpptestCoverageStmt(3U, 595 + 0, __CPTR_cui, 147);
 
-return (((__builtin_constant_p(__builtin_object_size(__dst, 2 > 1)) && (__builtin_object_size(__dst, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(wchar_t)))))) && (((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(wchar_t)))))) ? __mbstowcs_alias(__dst, __src, __len) : (((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))))) && !(((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t)))) ? __mbstowcs_chk_warn(__dst, __src, __len, (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))) : __mbstowcs_chk(__dst, __src, __len, (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))))); }  
+return (((__builtin_constant_p(__builtin_object_size(__dst, 2 > 1)) && (__builtin_object_size(__dst, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(wchar_t)))))) && (((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(wchar_t)))))) ? ((void)cpptestCoverageCall(2U, 595 + 9, __CPTR_cui, 147), __mbstowcs_alias(__dst, __src, __len)) : (((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))))) && !(((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t)))) ? ((void)cpptestCoverageCall(3U, 595 + 9, __CPTR_cui, 147), __mbstowcs_chk_warn(__dst, __src, __len, (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t)))) : ((void)cpptestCoverageCall(4U, 595 + 9, __CPTR_cui, 147), __mbstowcs_chk(__dst, __src, __len, (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t)))))); }  
 
 } 
 
@@ -28292,8 +28292,8 @@ extern size_t __wcstombs_chk_warn(char * __dst, const wchar_t * __src, size_t __
 # 143
 __attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline size_t  __attribute((__leaf__)) wcstombs(char *__dst, const wchar_t *__src, size_t __len) noexcept(true) 
 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 148);cpptestCoverageStmt(1U, 267 + 0, __CPTR_cui, 148);
-return (((__builtin_constant_p(__builtin_object_size(__dst, 2 > 1)) && (__builtin_object_size(__dst, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(char)))))) && (((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(char)))))) ? __wcstombs_alias(__dst, __src, __len) : (((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(char))))) && !(((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(char)))) ? __wcstombs_chk_warn(__dst, __src, __len, __builtin_object_size(__dst, 2 > 1)) : __wcstombs_chk(__dst, __src, __len, __builtin_object_size(__dst, 2 > 1)))); 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 148);cpptestCoverageStmt(1U, 608 + 0, __CPTR_cui, 148);
+return (((__builtin_constant_p(__builtin_object_size(__dst, 2 > 1)) && (__builtin_object_size(__dst, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(char)))))) && (((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(char)))))) ? ((void)cpptestCoverageCall(1U, 608 + 1, __CPTR_cui, 148), __wcstombs_alias(__dst, __src, __len)) : (((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(char))))) && !(((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(char)))) ? ((void)cpptestCoverageCall(2U, 608 + 1, __CPTR_cui, 148), __wcstombs_chk_warn(__dst, __src, __len, __builtin_object_size(__dst, 2 > 1))) : ((void)cpptestCoverageCall(3U, 608 + 1, __CPTR_cui, 148), __wcstombs_chk(__dst, __src, __len, __builtin_object_size(__dst, 2 > 1))))); 
 
 
 } 
@@ -28310,12 +28310,12 @@ using ::abs;
 
 
 
-inline long abs(long __i) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 149);cpptestCoverageStmt(1U, 268 + 0, __CPTR_cui, 149);return __builtin_labs(__i); } 
+inline long abs(long __i) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 149);cpptestCoverageStmt(1U, 612 + 0, __CPTR_cui, 149);return __builtin_labs(__i); } 
 
 
 
 
-inline long long abs(long long __x) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 150);cpptestCoverageStmt(1U, 269 + 0, __CPTR_cui, 150);return __builtin_llabs(__x); } 
+inline long long abs(long long __x) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 150);cpptestCoverageStmt(1U, 613 + 0, __CPTR_cui, 150);return __builtin_llabs(__x); } 
 # 71 "/usr/include/c++/13/bits/std_abs.h" 3
 constexpr double abs(double __x) 
 { return __builtin_fabs(__x); } 
@@ -28387,7 +28387,7 @@ using ::wctomb;
 
 
 
-inline ldiv_t div(long __i, long __j) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 151);cpptestCoverageStmt(1U, 270 + 0, __CPTR_cui, 151);return ldiv(__i, __j); } 
+inline ldiv_t div(long __i, long __j) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 151);cpptestCoverageStmt(1U, 614 + 0, __CPTR_cui, 151);return ldiv(__i, __j); } 
 
 
 
@@ -28409,7 +28409,7 @@ using ::llabs;
 
 
 inline lldiv_t div(long long __n, long long __d) 
-{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 152);cpptestCoverageStmt(1U, 271 + 0, __CPTR_cui, 152);lldiv_t __q; cpptestCoverageStmt(2U, 271 + 0, __CPTR_cui, 152);__q.quot = __n / __d; cpptestCoverageStmt(3U, 271 + 0, __CPTR_cui, 152);__q.rem = __n % __d; cpptestCoverageStmt(4U, 271 + 0, __CPTR_cui, 152);return __q; } 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 152);cpptestCoverageStmt(1U, 615 + 0, __CPTR_cui, 152);lldiv_t __q; cpptestCoverageStmt(2U, 615 + 0, __CPTR_cui, 152);__q.quot = __n / __d; cpptestCoverageStmt(3U, 615 + 0, __CPTR_cui, 152);__q.rem = __n % __d; cpptestCoverageStmt(4U, 615 + 0, __CPTR_cui, 152);return __q; } 
 
 using ::lldiv;
 # 231 "/usr/include/c++/13/cstdlib" 3
@@ -33186,7 +33186,7 @@ return std :: make_pair (__last , __last) ;
 # 2 "misc/CODSTA-MCPP-17_c-3.cpp"
 std::function< int (void)>  glob; 
 
-void g1(int p) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 153);cpptestCoverageStmt(1U, 275 + 0, __CPTR_cui, 153);
+void g1(int p) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 153);cpptestCoverageStmt(1U, 619 + 0, __CPTR_cui, 153);
 (glob = ([&]() { 
 return p; 
 } )); 
@@ -33196,7 +33196,7 @@ return p;
 
 
 #if CPPTEST_USE_GLOBAL_AUTO_FINALIZER
-static __CPTR_Finalizer_3168738522_482409_208422864 __CPTR_finalizer;
+static __CPTR_Finalizer_3168738522_490274_210872046 __CPTR_finalizer;
 #endif
 
 
