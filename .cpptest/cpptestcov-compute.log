@@ -1,0 +1,711 @@
+2026-01-30 20:14:05,524 [INFO] Starting cpptestcov-compute 2025.2.0 (10.7.3.20251120B1193)... at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:35)
+2026-01-30 20:14:05,530 [INFO] Arguments: [-clog=cpptest_results.clog, -map=.cpptest/cpptestcc, -out=.coverage] at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:36)
+2026-01-30 20:14:05,539 [INFO] Max memory available: 4167041024 at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:37)
+2026-01-30 20:14:05,547 [INFO] Available CPUs: 4 at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:38)
+2026-01-30 20:14:05,548 [INFO] Java home: /home/dx/.sdkman/candidates/java/17.0.14-amzn at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:39)
+2026-01-30 20:14:05,549 [INFO] Java version: 17.0.14 at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:40)
+2026-01-30 20:14:05,554 [INFO] Java vendor: Amazon.com Inc. at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:41)
+2026-01-30 20:14:05,555 [INFO] OS arch: amd64 at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:42)
+2026-01-30 20:14:05,556 [INFO] OS name: Linux at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:43)
+2026-01-30 20:14:05,559 [INFO] OS version: 6.14.0-37-generic at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:44)
+2026-01-30 20:14:05,560 [INFO] Working dir (user.dir): /home/dx/src/demo-eclipse at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:45)
+2026-01-30 20:14:05,561 [INFO] Home dir (user.home): /home/dx at com.parasoft.cpptest.coverage.common.Logging.initLogger(Logging.java:46)
+2026-01-30 20:14:06,183 [INFO] Started ProfilerDumper listening thread on command file: /home/dx/src/demo-eclipse/xtest_dump_stats.cmd at com.parasoft.xtest.common.profiler.ProfilerStatisticsService.<init>(ProfilerStatisticsService.java:54)
+2026-01-30 20:14:06,355 [DEBUG] Upgrading license property: "cpptestcov.license.use_network=false" to "cpptestct.license.use_network=false" at com.parasoft.cpptest.coverage.common.Settings.lambda$upgradeLicenseProperties$4(Settings.java:142)
+2026-01-30 20:14:06,356 [DEBUG] Upgrading license property: "cpptestcov.license.local.password=PARASOFT_911B37453584B0ADAA3FE4E2D9E101D90E8DF721910AA46A92D477A5C77C8EF4EF1BD28D35CEB149C47E12EDBAE7AABD736627EFEEAFCAEB869E0D7A30493684_99B6EE5580A71E015BBA048D54E277F537FDD57586BDC98C510A19C98A387B9B2A3EEE375E9AD020EB14A6A588D96DC7772E78E1476B0843B96F52A1CE2BDE70" to "cpptestct.license.local.password=PARASOFT_911B37453584B0ADAA3FE4E2D9E101D90E8DF721910AA46A92D477A5C77C8EF4EF1BD28D35CEB149C47E12EDBAE7AABD736627EFEEAFCAEB869E0D7A30493684_99B6EE5580A71E015BBA048D54E277F537FDD57586BDC98C510A19C98A387B9B2A3EEE375E9AD020EB14A6A588D96DC7772E78E1476B0843B96F52A1CE2BDE70" at com.parasoft.cpptest.coverage.common.Settings.lambda$upgradeLicenseProperties$4(Settings.java:142)
+2026-01-30 20:14:06,410 [INFO] Diagnostics mode is ON. File=.cpptest/xtest.diagnostics.txt at com.parasoft.xtest.services.api.diagnostics.ServiceDiagnosticCollector.initialize(ServiceDiagnosticCollector.java:306)
+2026-01-30 20:14:06,433 [INFO] [CONSOLE]  at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:06,434 [INFO] [CONSOLE] Checking license ... at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:06,443 [DEBUG] Configured native libraries path by property "xtest.os.libs.dir": /opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/lib/os/linux/x86_64 at com.parasoft.xtest.common.nativecode.NativeDLL.loadLibrary(NativeDLL.java:62)
+2026-01-30 20:14:06,444 [DEBUG] Loading Xtest native library from: /opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/lib/os/linux/x86_64/... at com.parasoft.xtest.common.nativecode.NativeDLL.loadLibrary(NativeDLL.java:70)
+2026-01-30 20:14:06,455 [DEBUG] Scheduling collecting of diagnostics information for com.parasoft.xtest.lic.client.internal.service.LicenseService@77b14724 at com.parasoft.xtest.services.api.diagnostics.ServiceDiagnosticCollector.collect(ServiceDiagnosticCollector.java:120)
+2026-01-30 20:14:06,492 [INFO] Using license source store from null at com.parasoft.xtest.lic.client.LicenseDefinitionStorage.setupPreferenceStore(LicenseDefinitionStorage.java:209)
+2026-01-30 20:14:06,520 [DEBUG] Setting: cpptestct.license.local.password mapped to storage key: cpptestct.license.local.password at com.parasoft.xtest.common.preferences.PreferenceStoreUtil.patchWithLocalSettings(PreferenceStoreUtil.java:213)
+2026-01-30 20:14:06,522 [DEBUG] Setting: cpptestct.license.network.edition mapped to storage key: cpptestct.license.network.edition at com.parasoft.xtest.common.preferences.PreferenceStoreUtil.patchWithLocalSettings(PreferenceStoreUtil.java:213)
+2026-01-30 20:14:06,526 [DEBUG] Setting: cpptestct.license.use_network mapped to storage key: cpptestct.license.use_network at com.parasoft.xtest.common.preferences.PreferenceStoreUtil.patchWithLocalSettings(PreferenceStoreUtil.java:213)
+2026-01-30 20:14:06,536 [INFO] Number of telemetry configurations: 1 at com.parasoft.xtest.common.telemetry.UTelemetry.getTelemetryConfiguration(UTelemetry.java:65)
+2026-01-30 20:14:06,544 [DEBUG] Telemetry connection string: qVx9N1NMROjrd/s5HgmLbh4kIv6dTNYdzEy4zAL6u0SUx7CLOwrBWyMGXcDILMBNTVAryX2ODUXg2PfuDcw6HNwMMYWqbGNm3sEiI+S6e9uXK5Drf/rIq7sl7+L9GQlWWXWWpD+TqJVq8yrwlAD1uS6Ltgs6fqZhCfD41sVTBXKodhCyhPb+OqYP45dEWdglGqC3a+n30GvHqRfROoHGbDuOk0JAHLpMcPa/1V+jxVC3RquIaZIc+9/XM4cVYgAzTSsb/wuUd+FHntPOe9oOmjZy+x0MFGeSJ7FDLFTG8KANa/rG7k4JPXx2AbD54SV1Rl6VfELg1rT61V38yglfNw== at com.parasoft.cpptest.coverage.common.telemetry.TelemetryConfiguration.getConnectionString(TelemetryConfiguration.java:27)
+2026-01-30 20:14:06,553 [INFO] Encoding and charset detected: at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:34)
+2026-01-30 20:14:06,556 [INFO] - default charset: UTF-8 at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:35)
+2026-01-30 20:14:06,556 [INFO] - native encoding: UTF-8 at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:36)
+2026-01-30 20:14:06,557 [INFO] - file encoding: UTF-8 at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:37)
+2026-01-30 20:14:06,557 [INFO] Configured to use:  at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:68)
+2026-01-30 20:14:06,558 [INFO] - native encoding: UTF-8 at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:69)
+2026-01-30 20:14:06,558 [INFO] - file encoding: UTF-8 at com.parasoft.xtest.common.encoding.EncodingUtil.setEncodingsFromProperties(EncodingUtil.java:70)
+2026-01-30 20:14:06,667 [INFO] Setting connection string by configuration service at com.parasoft.xtest.common.telemetry.TelemetryReporter.findConnectionString(TelemetryReporter.java:129)
+2026-01-30 20:14:06,831 [DEBUG] Cannot find company name. Probably will be provided by license event. at com.parasoft.xtest.common.telemetry.TelemetryReporter.findCompanyName(TelemetryReporter.java:209)
+2026-01-30 20:14:06,835 [DEBUG] Scheduling collecting of diagnostics information for com.parasoft.xtest.common.telemetry.TelemetryReporter@6e1bb020 at com.parasoft.xtest.services.api.diagnostics.ServiceDiagnosticCollector.collect(ServiceDiagnosticCollector.java:120)
+2026-01-30 20:14:06,862 [DEBUG] Available Cloud VMs: [Docker, AWS, Azure] at com.parasoft.xtest.common.vm.VMInfoFactory.provideVMInfo(VMInfoFactory.java:45)
+2026-01-30 20:14:06,863 [DEBUG] Docker: Detection... at com.parasoft.xtest.common.vm.VMInfoFactory.provideVMInfo(VMInfoFactory.java:52)
+2026-01-30 20:14:06,879 [DEBUG] Docker: Processing file: cgroup at com.parasoft.xtest.common.vm.DockerDetector.extractDockerId(DockerDetector.java:152)
+2026-01-30 20:14:06,882 [DEBUG] Docker: Processing file: cgroup at com.parasoft.xtest.common.vm.DockerDetector.extractDockerId(DockerDetector.java:152)
+2026-01-30 20:14:06,888 [DEBUG] Docker: Processing file: mountinfo at com.parasoft.xtest.common.vm.DockerDetector.extractDockerId(DockerDetector.java:152)
+2026-01-30 20:14:06,912 [DEBUG] AWS: Detection... at com.parasoft.xtest.common.vm.VMInfoFactory.provideVMInfo(VMInfoFactory.java:52)
+2026-01-30 20:14:06,918 [INFO] AWS: VM UUID disabled. at com.parasoft.xtest.common.vm.AWSDetector.isAllowed(AWSDetector.java:37)
+2026-01-30 20:14:06,918 [DEBUG] Azure: Detection... at com.parasoft.xtest.common.vm.VMInfoFactory.provideVMInfo(VMInfoFactory.java:52)
+2026-01-30 20:14:06,929 [DEBUG] Azure: Azure id 7783-7084-3265-9085-8269-3286-77 is not found in /sys/devices/virtual/dmi/id/chassis_asset_tag at com.parasoft.xtest.common.vm.AzureDetector.isAzureDetected(AzureDetector.java:134)
+2026-01-30 20:14:06,930 [DEBUG] Azure: /var/lib/dhclient/dhclient-eth0.lease file is not found... at com.parasoft.xtest.common.vm.AzureDetector.isAzureDetected(AzureDetector.java:124)
+2026-01-30 20:14:06,932 [DEBUG] Azure: /var/lib/dhcp/dhclient.eth0.leases file is not found... at com.parasoft.xtest.common.vm.AzureDetector.isAzureDetected(AzureDetector.java:124)
+2026-01-30 20:14:06,933 [DEBUG] Cannot detect Azure environment. None of used Azure id is valid at com.parasoft.xtest.common.vm.AzureDetector.usingAzureVM(AzureDetector.java:113)
+2026-01-30 20:14:06,933 [DEBUG] No Cloud VMInfo found at com.parasoft.xtest.common.vm.VMInfoFactory.provideVMInfo(VMInfoFactory.java:84)
+2026-01-30 20:14:06,950 [DEBUG] File [/home/dx/.parasoft/cpptestct/10.7/license/current.bor] not exists. at com.parasoft.xtest.lic.client.internal.BorrowedLicenseManager.load(BorrowedLicenseManager.java:305)
+2026-01-30 20:14:07,138 [INFO] security.provider.1=SUN at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,139 [INFO] security.provider.2=SunRsaSign at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,140 [INFO] security.provider.3=SunEC at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,141 [INFO] security.provider.4=SunJSSE at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,142 [INFO] security.provider.5=SunJCE at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,142 [INFO] security.provider.6=SunJGSS at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,143 [INFO] security.provider.7=SunSASL at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,143 [INFO] security.provider.8=XMLDSig at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,146 [INFO] security.provider.9=SunPCSC at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,147 [INFO] security.provider.10=JdkLDAP at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,147 [INFO] security.provider.11=JdkSASL at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,148 [INFO] security.provider.12=SunPKCS11 at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:42)
+2026-01-30 20:14:07,149 [INFO] [FIPS] - Expected exactly 3 providers but was: 12 at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:47)
+2026-01-30 20:14:07,150 [INFO] [FIPS] - security.provider.1=org.bouncycastle.jcajce.provider.BouncyCastleFipsProvider at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:51)
+2026-01-30 20:14:07,150 [INFO] [FIPS] - security.provider.2=org.bouncycastle.jsse.provider.BouncyCastleJsseProvider fips:BCFIPS at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:55)
+2026-01-30 20:14:07,151 [INFO] [FIPS] - ssl.KeyManagerFactory.algorithm=PKIX at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:69)
+2026-01-30 20:14:07,151 [INFO] [FIPS] - keystore.type.compat=false at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:69)
+2026-01-30 20:14:07,152 [INFO] [FIPS] - keystore.type=fips at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:69)
+2026-01-30 20:14:07,152 [INFO] [FIPS] - org.bouncycastle.fips.approved_only=true at com.parasoft.xtest.common.FIPSUtil.privilegedValidateFipsJavaConfiguration(FIPSUtil.java:75)
+2026-01-30 20:14:07,159 [INFO] [CONSOLE] License: Initializing local license for C/C++test CT 10.7 at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,160 [INFO] initialization: begin at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.doInitialize(InternalLicenseManager.java:639)
+2026-01-30 20:14:07,162 [DEBUG] CLI mode - not checking whether the license is starting as deactivated. at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.isStartingDeactivated(InternalLicenseManager.java:256)
+2026-01-30 20:14:07,163 [DEBUG] Asynchronous activation of the license during initialization at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.doInitialize(InternalLicenseManager.java:647)
+2026-01-30 20:14:07,164 [DEBUG] activateLicense: entered activation mode in THREAD: ServiceDiagnosticCollector Thread@36377de9 THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.activateLicense(InternalLicenseManager.java:423)
+2026-01-30 20:14:07,173 [DEBUG] Waiting for license activation for: THREAD: main@22ffa91a THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.waitForActivation(InternalLicenseManager.java:1292)
+2026-01-30 20:14:07,173 [INFO] [CONSOLE] License: Activating Custom Edition at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,173 [INFO] activateLicense: begin in THREAD: AsyncThread: InternalLicenseManager.activateLicense:428@16b8a4cd THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.internalActivateLicense(InternalLicenseManager.java:460)
+2026-01-30 20:14:07,174 [DEBUG] No pending released found, skip releasing.. at com.parasoft.xtest.lic.client.internal.BorrowedLicenseManager.processReleassing(BorrowedLicenseManager.java:133)
+2026-01-30 20:14:07,175 [INFO] Borrowed license file [/home/dx/.parasoft/cpptestct/10.7/license/current.bor] does not exist, moving to released skipped. at com.parasoft.xtest.lic.client.internal.BorrowedLicenseManager.moveToReleased(BorrowedLicenseManager.java:351)
+2026-01-30 20:14:07,175 [DEBUG] No pending released found, skip releasing.. at com.parasoft.xtest.lic.client.internal.BorrowedLicenseManager.processReleassing(BorrowedLicenseManager.java:133)
+2026-01-30 20:14:07,176 [INFO] [CONSOLE] License: Checking features at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,176 [INFO] Checking license features... at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.processLicenseNoBorrow(LicenseCheckThread.java:164)
+2026-01-30 20:14:07,178 [DEBUG] Waiting for license activation for: THREAD: ServiceDiagnosticCollector Thread@36377de9 THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.waitForActivation(InternalLicenseManager.java:1292)
+2026-01-30 20:14:07,179 [INFO] Feature: C/C++test CT, version: 10.7 at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.checkMainFeature(LicenseCheckThread.java:616)
+2026-01-30 20:14:07,183 [INFO] Using all users common parasoft directory to create token file. at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFileRoot(TokenFilesStorage.java:305)
+2026-01-30 20:14:07,185 [WARN] Call to find all users common parasoft directory is avaialble only on Windows. at com.parasoft.xtest.common.SystemInfoUtil.getAllUsersCommonParasoftDirectory(SystemInfoUtil.java:360)
+2026-01-30 20:14:07,185 [INFO] Cannot get all users common parasoft directory. (Windows only) at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFileRoot(TokenFilesStorage.java:309)
+2026-01-30 20:14:07,185 [INFO] Using system temp directory to create token file. at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFileRoot(TokenFilesStorage.java:319)
+2026-01-30 20:14:07,186 [INFO] Token dir: /tmp/.pslic at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.initRoot(TokenFilesStorage.java:299)
+2026-01-30 20:14:07,199 [DEBUG] Using token file for user dx: /tmp/.pslic/911B37453584B0ADAA3FE4E2D9E101_4a2b94f8a97ab5760cdd.tok at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFile(TokenFilesStorage.java:271)
+2026-01-30 20:14:07,227 [INFO] License configured at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.checkMainFeature(LicenseCheckThread.java:624)
+2026-01-30 20:14:07,228 [INFO] [CONSOLE] License: Main C/C++test CT feature: License is valid at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,228 [INFO] Final main feature status: OK at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.logFeatureStatus(LicenseCheckThread.java:548)
+2026-01-30 20:14:07,229 [DEBUG] Checking status of feature 'CT Core' in single-check mode. at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.checkFeaturesStatesLocal(LicenseCheckThread.java:436)
+2026-01-30 20:14:07,237 [DEBUG] Using token file for user dx: /tmp/.pslic/911B37453584B0ADAA3FE4E2D9E101_4a2b94f8a97ab5760cdd.tok at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFile(TokenFilesStorage.java:271)
+2026-01-30 20:14:07,242 [INFO] Final status of feature 'CT Core': OK at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.logFeatureStatus(LicenseCheckThread.java:550)
+2026-01-30 20:14:07,243 [INFO] [CONSOLE] License: CT Core feature: License is valid at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,243 [DEBUG] Checking status of feature 'CT Extended Coverage' in single-check mode. at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.checkFeaturesStatesLocal(LicenseCheckThread.java:436)
+2026-01-30 20:14:07,245 [DEBUG] Using token file for user dx: /tmp/.pslic/911B37453584B0ADAA3FE4E2D9E101_4a2b94f8a97ab5760cdd.tok at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFile(TokenFilesStorage.java:271)
+2026-01-30 20:14:07,250 [INFO] Final status of feature 'CT Extended Coverage': OK at com.parasoft.xtest.lic.client.internal.LicenseCheckThread.logFeatureStatus(LicenseCheckThread.java:550)
+2026-01-30 20:14:07,250 [INFO] [CONSOLE] License: CT Extended Coverage feature: License is valid at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,252 [DEBUG] Telemetry event: xtest.license.check.data at com.parasoft.xtest.common.telemetry.UTelemetry.reportEvent(UTelemetry.java:82)
+2026-01-30 20:14:07,258 [DEBUG] Updated company id to N0+Me3v9QnfZ3QaWlaEJ2pHxXb6vLfAzHpCWKhlkbyE= at com.parasoft.xtest.common.telemetry.TelemetryReporter.updateCompanyName(TelemetryReporter.java:378)
+2026-01-30 20:14:07,258 [DEBUG] Ignoring telemetry event: xtest.license.check.data at com.parasoft.xtest.common.telemetry.TelemetryReporter.reportEvent(TelemetryReporter.java:223)
+2026-01-30 20:14:07,259 [DEBUG] C/C++test CT STATUS: License is valid at com.parasoft.xtest.lic.client.internal.FeaturesStates.getMainFeatureStatus(FeaturesStates.java:199)
+2026-01-30 20:14:07,259 [INFO] activateLicense: end, overall status: OK in THREAD: AsyncThread: InternalLicenseManager.activateLicense:428@16b8a4cd THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.internalActivateLicense(InternalLicenseManager.java:464)
+2026-01-30 20:14:07,259 [INFO] [CONSOLE] License: Activation finished: License is valid at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,260 [INFO] [CONSOLE] License: Machine id LINUX2-446d673f (Default) at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,260 [INFO] cancelOtherThreads: begin at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.cancelOtherThreads(InternalLicenseManager.java:942)
+2026-01-30 20:14:07,260 [DEBUG] C/C++test CT STATUS: License is valid at com.parasoft.xtest.lic.client.internal.FeaturesStates.getMainFeatureStatus(FeaturesStates.java:199)
+2026-01-30 20:14:07,261 [DEBUG] activateLicense: leaving activation mode in THREAD: AsyncThread: InternalLicenseManager.activateLicense:428@16b8a4cd THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.activateLicenseFinished(InternalLicenseManager.java:1058)
+2026-01-30 20:14:07,261 [DEBUG] Finished waiting for license activation for: THREAD: main@22ffa91a THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.waitForActivation(InternalLicenseManager.java:1304)
+2026-01-30 20:14:07,262 [DEBUG] Finished waiting for license activation for: THREAD: ServiceDiagnosticCollector Thread@36377de9 THIS@4cd1c80a at com.parasoft.xtest.lic.client.internal.InternalLicenseManager.waitForActivation(InternalLicenseManager.java:1304)
+2026-01-30 20:14:07,264 [INFO] [CONSOLE] Done. [893 ms] at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,264 [DEBUG] C/C++test CT STATUS: License is valid at com.parasoft.xtest.lic.client.internal.FeaturesStates.getMainFeatureStatus(FeaturesStates.java:199)
+2026-01-30 20:14:07,270 [INFO] [CONSOLE] Sending usage data is disabled, use usage.reporting.enabled to enable at com.parasoft.cpptest.coverage.common.Console.writeln(Console.java:55)
+2026-01-30 20:14:07,280 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/07/f42ba2/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,281 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/07/f42ba2/0/dbutil.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,283 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=3834883647765217280 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,284 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/dbutil.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,285 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482366yfvgU49/ParaSoft482366y7WldzS.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,285 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,285 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,286 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,286 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,287 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,287 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,288 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,288 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,289 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,289 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,289 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,296 [DEBUG] Finished collecting of diagnostics information for com.parasoft.xtest.lic.client.internal.service.LicenseService@77b14724 at com.parasoft.xtest.services.api.diagnostics.ServiceDiagnosticCollector$2.run(ServiceDiagnosticCollector.java:130)
+2026-01-30 20:14:07,297 [DEBUG] Finished collecting of diagnostics information for com.parasoft.xtest.common.telemetry.TelemetryReporter@6e1bb020 at com.parasoft.xtest.services.api.diagnostics.ServiceDiagnosticCollector$2.run(ServiceDiagnosticCollector.java:130)
+2026-01-30 20:14:07,300 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,506 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/08/185649/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,507 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/08/185649/0/CODSTA-MCPP-31.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,507 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=1558941857268891648 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,508 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-31.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,508 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482425yBVlAEo/ParaSoft482425yQvzCg4.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,509 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,509 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,510 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,512 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,513 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,515 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,516 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,517 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,518 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,519 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,520 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,522 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,526 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/0b/73f006/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,527 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/0b/73f006/0/CODSTA-MCPP-50.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,530 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-3226119552672727040 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,531 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-50.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,531 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482437yCK5kV4/ParaSoft482437yLvQRKB.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,532 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,532 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/basic_string.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,533 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/char_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,534 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,534 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception_ptr.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,535 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,535 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/ios_base.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,535 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/locale_classes.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,536 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,536 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/nested_exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,537 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,537 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,538 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,538 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,538 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/exception at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,539 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/ext/atomicity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,539 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,540 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/string_view at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,540 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/system_error at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,540 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,541 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/typeinfo at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,542 [DEBUG] Coverable file detected - may be ignored later: /usr/include/pthread.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,542 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,543 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,543 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,544 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,544 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,544 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,545 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,545 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,546 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,547 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,547 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,548 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,548 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,567 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,572 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/18/741779/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,575 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/18/741779/0/BaseDisplay.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,580 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-4184395613326016512 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,580 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/BaseDisplay.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,581 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/BaseDisplay.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,581 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482314y8h80V4/ParaSoft482314ya121P9.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,583 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,584 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/basic_string.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,585 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/char_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,585 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,586 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception_ptr.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,587 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,587 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/ios_base.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,587 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/locale_classes.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,588 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/locale_facets.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,588 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,589 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/nested_exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,589 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,590 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,590 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,591 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,591 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/exception at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,592 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/ext/atomicity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,593 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,593 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/string_view at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,594 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/system_error at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,594 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,594 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/typeinfo at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,595 [DEBUG] Coverable file detected - may be ignored later: /usr/include/pthread.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,595 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,595 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,595 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,596 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,596 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,596 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,597 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,597 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,597 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,598 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,598 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,598 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,599 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,599 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,606 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,615 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/28/1ce58a/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,616 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/28/1ce58a/0/decide.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,616 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=2085788246880550912 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,617 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/decide.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,617 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,621 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/2e/3a6f77/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,621 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/2e/3a6f77/0/CODSTA-MCPP-45.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,622 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-4320145716937752576 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,622 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/bbb/ccc/CODSTA-MCPP-45.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,623 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,627 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/30/0b7718/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,627 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/30/0b7718/0/CODSTA-MCPP-57.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,628 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=7283369926889308160 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,629 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/bbb/ccc/CODSTA-MCPP-57.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,629 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482490yyZ8r42/ParaSoft482490y1hQvrc.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,630 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/align.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,630 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,630 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/atomic_base.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,631 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,631 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception_ptr.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,635 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,635 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/nested_exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,635 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,636 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/shared_ptr_base.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,636 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,637 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/exception at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,637 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/ext/atomicity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,637 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/ext/concurrence.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,638 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/memory at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,638 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,638 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,638 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/typeinfo at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,639 [DEBUG] Coverable file detected - may be ignored later: /usr/include/pthread.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,639 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,640 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,640 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,640 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,644 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,649 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/4c/e0d10d/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,649 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/4c/e0d10d/0/CODSTA-MCPP-17_c-3.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,649 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-2730191430034128896 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,650 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/CODSTA-MCPP-17_c-3.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,650 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482409yuKj2wv/ParaSoft482409yt8ZGEG.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,650 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,651 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,651 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,651 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/hashtable_policy.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,652 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,652 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,652 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,653 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_function.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,653 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/stl_bvector.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,653 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,653 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,654 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,654 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,654 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/typeinfo at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,655 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,655 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,655 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,656 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,656 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,656 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,657 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,659 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,667 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/60/6127e2/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,670 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/60/6127e2/0/ATM.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,671 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=3358525728294436864 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,671 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/ATM.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,672 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/Account.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,672 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/BaseDisplay.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,672 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482273yyXn3PG/ParaSoft482273yOwbqp5.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,673 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,673 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/basic_string.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,673 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/char_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,673 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,674 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,674 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,675 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,675 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,676 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/stl_bvector.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,676 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,676 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,676 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,677 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/string_view at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,677 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,677 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,678 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,678 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,678 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,679 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,679 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,679 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,680 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,680 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,680 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,680 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,681 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,685 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,690 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/69/5dd69b/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,691 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/69/5dd69b/0/main.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,691 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-1302989053297164288 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,691 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/cyclone.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,692 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/Account.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,692 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/BaseDisplay.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,692 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/main.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,693 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-15_b-3.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,693 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-53.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,693 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/bbb/ccc/CODSTA-MCPP-40.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,694 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482522yA27YUN/ParaSoft482522yqfH2OY.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,694 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,694 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/basic_string.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,695 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/char_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,695 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,695 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception_ptr.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,696 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,696 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/ios_base.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,696 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/locale_classes.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,697 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/locale_facets.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,697 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,697 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/nested_exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,697 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,698 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,698 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/stl_bvector.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,698 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,698 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,699 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/exception at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,699 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/ext/atomicity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,699 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,700 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/string_view at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,700 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/system_error at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,700 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,700 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/typeinfo at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,701 [DEBUG] Coverable file detected - may be ignored later: /usr/include/pthread.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,701 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,701 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,702 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,702 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,702 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,703 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,703 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,703 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,704 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,704 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,704 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,704 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,705 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_inline.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,705 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/gthr-default.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,713 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,719 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/7b/6dcb8a/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,719 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/7b/6dcb8a/0/CODSTA-MCPP-11_a_cpp11-4.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,720 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-7545392652716343296 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,720 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/CODSTA-MCPP-11_a_cpp11-4.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,721 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,725 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/7d/e4996e/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,726 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/7d/e4996e/0/CODSTA-MCPP-04.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,726 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=4243684269995589632 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,727 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-04.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,727 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482456yxDZkZd/ParaSoft482456yNRVWvr.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,727 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,729 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,729 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,730 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,735 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/84/9bcce8/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,738 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/84/9bcce8/0/CODSTA-MCPP-42.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,738 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-5397669311181488128 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,739 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-42.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,739 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,745 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/84/f059ee/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,745 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/84/f059ee/0/CODSTA-MCPP-48.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,746 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-4997684573182623744 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,746 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/bbb/CODSTA-MCPP-48.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,747 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,751 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/8f/9f5133/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,751 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/8f/9f5133/0/CODSTA-MCPP-103.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,752 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=468217526422077440 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,752 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/aaa/CODSTA-MCPP-103.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,753 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,758 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/9d/573875/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,758 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/9d/573875/0/Account.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,758 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=4737168178285641728 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,761 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/Account.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,761 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/Account.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,762 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482509yBf8Tca/ParaSoft482509yrmWwSQ.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,762 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,764 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/basic_string.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,764 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/char_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,764 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,765 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,765 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,765 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,766 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,766 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,766 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,767 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,767 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/string_view at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,768 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,769 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,769 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,770 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,770 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,770 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,771 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,771 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,771 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,771 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,772 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,772 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,772 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,778 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,782 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/d6/935c8c/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,783 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/d6/935c8c/0/BD-PB-NORETURN.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,783 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=-2840004054346629120 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,784 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/BD-PB-NORETURN.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,784 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482375yrYCFjP/ParaSoft482375y31Lpso.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,784 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,784 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,785 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,785 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,785 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,785 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,786 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,786 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,786 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,787 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,791 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/e7/240b44/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,791 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/e7/240b44/0/CODSTA-MCPP-01-3.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,792 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=5829434024434597888 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,792 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/misc/CODSTA-MCPP-01-3.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,792 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,795 [DEBUG] CoverageSrcRoot - missing mapping file ignored: .cpptest/cpptestcc/fe/e941be/0/.pathmap at com.parasoft.xtest.cpp.coverage.map.MapReader$CoverageSrcRootMapper.getMappings(MapReader.java:737)
+2026-01-30 20:14:07,796 [DEBUG] Reading coverage data file (.map): .cpptest/cpptestcc/fe/e941be/0/Bank.cpp.map at com.parasoft.xtest.cpp.coverage.map.MapReader.<init>(MapReader.java:80)
+2026-01-30 20:14:07,796 [DEBUG] Coverage data file (.map) header: mode=2024, version=8, correct=true, translationUnitId=1249468916468547584 at com.parasoft.xtest.cpp.coverage.map.MapReader.checkHeaderData(MapReader.java:236)
+2026-01-30 20:14:07,796 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/Bank.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,797 [DEBUG] Coverable file detected - may be ignored later: /home/dx/src/demo-eclipse/include/Account.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,797 [DEBUG] Coverable file detected - may be ignored later: /tmp/ParaSoft482305yVrA3Y1/ParaSoft482305ynb0pZx.cpp at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,797 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/alloc_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,797 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/basic_string.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,798 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/char_traits.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,798 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/exception.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,798 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/functional_hash.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,798 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/memory_resource.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,799 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/predefined_ops.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,799 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/std_abs.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,799 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/stl_bvector.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,799 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/bits/uses_allocator.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,799 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/cstdlib at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,800 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/new at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,800 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/string_view at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,800 [DEBUG] Coverable file detected - may be ignored later: /usr/include/c++/13/tuple at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,801 [DEBUG] Coverable file detected - may be ignored later: /usr/include/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,801 [DEBUG] Coverable file detected - may be ignored later: /usr/include/wchar.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,801 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/byteswap.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,801 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,802 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdio2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,802 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,802 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib-float.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,804 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/stdlib.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,804 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/uintn-identity.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,805 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/bits/wchar2.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,805 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,805 [DEBUG] Coverable file detected - may be ignored later: /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h at com.parasoft.xtest.cpp.coverage.map.MapReader.readFileData(MapReader.java:255)
+2026-01-30 20:14:07,808 [DEBUG] End of coverage data file reached. at com.parasoft.xtest.cpp.coverage.map.RecordReader.readData(RecordReader.java:76)
+2026-01-30 20:14:07,816 [DEBUG] Is Network License check time: 2 ms at com.parasoft.cpptest.coverage.common.license.LicenseClient.isNetworkLicense(LicenseClient.java:64)
+2026-01-30 20:14:07,823 [DEBUG] Available Cloud VMs: [Docker, AWS, Azure] at com.parasoft.xtest.common.vm.VMInfoFactory.provideVMInfo(VMInfoFactory.java:45)
+2026-01-30 20:14:07,826 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /home/dx/src/demo-eclipse at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,835 [DEBUG] [contrib-dev]: Git command output: /home/dx/src/demo-eclipse
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,835 [DEBUG] [contrib-dev]: Executing Git command git config --get remote.origin.url in /home/dx/src/demo-eclipse at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,843 [DEBUG] [contrib-dev]: Git command output: https://github.com/daparic/demo-eclipse.git
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,843 [DEBUG] [contrib-dev]: Executing Git command git log -1 --pretty=format:%an in /home/dx/src/demo-eclipse at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,852 [DEBUG] [contrib-dev]: Git command output: dx
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,852 [DEBUG] [contrib-dev]: Executing Git command git log -1 --pretty=format:%ae in /home/dx/src/demo-eclipse at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,862 [DEBUG] [contrib-dev]: Git command output: dx@nuc
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,864 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /usr/include/c++/13 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,872 [DEBUG] [contrib-dev]: Git command stderr: fatal: not a git repository (or any of the parent directories): .git at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.lambda$executeGitCommand$1(GitRepoUtil.java:168)
+2026-01-30 20:14:07,873 [WARN] [contrib-dev]: Git command git failed with exit code 128 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:185)
+2026-01-30 20:14:07,878 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /usr/include/c++/13/bits at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,887 [WARN] [contrib-dev]: Git command git failed with exit code 128 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:185)
+2026-01-30 20:14:07,887 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /usr/include/x86_64-linux-gnu/bits at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,888 [DEBUG] [contrib-dev]: Git command stderr: fatal: not a git repository (or any of the parent directories): .git at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.lambda$executeGitCommand$1(GitRepoUtil.java:168)
+2026-01-30 20:14:07,898 [DEBUG] [contrib-dev]: Git command stderr: fatal: not a git repository (or any of the parent directories): .git at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.lambda$executeGitCommand$1(GitRepoUtil.java:168)
+2026-01-30 20:14:07,899 [WARN] [contrib-dev]: Git command git failed with exit code 128 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:185)
+2026-01-30 20:14:07,903 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /home/dx/src/demo-eclipse/misc/bbb at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,910 [DEBUG] [contrib-dev]: Git command output: /home/dx/src/demo-eclipse
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,911 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /home/dx/src/demo-eclipse/misc/bbb/ccc at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,917 [DEBUG] [contrib-dev]: Git command output: /home/dx/src/demo-eclipse
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,918 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /usr/include at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,923 [DEBUG] [contrib-dev]: Git command stderr: fatal: not a git repository (or any of the parent directories): .git at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.lambda$executeGitCommand$1(GitRepoUtil.java:168)
+2026-01-30 20:14:07,923 [WARN] [contrib-dev]: Git command git failed with exit code 128 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:185)
+2026-01-30 20:14:07,925 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /home/dx/src/demo-eclipse/misc at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,931 [DEBUG] [contrib-dev]: Git command output: /home/dx/src/demo-eclipse
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,932 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /home/dx/src/demo-eclipse/misc/aaa at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,938 [DEBUG] [contrib-dev]: Git command output: /home/dx/src/demo-eclipse
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,939 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /home/dx/src/demo-eclipse/include at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,945 [DEBUG] [contrib-dev]: Git command output: /home/dx/src/demo-eclipse
+ at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:209)
+2026-01-30 20:14:07,946 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /usr/include/c++/13/ext at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,951 [DEBUG] [contrib-dev]: Git command stderr: fatal: not a git repository (or any of the parent directories): .git at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.lambda$executeGitCommand$1(GitRepoUtil.java:168)
+2026-01-30 20:14:07,953 [WARN] [contrib-dev]: Git command git failed with exit code 128 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:185)
+2026-01-30 20:14:07,953 [DEBUG] [contrib-dev]: Executing Git command git rev-parse --show-toplevel in /usr/include/x86_64-linux-gnu/c++/13/bits at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:136)
+2026-01-30 20:14:07,958 [DEBUG] [contrib-dev]: Git command stderr: fatal: not a git repository (or any of the parent directories): .git at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.lambda$executeGitCommand$1(GitRepoUtil.java:168)
+2026-01-30 20:14:07,959 [WARN] [contrib-dev]: Git command git failed with exit code 128 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.executeGitCommand(GitRepoUtil.java:185)
+2026-01-30 20:14:07,988 [DEBUG] [contrib-dev]: json result created.
+[contrib-dev]: Git util ask time: 131 ms
+[contrib-dev]: Git util ask count: 12
+[contrib-dev]: No repo files time: 0ms
+[contrib-dev]: Total time: 137 ms at com.parasoft.xtest.cpp.usage.diagnostics.RepDataCollector.calculateJsonResult(RepDataCollector.java:139)
+2026-01-30 20:14:07,989 [DEBUG] [contrib-dev]: Number of git command executions: 15 at com.parasoft.xtest.cpp.usage.diagnostics.GitRepoUtil.logStats(GitRepoUtil.java:306)
+2026-01-30 20:14:07,989 [DEBUG] [contrib-dev]: json data:
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+{
+  "formatVersion" : "1",
+  "status" : 0,
+  "timestamp" : "2026-01-30T12:14:07Z",
+  "tool" : {
+    "name" : "C/C++test CT",
+    "version" : "2025.2.0 (10.7.3.20251120B1193)"
+  },
+  "system" : {
+    "machineid" : "LINUX2-446d673f",
+    "host" : "nuc",
+    "ip" : "192.168.50.236",
+    "user" : "dx"
+  },
+  "files" : [ {
+    "remoteUrl" : "",
+    "localPath" : "/usr/include",
+    "numberOfFiles" : 45,
+    "lastAuthor" : "",
+    "lastEmail" : ""
+  }, {
+    "remoteUrl" : "https://github.com/daparic/demo-eclipse.git",
+    "localPath" : "/home/dx/src/demo-eclipse",
+    "numberOfFiles" : 25,
+    "lastAuthor" : "dx",
+    "lastEmail" : "dx@nuc"
+  } ]
+}
+<<<<<<<<<<<<<<<<<<<<<<<<<
+ at com.parasoft.xtest.cpp.usage.diagnostics.RepDataCollector.calculateJsonResult(RepDataCollector.java:145)
+2026-01-30 20:14:07,990 [DEBUG] [contrib-dev]: Local license detected, json not uploaded at com.parasoft.cpptest.coverage.CoverageCompute.collectRepositoryData(CoverageCompute.java:376)
+2026-01-30 20:14:08,003 [INFO] Coverage - reading dynamic data file: cpptest_results.clog at com.parasoft.xtest.cpp.coverage.clog.LogReader.read(LogReader.java:57)
+2026-01-30 20:14:08,005 [DEBUG] Size of .clog file: 714 at com.parasoft.xtest.cpp.coverage.clog.RecordReader.<init>(RecordReader.java:60)
+2026-01-30 20:14:08,013 [DEBUG] End of .clog file reached: 714 of 714 at com.parasoft.xtest.cpp.coverage.clog.RecordReader.readRecord(RecordReader.java:71)
+2026-01-30 20:14:08,014 [INFO] Coverage - finished reading dynamic data file. at com.parasoft.xtest.cpp.coverage.clog.LogReader.read(LogReader.java:122)
+2026-01-30 20:14:08,300 [DEBUG] Ignoring telemetry event: cpptest.test.configuration.run.data at com.parasoft.xtest.common.telemetry.TelemetryReporter.reportEvent(TelemetryReporter.java:223)
+2026-01-30 20:14:08,300 [DEBUG] Ignoring telemetry event: xtest.test.configuration.run.data at com.parasoft.xtest.common.telemetry.TelemetryReporter.reportEvent(TelemetryReporter.java:223)
+2026-01-30 20:14:08,301 [DEBUG] Ignoring telemetry event: cpptest.command.run.data at com.parasoft.xtest.common.telemetry.TelemetryReporter.reportEvent(TelemetryReporter.java:223)
+2026-01-30 20:14:08,322 [DEBUG] 
+License Profiler
++ ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
+| NAME                                                         | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
+| LicenseModule.initializeModule                               | 1     | 0.203     | 0.203   | 0.203   | 0.203   |
+| IntLicManager.getState[C++Test]                              | 38    | 0.181     | 0.0     | 0.09    | 0.004   |
+| LicenseService.isEnabled[Main]                               | 2     | 0.176     | 0.084   | 0.092   | 0.088   |
+| IntLicManager.activateLicense                                | 1     | 0.091     | 0.091   | 0.091   | 0.091   |
+| IntLicManager.WAIT[main]                                     | 1     | 0.087     | 0.087   | 0.087   | 0.087   |
+| IntLicManager.WAIT[ServiceDiagnosticCollector Thread]        | 1     | 0.082     | 0.082   | 0.082   | 0.082   |
+| IntLicManager.activateFinished                               | 1     | 0.01      | 0.01    | 0.01    | 0.01    |
+| IntLicManager.checkFinished                                  | 1     | 0.007     | 0.007   | 0.007   | 0.007   |
+| LicenseService.isEnabled[Flow-Analysis]                      | 1     | 0.002     | 0.002   | 0.002   | 0.002   |
+| LicenseService.isEnabled[Mass-Creation]                      | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseService.isEnabled[Automation]                         | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseService.isEnabled[API-Test-Creation]                  | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseService.isEnabled[CT-Extended-Coverage]               | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Security]                           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Command-Line-Execution]             | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Team-Share-Edit]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Team-Share-Access]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Performance-Benchmarking]           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Native-Tests-Import]                | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Embedded-Testing]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Runtime-Error-Detection]            | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Code-Review]                        | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Coverage]                           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Spring-Framework]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Concerto-Access]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Enforce-Max-Errors]                 | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Rule-Wizard]                        | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| IntLicManager.getState[C++Test CT Core]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Email-Reports]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Quick-Fix]                          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Unit-Testing]                       | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Max-Unit-Test-Bulk-Testables-Value] | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[LLM-Integration]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[DTP-Access]                         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Flow-Analysis-Data]                 | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[XML-Report-Generation]              | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Team-Share-Results-Upload]          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Application-Monitoring]             | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseServiceModules .statusChanged                         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Coding-Standards]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Change-Based-Testing]               | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Sniffer]                            | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Bug-Detective]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Generate-Recommendations]           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Source-Control]                     | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| IntLicManager.invokeAsyncCallsQueue                          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Parameterization]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| IntLicManager.getState[C++Test CT Extended Coverage]         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[CT-Basic-Coverage]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Self-Healing]                       | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
++ ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.842s
+
+Async Call Profiler
++ ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
+| NAME                                        | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
+| InternalLicenseManager.activateLicense:428  | 1     | 0.102     | 0.102   | 0.102   | 0.102   |
+| AsyncCallHandler.startThread                | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| InternalLicenseManager.invokeAsyncCall:1247 | 40    | 0.0       | 0.0     | 0.0     | 0.0     |
++ ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.102s
+
+VM Info Profiler
++ ------ + ----- + --------- + ------- + ------- + ------- +
+| NAME   | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------ + ----- + --------- + ------- + ------- + ------- +
+| Docker | 1     | 0.042     | 0.042   | 0.042   | 0.042   |
+| Azure  | 1     | 0.006     | 0.006   | 0.006   | 0.006   |
++ ------ + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.048s
+
+Default Profiler
++ ------------------------- + ----- + --------- + ------- + ------- + ------- +
+| NAME                      | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------------------------- + ----- + --------- + ------- + ------- + ------- +
+| CryptUtil.decryptPassword | 1     | 0.003     | 0.003   | 0.003   | 0.003   |
+| CryptUtil.encryptPassword | 2     | 0.0       | 0.0     | 0.0     | 0.0     |
++ ------------------------- + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.003s
+ at com.parasoft.xtest.common.profiler.ProfilerStatisticsService.doLog(ProfilerStatisticsService.java:133)
+2026-01-30 20:14:08,330 [DEBUG] Total: 0 seconds (total - 0 seconds) at com.parasoft.xtest.common.profiler.ProfilerStatisticsService.doLog(ProfilerStatisticsService.java:136)
+2026-01-30 20:14:08,349 [DEBUG] Memory Statistics Profiler
++ -------------- + --------- +
+| Memory Metric  | Size [MB] |
++ -------------- + --------- +
+| Current memory | 27        |
+| Max memory     | 4167      |
+| Total memory   | 27        |
++ -------------- + --------- +
+ at com.parasoft.xtest.common.profiler.ProfilerStatisticsService.doLog(ProfilerStatisticsService.java:140)
+2026-01-30 20:14:08,350 [DEBUG] Log Issues Profiler
++ ------------- + ----- +
+| Logging Level | Count |
++ ------------- + ----- +
+| TRACE         | 0     |
+| TIME          | 0     |
+| DEBUG         | 473   |
+| INFO          | 73    |
+| WARN          | 7     |
+| ERROR         | 0     |
+| FATAL         | 0     |
++ ------------- + ----- +
+ at com.parasoft.xtest.common.profiler.ProfilerStatisticsService.doLog(ProfilerStatisticsService.java:144)
+2026-01-30 20:14:08,352 [INFO] Disposing module and releasing license for cpptestct at com.parasoft.xtest.lic.client.internal.service.LicenseServiceModules.dispose(LicenseServiceModules.java:188)
+2026-01-30 20:14:08,354 [WARN] Blocking method called from main thread! at com.parasoft.xtest.common.async.AsyncCallHandler.invoke(AsyncCallHandler.java:73)
+2026-01-30 20:14:08,355 [INFO] cancelTask: Timer at com.parasoft.xtest.lic.client.internal.LicenseCheckTimer.cancelTask(LicenseCheckTimer.java:40)
+2026-01-30 20:14:08,359 [DEBUG] Using token file for user dx: /tmp/.pslic/911B37453584B0ADAA3FE4E2D9E101_4a2b94f8a97ab5760cdd.tok at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFile(TokenFilesStorage.java:271)
+2026-01-30 20:14:08,366 [DEBUG] Using token file for user dx: /tmp/.pslic/911B37453584B0ADAA3FE4E2D9E101_4a2b94f8a97ab5760cdd.tok at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFile(TokenFilesStorage.java:271)
+2026-01-30 20:14:08,372 [DEBUG] Using token file for user dx: /tmp/.pslic/911B37453584B0ADAA3FE4E2D9E101_4a2b94f8a97ab5760cdd.tok at com.parasoft.xtest.lic.client.internal.validator.tokens.TokenFilesStorage.getTokenFile(TokenFilesStorage.java:271)
+2026-01-30 20:14:08,373 [DEBUG]  at com.parasoft.xtest.common.io.FileInfoServiceFactory.shutdown(FileInfoServiceFactory.java:76)
+2026-01-30 20:14:08,376 [INFO] Exiting (code 0)... at com.parasoft.cpptest.coverage.CoverageCompute.main(CoverageCompute.java:133)

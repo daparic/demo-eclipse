@@ -1,0 +1,1421 @@
+# 1 "misc/BD-PB-NORETURN.cpp"
+
+#define CPPTEST_INSTRUMENTATION
+
+#include <cpptest/instrumentation.h>
+
+
+
+struct __CPTR_Dummy_Type {
+    char nonEmpty;
+};
+
+
+
+
+struct __CPTR_Finalizer_2013370073_482375_208421361
+{
+    __CPTR_Finalizer_2013370073_482375_208421361()
+    {
+        cpptestAutoFinalizerConstructor();
+    }
+
+    ~__CPTR_Finalizer_2013370073_482375_208421361()
+    {
+        cpptestAutoFinalizerDestructor();
+    }
+};
+
+
+
+
+
+#define _coverage_data_unit_size 0
+    
+
+
+#define _coverage_code_size (1 + (73) / (sizeof(unsigned char) * 8))
+#define _coverage_func_data_offset 51
+
+static unsigned char _coverage_code[_coverage_code_size];
+
+EXTERN_C_LINKAGE_START
+CppTestCoverageInfo __CPTR_cui_2013370073_482375_208421361 = 
+{
+    /*id=*/0U,
+    /*externalId=*/{217, 150, 71, 92, 12, 0, 0, 0}, 
+    /*idAssociationWasSent=*/0,
+    /*prev=*/0, 
+    /*covDataUnitSize=*/_coverage_data_unit_size,
+    /*data=*/(unsigned char*)_coverage_code,
+    /*size=*/_coverage_code_size * sizeof(char), 
+    /*funcDataOffset=*/_coverage_func_data_offset,
+    /*flags=*/0
+    | CPPTEST_COVERAGE_INITIALIZE_BUFFERS_FLAG
+};
+EXTERN_C_LINKAGE_END
+
+#define __CPTR_cui &__CPTR_cui_2013370073_482375_208421361
+
+
+#define _cpptest_strdata_var(id, bogus) _cpptest_strdata[id]
+static 
+const char* _cpptest_strdata[] = {
+    0,
+    "",
+    0
+};
+#undef unix
+#undef __unix
+# 306 "/usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h" 3
+namespace std { 
+
+typedef unsigned long size_t; 
+typedef long ptrdiff_t; 
+
+
+typedef __decltype((nullptr)) nullptr_t; 
+
+
+#pragma GCC visibility push ( default )
+
+
+
+__attribute((__noreturn__, __always_inline__)) inline void __terminate() noexcept 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 1);cpptestCoverageStmt(1U, 1 + 0, __CPTR_cui, 1);
+void terminate() noexcept __attribute((__noreturn__)); cpptestCoverageStmt(2U, 1 + 0, __CPTR_cui, 1);
+terminate(); 
+} 
+#pragma GCC visibility pop
+}
+# 339 "/usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h" 3
+namespace std { 
+
+inline namespace __cxx11 __attribute((__abi_tag__("cxx11"))) { }
+}
+namespace __gnu_cxx { 
+
+inline namespace __cxx11 __attribute((__abi_tag__("cxx11"))) { }
+}
+# 532 "/usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h" 3
+namespace std { 
+
+#pragma GCC visibility push ( default )
+
+
+
+
+
+constexpr bool __is_constant_evaluated() noexcept 
+{ 
+# 547
+return __builtin_is_constant_evaluated(); 
+
+
+
+} 
+#pragma GCC visibility pop
+}
+# 214 "/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h" 3
+typedef unsigned long size_t; 
+# 34 "/usr/include/stdlib.h" 3
+extern "C" {
+# 63 "/usr/include/stdlib.h" 3
+typedef 
+# 60
+struct { 
+int quot; 
+int rem; 
+} div_t; 
+# 71
+typedef 
+# 68
+struct { 
+long quot; 
+long rem; 
+} ldiv_t; 
+# 81
+__extension__ typedef 
+# 78
+struct { 
+long long quot; 
+long long rem; 
+} lldiv_t; 
+# 98 "/usr/include/stdlib.h" 3
+extern size_t __ctype_get_mb_cur_max() noexcept(true) __attribute((__warn_unused_result__)); 
+
+
+
+extern __attribute((gnu_inline)) inline double atof(const char * __nptr) noexcept(true) __attribute((__pure__)) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+
+
+extern __attribute((gnu_inline)) inline int atoi(const char * __nptr) noexcept(true) __attribute((__pure__)) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+
+
+extern __attribute((gnu_inline)) inline long atol(const char * __nptr) noexcept(true) __attribute((__pure__)) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+
+
+
+
+__extension__ extern __attribute((gnu_inline)) inline long long atoll(const char * __nptr) noexcept(true) __attribute((__pure__)) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+
+
+
+
+extern double strtod(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 124
+extern float strtof(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+extern long double strtold(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 141 "/usr/include/stdlib.h" 3
+extern _Float32 strtof32(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 147
+extern _Float64 strtof64(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 153
+extern _Float128 strtof128(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 159
+extern _Float32x strtof32x(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 165
+extern _Float64x strtof64x(const char * __nptr, char ** __endptr) noexcept(true) __attribute((__nonnull__(1))); 
+# 177 "/usr/include/stdlib.h" 3
+extern long strtol(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtol") __attribute((__nonnull__(1))); 
+
+
+
+extern unsigned long strtoul(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoul") __attribute((__nonnull__(1))); 
+# 188
+__extension__ extern long long strtoq(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoll") __attribute((__nonnull__(1))); 
+
+
+
+
+__extension__ extern unsigned long long strtouq(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoull") __attribute((__nonnull__(1))); 
+# 201
+__extension__ extern long long strtoll(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoll") __attribute((__nonnull__(1))); 
+
+
+
+
+__extension__ extern unsigned long long strtoull(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoull") __attribute((__nonnull__(1))); 
+# 215
+extern long strtol(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtol") __attribute((__nonnull__(1))); 
+
+
+
+extern unsigned long strtoul(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoul") __attribute((__nonnull__(1))); 
+# 226
+__extension__ extern long long strtoq(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoll") __attribute((__nonnull__(1))); 
+
+
+
+
+__extension__ extern unsigned long long strtouq(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoull") __attribute((__nonnull__(1))); 
+# 238
+__extension__ extern long long strtoll(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoll") __attribute((__nonnull__(1))); 
+
+
+
+
+__extension__ extern unsigned long long strtoull(const char * __nptr, char ** __endptr, int __base) noexcept(true) __asm__("__isoc23_strtoull") __attribute((__nonnull__(1))); 
+# 278 "/usr/include/stdlib.h" 3
+extern int strfromd(char * __dest, size_t __size, const char * __format, double __f) noexcept(true) __attribute((__nonnull__(3))); 
+
+
+
+extern int strfromf(char * __dest, size_t __size, const char * __format, float __f) noexcept(true) __attribute((__nonnull__(3))); 
+
+
+
+extern int strfroml(char * __dest, size_t __size, const char * __format, long double __f) noexcept(true) __attribute((__nonnull__(3))); 
+# 298 "/usr/include/stdlib.h" 3
+extern int strfromf32(char * __dest, size_t __size, const char * __format, _Float32 __f) noexcept(true) __attribute((__nonnull__(3))); 
+# 304
+extern int strfromf64(char * __dest, size_t __size, const char * __format, _Float64 __f) noexcept(true) __attribute((__nonnull__(3))); 
+# 310
+extern int strfromf128(char * __dest, size_t __size, const char * __format, _Float128 __f) noexcept(true) __attribute((__nonnull__(3))); 
+# 316
+extern int strfromf32x(char * __dest, size_t __size, const char * __format, _Float32x __f) noexcept(true) __attribute((__nonnull__(3))); 
+# 322
+extern int strfromf64x(char * __dest, size_t __size, const char * __format, _Float64x __f) noexcept(true) __attribute((__nonnull__(3))); 
+# 27 "/usr/include/x86_64-linux-gnu/bits/types/__locale_t.h" 3
+struct __locale_struct { 
+
+
+struct __locale_data *__locales[13]; 
+
+
+const unsigned short *__ctype_b; 
+const int *__ctype_tolower; 
+const int *__ctype_toupper; 
+
+
+const char *__names[13]; 
+}; 
+
+typedef __locale_struct *__locale_t; 
+# 24 "/usr/include/x86_64-linux-gnu/bits/types/locale_t.h" 3
+typedef __locale_t locale_t; 
+# 340 "/usr/include/stdlib.h" 3
+extern long strtol_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtol_l") __attribute((__nonnull__(1, 4))); 
+
+
+
+extern unsigned long strtoul_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtoul_l") __attribute((__nonnull__(1, 4))); 
+# 350
+__extension__ extern long long strtoll_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtoll_l") __attribute((__nonnull__(1, 4))); 
+# 356
+__extension__ extern unsigned long long strtoull_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtoull_l") __attribute((__nonnull__(1, 4))); 
+# 365
+extern long strtol_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtol_l") __attribute((__nonnull__(1, 4))); 
+
+
+
+
+extern unsigned long strtoul_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtoul_l") __attribute((__nonnull__(1, 4))); 
+# 377
+__extension__ extern long long strtoll_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtoll_l") __attribute((__nonnull__(1, 4))); 
+# 384
+__extension__ extern unsigned long long strtoull_l(const char * __nptr, char ** __endptr, int __base, locale_t __loc) noexcept(true) __asm__("__isoc23_strtoull_l") __attribute((__nonnull__(1, 4))); 
+# 415 "/usr/include/stdlib.h" 3
+extern double strtod_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+
+
+
+extern float strtof_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+
+
+
+extern long double strtold_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+# 436 "/usr/include/stdlib.h" 3
+extern _Float32 strtof32_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+# 443
+extern _Float64 strtof64_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+# 450
+extern _Float128 strtof128_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+# 457
+extern _Float32x strtof32x_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+# 464
+extern _Float64x strtof64x_l(const char * __nptr, char ** __endptr, locale_t __loc) noexcept(true) __attribute((__nonnull__(1, 3))); 
+# 481 "/usr/include/stdlib.h" 3
+__attribute((__gnu_inline__)) extern inline int  __attribute((__leaf__)) atoi(const char *__nptr) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 2);cpptestCoverageStmt(1U, 3 + 0, __CPTR_cui, 2);
+return (int)strtol(__nptr, (char **)__null, 10); 
+} 
+
+__attribute((__gnu_inline__)) extern inline long  __attribute((__leaf__)) atol(const char *__nptr) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 3);cpptestCoverageStmt(1U, 4 + 0, __CPTR_cui, 3);
+return strtol(__nptr, (char **)__null, 10); 
+} 
+
+
+
+__extension__ __attribute((__gnu_inline__)) extern inline long long  __attribute((__leaf__)) atoll(const char *__nptr) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 4);cpptestCoverageStmt(1U, 5 + 0, __CPTR_cui, 4);
+return strtoll(__nptr, (char **)__null, 10); 
+} 
+# 505 "/usr/include/stdlib.h" 3
+extern char *l64a(long __n) noexcept(true) __attribute((__warn_unused_result__)); 
+
+
+extern long a64l(const char * __s) noexcept(true) __attribute((__pure__)) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 27 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+extern "C" {
+# 31 "/usr/include/x86_64-linux-gnu/bits/types.h" 3
+typedef unsigned char __u_char; 
+typedef unsigned short __u_short; 
+typedef unsigned __u_int; 
+typedef unsigned long __u_long; 
+
+
+typedef signed char __int8_t; 
+typedef unsigned char __uint8_t; 
+typedef signed short __int16_t; 
+typedef unsigned short __uint16_t; 
+typedef signed int __int32_t; 
+typedef unsigned __uint32_t; 
+
+typedef signed long __int64_t; 
+typedef unsigned long __uint64_t; 
+# 52
+typedef __int8_t __int_least8_t; 
+typedef __uint8_t __uint_least8_t; 
+typedef __int16_t __int_least16_t; 
+typedef __uint16_t __uint_least16_t; 
+typedef __int32_t __int_least32_t; 
+typedef __uint32_t __uint_least32_t; 
+typedef __int64_t __int_least64_t; 
+typedef __uint64_t __uint_least64_t; 
+
+
+
+typedef long __quad_t; 
+typedef unsigned long __u_quad_t; 
+# 72
+typedef long __intmax_t; 
+typedef unsigned long __uintmax_t; 
+# 145 "/usr/include/x86_64-linux-gnu/bits/types.h" 3
+typedef unsigned long __dev_t; 
+typedef unsigned __uid_t; 
+typedef unsigned __gid_t; 
+typedef unsigned long __ino_t; 
+typedef unsigned long __ino64_t; 
+typedef unsigned __mode_t; 
+typedef unsigned long __nlink_t; 
+typedef long __off_t; 
+typedef long __off64_t; 
+typedef int __pid_t; 
+typedef struct { int __val[2]; } __fsid_t; 
+typedef long __clock_t; 
+typedef unsigned long __rlim_t; 
+typedef unsigned long __rlim64_t; 
+typedef unsigned __id_t; 
+typedef long __time_t; 
+typedef unsigned __useconds_t; 
+typedef long __suseconds_t; 
+typedef long __suseconds64_t; 
+
+typedef int __daddr_t; 
+typedef int __key_t; 
+
+
+typedef int __clockid_t; 
+
+
+typedef void *__timer_t; 
+
+
+typedef long __blksize_t; 
+
+
+
+
+typedef long __blkcnt_t; 
+typedef long __blkcnt64_t; 
+
+
+typedef unsigned long __fsblkcnt_t; 
+typedef unsigned long __fsblkcnt64_t; 
+
+
+typedef unsigned long __fsfilcnt_t; 
+typedef unsigned long __fsfilcnt64_t; 
+
+
+typedef long __fsword_t; 
+
+typedef long __ssize_t; 
+
+
+typedef long __syscall_slong_t; 
+
+typedef unsigned long __syscall_ulong_t; 
+
+
+
+typedef __off64_t __loff_t; 
+typedef char *__caddr_t; 
+
+
+typedef long __intptr_t; 
+
+
+typedef unsigned __socklen_t; 
+
+
+
+
+typedef int __sig_atomic_t; 
+# 33 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+typedef __u_char u_char; 
+typedef __u_short u_short; 
+typedef __u_int u_int; 
+typedef __u_long u_long; 
+typedef __quad_t quad_t; 
+typedef __u_quad_t u_quad_t; 
+typedef __fsid_t fsid_t; 
+
+
+typedef __loff_t loff_t; 
+
+
+
+
+typedef __ino_t ino_t; 
+# 54
+typedef __ino64_t ino64_t; 
+
+
+
+
+typedef __dev_t dev_t; 
+
+
+
+
+typedef __gid_t gid_t; 
+
+
+
+
+typedef __mode_t mode_t; 
+
+
+
+
+typedef __nlink_t nlink_t; 
+
+
+
+
+typedef __uid_t uid_t; 
+# 85
+typedef __off_t off_t; 
+# 92
+typedef __off64_t off64_t; 
+
+
+
+
+typedef __pid_t pid_t; 
+# 103
+typedef __id_t id_t; 
+
+
+
+
+typedef __ssize_t ssize_t; 
+# 114
+typedef __daddr_t daddr_t; 
+typedef __caddr_t caddr_t; 
+# 121
+typedef __key_t key_t; 
+# 7 "/usr/include/x86_64-linux-gnu/bits/types/clock_t.h" 3
+typedef __clock_t clock_t; 
+# 7 "/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h" 3
+typedef __clockid_t clockid_t; 
+# 10 "/usr/include/x86_64-linux-gnu/bits/types/time_t.h" 3
+typedef __time_t time_t; 
+# 7 "/usr/include/x86_64-linux-gnu/bits/types/timer_t.h" 3
+typedef __timer_t timer_t; 
+# 134 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+typedef __useconds_t useconds_t; 
+
+
+
+typedef __suseconds_t suseconds_t; 
+# 148 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+typedef unsigned long ulong; 
+typedef unsigned short ushort; 
+typedef unsigned uint; 
+# 24 "/usr/include/x86_64-linux-gnu/bits/stdint-intn.h" 3
+typedef __int8_t int8_t; 
+typedef __int16_t int16_t; 
+typedef __int32_t int32_t; 
+typedef __int64_t int64_t; 
+# 158 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+typedef __uint8_t u_int8_t; 
+typedef __uint16_t u_int16_t; 
+typedef __uint32_t u_int32_t; 
+typedef __uint64_t u_int64_t; 
+
+
+typedef long register_t __attribute((__mode__(__word__))); 
+# 34 "/usr/include/x86_64-linux-gnu/bits/byteswap.h" 3
+static inline __uint16_t __bswap_16(__uint16_t __bsx) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 5);cpptestCoverageStmt(1U, 6 + 0, __CPTR_cui, 5);
+
+return __builtin_bswap16(__bsx); 
+
+
+
+} 
+# 49
+static inline __uint32_t __bswap_32(__uint32_t __bsx) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 6);cpptestCoverageStmt(1U, 7 + 0, __CPTR_cui, 6);
+
+return __builtin_bswap32(__bsx); 
+
+
+
+} 
+# 70 "/usr/include/x86_64-linux-gnu/bits/byteswap.h" 3
+__extension__ static inline __uint64_t __bswap_64(__uint64_t __bsx) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 7);cpptestCoverageStmt(1U, 8 + 0, __CPTR_cui, 7);
+
+return __builtin_bswap64(__bsx); 
+
+
+
+} 
+# 33 "/usr/include/x86_64-linux-gnu/bits/uintn-identity.h" 3
+static inline __uint16_t __uint16_identity(__uint16_t __x) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 8);cpptestCoverageStmt(1U, 9 + 0, __CPTR_cui, 8);
+return __x; 
+} 
+
+
+static inline __uint32_t __uint32_identity(__uint32_t __x) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 9);cpptestCoverageStmt(1U, 10 + 0, __CPTR_cui, 9);
+return __x; 
+} 
+
+
+static inline __uint64_t __uint64_identity(__uint64_t __x) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 10);cpptestCoverageStmt(1U, 11 + 0, __CPTR_cui, 10);
+return __x; 
+} 
+# 8 "/usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h" 3
+typedef 
+# 6
+struct { 
+unsigned long __val[(1024 / (8 * sizeof(unsigned long)))]; 
+} __sigset_t; 
+# 7 "/usr/include/x86_64-linux-gnu/bits/types/sigset_t.h" 3
+typedef __sigset_t sigset_t; 
+# 8 "/usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h" 3
+struct timeval { 
+# 14
+__time_t tv_sec; 
+__suseconds_t tv_usec; 
+
+}; 
+# 11 "/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h" 3
+struct timespec { 
+
+
+
+
+__time_t tv_sec; 
+
+
+
+
+__syscall_slong_t tv_nsec; 
+# 31 "/usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h" 3
+}; 
+# 49 "/usr/include/x86_64-linux-gnu/sys/select.h" 3
+typedef long __fd_mask; 
+# 70 "/usr/include/x86_64-linux-gnu/sys/select.h" 3
+typedef 
+# 60
+struct { 
+
+
+
+__fd_mask fds_bits[1024 / (8 * (int)sizeof(__fd_mask))]; 
+# 70
+} fd_set; 
+# 77
+typedef __fd_mask fd_mask; 
+# 91 "/usr/include/x86_64-linux-gnu/sys/select.h" 3
+extern "C" {
+# 102 "/usr/include/x86_64-linux-gnu/sys/select.h" 3
+extern int select(int __nfds, fd_set * __readfds, fd_set * __writefds, fd_set * __exceptfds, timeval * __timeout); 
+# 127 "/usr/include/x86_64-linux-gnu/sys/select.h" 3
+extern int pselect(int __nfds, fd_set * __readfds, fd_set * __writefds, fd_set * __exceptfds, const timespec * __timeout, const __sigset_t * __sigmask); 
+# 27 "/usr/include/x86_64-linux-gnu/bits/select-decl.h" 3
+extern long __fdelt_chk(long __d); 
+extern long __fdelt_warn(long __d) __attribute((__warning__("bit outside of fd_set selected"))); 
+# 153 "/usr/include/x86_64-linux-gnu/sys/select.h" 3
+}
+# 185 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+typedef __blksize_t blksize_t; 
+# 192
+typedef __blkcnt_t blkcnt_t; 
+
+
+
+typedef __fsblkcnt_t fsblkcnt_t; 
+
+
+
+typedef __fsfilcnt_t fsfilcnt_t; 
+# 219 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+typedef __blkcnt64_t blkcnt64_t; 
+typedef __fsblkcnt64_t fsblkcnt64_t; 
+typedef __fsfilcnt64_t fsfilcnt64_t; 
+# 33 "/usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h" 3
+typedef 
+# 26
+union { 
+__extension__ unsigned long long __value64; 
+
+struct { 
+unsigned __low; 
+unsigned __high; 
+} __value32; 
+} __atomic_wide_counter; 
+# 55 "/usr/include/x86_64-linux-gnu/bits/thread-shared-types.h" 3
+typedef 
+# 51
+struct __pthread_internal_list { 
+
+__pthread_internal_list *__prev; 
+__pthread_internal_list *__next; 
+} __pthread_list_t; 
+
+
+
+
+typedef 
+# 57
+struct __pthread_internal_slist { 
+
+__pthread_internal_slist *__next; 
+} __pthread_slist_t; 
+# 22 "/usr/include/x86_64-linux-gnu/bits/struct_mutex.h" 3
+struct __pthread_mutex_s { 
+
+int __lock; 
+unsigned __count; 
+int __owner; 
+
+unsigned __nusers; 
+
+
+
+int __kind; 
+
+short __spins; 
+short __elision; 
+__pthread_list_t __list; 
+# 53 "/usr/include/x86_64-linux-gnu/bits/struct_mutex.h" 3
+}; 
+# 23 "/usr/include/x86_64-linux-gnu/bits/struct_rwlock.h" 3
+struct __pthread_rwlock_arch_t { 
+
+unsigned __readers; 
+unsigned __writers; 
+unsigned __wrphase_futex; 
+unsigned __writers_futex; 
+unsigned __pad3; 
+unsigned __pad4; 
+
+int __cur_writer; 
+int __shared; 
+signed char __rwelision; 
+
+
+
+
+unsigned char __pad1[7]; 
+
+
+unsigned long __pad2; 
+
+
+unsigned __flags; 
+# 55 "/usr/include/x86_64-linux-gnu/bits/struct_rwlock.h" 3
+}; 
+# 94 "/usr/include/x86_64-linux-gnu/bits/thread-shared-types.h" 3
+struct __pthread_cond_s { 
+
+__atomic_wide_counter __wseq; 
+__atomic_wide_counter __g1_start; 
+unsigned __g_refs[2]; 
+unsigned __g_size[2]; 
+unsigned __g1_orig_size; 
+unsigned __wrefs; 
+unsigned __g_signals[2]; 
+}; 
+
+typedef unsigned __tss_t; 
+typedef unsigned long __thrd_t; 
+
+
+
+
+typedef 
+# 109
+struct { 
+int __data; 
+} __once_flag; 
+# 27 "/usr/include/x86_64-linux-gnu/bits/pthreadtypes.h" 3
+typedef unsigned long pthread_t; 
+# 36
+typedef 
+# 33
+union { 
+char __size[4]; 
+int __align; 
+} pthread_mutexattr_t; 
+# 45
+typedef 
+# 42
+union { 
+char __size[4]; 
+int __align; 
+} pthread_condattr_t; 
+
+
+
+typedef unsigned pthread_key_t; 
+
+
+
+typedef int pthread_once_t; 
+
+
+union pthread_attr_t { 
+
+char __size[56]; 
+long __align; 
+}; 
+
+typedef pthread_attr_t pthread_attr_t; 
+# 72
+typedef 
+# 68
+union { 
+__pthread_mutex_s __data; 
+char __size[40]; 
+long __align; 
+} pthread_mutex_t; 
+# 80
+typedef 
+# 76
+union { 
+__pthread_cond_s __data; 
+char __size[48]; 
+__extension__ long long __align; 
+} pthread_cond_t; 
+# 91
+typedef 
+# 87
+union { 
+__pthread_rwlock_arch_t __data; 
+char __size[56]; 
+long __align; 
+} pthread_rwlock_t; 
+# 97
+typedef 
+# 94
+union { 
+char __size[8]; 
+long __align; 
+} pthread_rwlockattr_t; 
+# 103
+typedef volatile int pthread_spinlock_t; 
+# 112
+typedef 
+# 109
+union { 
+char __size[32]; 
+long __align; 
+} pthread_barrier_t; 
+# 118
+typedef 
+# 115
+union { 
+char __size[4]; 
+int __align; 
+} pthread_barrierattr_t; 
+# 230 "/usr/include/x86_64-linux-gnu/sys/types.h" 3
+}
+# 521 "/usr/include/stdlib.h" 3
+extern long random() noexcept(true); 
+
+
+extern void srandom(unsigned __seed) noexcept(true); 
+# 530
+extern char *initstate(unsigned __seed, char * __statebuf, size_t __statelen) noexcept(true) __attribute((__nonnull__(2))); 
+
+
+
+
+extern char *setstate(char * __statebuf) noexcept(true) __attribute((__nonnull__(1))); 
+# 543
+struct random_data { 
+
+int32_t *fptr; 
+int32_t *rptr; 
+int32_t *state; 
+int rand_type; 
+int rand_deg; 
+int rand_sep; 
+int32_t *end_ptr; 
+}; 
+
+extern int random_r(random_data * __buf, int32_t * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+
+extern int srandom_r(unsigned __seed, random_data * __buf) noexcept(true) __attribute((__nonnull__(2))); 
+
+
+extern int initstate_r(unsigned __seed, char * __statebuf, size_t __statelen, random_data * __buf) noexcept(true) __attribute((__nonnull__(2, 4))); 
+
+
+
+
+extern int setstate_r(char * __statebuf, random_data * __buf) noexcept(true) __attribute((__nonnull__(1, 2))); 
+# 573
+extern int rand() noexcept(true); 
+
+extern void srand(unsigned __seed) noexcept(true); 
+
+
+
+extern int rand_r(unsigned * __seed) noexcept(true); 
+# 587
+extern double drand48() noexcept(true); 
+extern double erand48(unsigned short  __xsubi[3]) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+extern long lrand48() noexcept(true); 
+extern long nrand48(unsigned short  __xsubi[3]) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+extern long mrand48() noexcept(true); 
+extern long jrand48(unsigned short  __xsubi[3]) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+extern void srand48(long __seedval) noexcept(true); 
+extern unsigned short *seed48(unsigned short  __seed16v[3]) noexcept(true) __attribute((__nonnull__(1))); 
+
+extern void lcong48(unsigned short  __param[7]) noexcept(true) __attribute((__nonnull__(1))); 
+# 610
+struct drand48_data { 
+
+unsigned short __x[3]; 
+unsigned short __old_x[3]; 
+unsigned short __c; 
+unsigned short __init; 
+__extension__ unsigned long long __a; 
+
+}; 
+
+
+extern int drand48_r(drand48_data * __buffer, double * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+extern int erand48_r(unsigned short  __xsubi[3], drand48_data * __buffer, double * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+
+
+
+extern int lrand48_r(drand48_data * __buffer, long * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+
+extern int nrand48_r(unsigned short  __xsubi[3], drand48_data * __buffer, long * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+# 637
+extern int mrand48_r(drand48_data * __buffer, long * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+
+extern int jrand48_r(unsigned short  __xsubi[3], drand48_data * __buffer, long * __result) noexcept(true) __attribute((__nonnull__(1, 2))); 
+# 646
+extern int srand48_r(long __seedval, drand48_data * __buffer) noexcept(true) __attribute((__nonnull__(2))); 
+
+
+extern int seed48_r(unsigned short  __seed16v[3], drand48_data * __buffer) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+
+extern int lcong48_r(unsigned short  __param[7], drand48_data * __buffer) noexcept(true) __attribute((__nonnull__(1, 2))); 
+
+
+
+
+extern __uint32_t arc4random() noexcept(true) __attribute((__warn_unused_result__)); 
+
+
+
+extern void arc4random_buf(void * __buf, size_t __size) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+
+extern __uint32_t arc4random_uniform(__uint32_t __upper_bound) noexcept(true) __attribute((__warn_unused_result__)); 
+# 672
+extern void *malloc(size_t __size) noexcept(true) __attribute((__malloc__)) __attribute((__alloc_size__(1))) __attribute((__warn_unused_result__)); 
+
+
+extern void *calloc(size_t __nmemb, size_t __size) noexcept(true) __attribute((__malloc__)) __attribute((__alloc_size__(1, 2))) __attribute((__warn_unused_result__)); 
+# 683
+extern void *realloc(void * __ptr, size_t __size) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__alloc_size__(2))); 
+
+
+
+extern void free(void * __ptr) noexcept(true); 
+# 695
+extern void *reallocarray(void * __ptr, size_t __nmemb, size_t __size) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__alloc_size__(2, 3))) __attribute((__malloc__(__builtin_free, 1))); 
+# 701
+extern void *reallocarray(void * __ptr, size_t __nmemb, size_t __size) noexcept(true) __attribute((__malloc__(reallocarray, 1))); 
+# 26 "/usr/include/alloca.h" 3
+extern "C" {
+# 32
+extern void *alloca(size_t __size) noexcept(true); 
+# 38
+}
+# 712 "/usr/include/stdlib.h" 3
+extern void *valloc(size_t __size) noexcept(true) __attribute((__malloc__)) __attribute((__alloc_size__(1))) __attribute((__warn_unused_result__)); 
+# 718
+extern int posix_memalign(void ** __memptr, size_t __alignment, size_t __size) noexcept(true) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 724
+extern void *aligned_alloc(size_t __alignment, size_t __size) noexcept(true) __attribute((__malloc__)) __attribute((__alloc_align__(1 ))) __attribute((__alloc_size__(2))) __attribute((__warn_unused_result__)); 
+# 730
+extern void abort() noexcept(true) __attribute((__noreturn__)); 
+
+
+
+extern int atexit(void (* __func)(void)) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+
+extern "C++" int at_quick_exit(void (* __func)(void)) noexcept(true) __asm__("at_quick_exit") __attribute((__nonnull__(1))); 
+# 749 "/usr/include/stdlib.h" 3
+extern int on_exit(void (* __func)(int __status, void * __arg), void * __arg) noexcept(true) __attribute((__nonnull__(1))); 
+# 756
+extern void exit(int __status) noexcept(true) __attribute((__noreturn__)); 
+# 762
+extern void quick_exit(int __status) noexcept(true) __attribute((__noreturn__)); 
+# 768
+extern void _Exit(int __status) noexcept(true) __attribute((__noreturn__)); 
+
+
+
+
+extern char *getenv(const char * __name) noexcept(true) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+
+
+
+
+extern char *secure_getenv(const char * __name) noexcept(true) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 786
+extern int putenv(char * __string) noexcept(true) __attribute((__nonnull__(1))); 
+# 792
+extern int setenv(const char * __name, const char * __value, int __replace) noexcept(true) __attribute((__nonnull__(2))); 
+
+
+
+extern int unsetenv(const char * __name) noexcept(true) __attribute((__nonnull__(1))); 
+# 803
+extern int clearenv() noexcept(true); 
+# 814 "/usr/include/stdlib.h" 3
+extern char *mktemp(char * __template) noexcept(true) __attribute((__nonnull__(1))); 
+# 827 "/usr/include/stdlib.h" 3
+extern int mkstemp(char * __template) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 837 "/usr/include/stdlib.h" 3
+extern int mkstemp64(char * __template) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 849 "/usr/include/stdlib.h" 3
+extern int mkstemps(char * __template, int __suffixlen) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 859 "/usr/include/stdlib.h" 3
+extern int mkstemps64(char * __template, int __suffixlen) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 870 "/usr/include/stdlib.h" 3
+extern char *mkdtemp(char * __template) noexcept(true) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 881 "/usr/include/stdlib.h" 3
+extern int mkostemp(char * __template, int __flags) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 891 "/usr/include/stdlib.h" 3
+extern int mkostemp64(char * __template, int __flags) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 901 "/usr/include/stdlib.h" 3
+extern int mkostemps(char * __template, int __suffixlen, int __flags) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 913 "/usr/include/stdlib.h" 3
+extern int mkostemps64(char * __template, int __suffixlen, int __flags) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 923 "/usr/include/stdlib.h" 3
+extern int system(const char * __command) __attribute((__warn_unused_result__)); 
+# 929
+extern char *canonicalize_file_name(const char * __name) noexcept(true) __attribute((__nonnull__(1))) __attribute((__malloc__)) __attribute((__malloc__(__builtin_free, 1))) __attribute((__warn_unused_result__)); 
+# 940 "/usr/include/stdlib.h" 3
+extern __attribute((gnu_inline)) inline char *realpath(const char * __name, char * __resolved) noexcept(true) __attribute((__warn_unused_result__)); 
+# 948
+typedef int (*__compar_fn_t)(const void *, const void *); 
+
+
+typedef __compar_fn_t comparison_fn_t; 
+
+
+
+typedef int (*__compar_d_fn_t)(const void *, const void *, void *); 
+
+
+
+
+extern __attribute((gnu_inline)) inline void *bsearch(const void * __key, const void * __base, size_t __nmemb, size_t __size, __compar_fn_t __compar) __attribute((__nonnull__(1, 2, 5))) __attribute((__warn_unused_result__)); 
+# 20 "/usr/include/x86_64-linux-gnu/bits/stdlib-bsearch.h" 3
+__attribute((__gnu_inline__)) extern inline void *bsearch(const void *__key, const void *__base, size_t __nmemb, size_t __size, __compar_fn_t 
+__compar) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 11);cpptestCoverageStmt(1U, 12 + 0, __CPTR_cui, 11);
+size_t __l, __u, __idx; cpptestCoverageStmt(2U, 12 + 0, __CPTR_cui, 11);
+const void *__p; cpptestCoverageStmt(3U, 12 + 0, __CPTR_cui, 11);
+int __comparison; cpptestCoverageStmt(4U, 12 + 0, __CPTR_cui, 11);
+
+__l = 0; cpptestCoverageStmt(5U, 12 + 0, __CPTR_cui, 11);
+__u = __nmemb; 
+while (((void)cpptestCoverageStmt(6U, 12 + 0, __CPTR_cui, 11), __l < __u)) 
+{ cpptestCoverageStmt(7U, 12 + 0, __CPTR_cui, 11);
+__idx = (__l + __u) / 2; cpptestCoverageStmt(8U, 12 + 0, __CPTR_cui, 11);
+__p = (const void *)(((const char *)__base) + (__idx * __size)); cpptestCoverageStmt(9U, 12 + 0, __CPTR_cui, 11);
+__comparison = (*__compar)(__key, __p); 
+if (((void)cpptestCoverageStmt(10U, 12 + 0, __CPTR_cui, 11), __comparison < 0)) {cpptestCoverageStmt(11U, 12 + 0, __CPTR_cui, 11);
+__u = __idx; } else 
+if (((void)cpptestCoverageStmt(12U, 12 + 0, __CPTR_cui, 11), __comparison > 0)) {cpptestCoverageStmt(13U, 12 + 0, __CPTR_cui, 11);
+__l = __idx + 1; } else 
+
+{ cpptestCoverageStmt(14U, 12 + 0, __CPTR_cui, 11);
+
+#pragma GCC diagnostic push
+#pragma GCC diagnostic ignored "-Wcast-qual"
+
+return (void *)__p; 
+
+#pragma GCC diagnostic pop
+
+}    
+}  cpptestCoverageStmt(15U, 12 + 0, __CPTR_cui, 11);
+
+return __null; 
+} 
+# 970 "/usr/include/stdlib.h" 3
+extern void qsort(void * __base, size_t __nmemb, size_t __size, __compar_fn_t __compar) __attribute((__nonnull__(1, 4))); 
+
+
+extern void qsort_r(void * __base, size_t __nmemb, size_t __size, __compar_d_fn_t __compar, void * __arg) __attribute((__nonnull__(1, 4))); 
+# 980
+extern int abs(int __x) noexcept(true) __attribute((const)) __attribute((__warn_unused_result__)); 
+extern long labs(long __x) noexcept(true) __attribute((const)) __attribute((__warn_unused_result__)); 
+
+
+__extension__ extern long long llabs(long long __x) noexcept(true) __attribute((const)) __attribute((__warn_unused_result__)); 
+# 992
+extern div_t div(int __numer, int __denom) noexcept(true) __attribute((const)) __attribute((__warn_unused_result__)); 
+
+extern ldiv_t ldiv(long __numer, long __denom) noexcept(true) __attribute((const)) __attribute((__warn_unused_result__)); 
+
+
+
+__extension__ extern lldiv_t lldiv(long long __numer, long long __denom) noexcept(true) __attribute((const)) __attribute((__warn_unused_result__)); 
+# 1012 "/usr/include/stdlib.h" 3
+extern char *ecvt(double __value, int __ndigit, int * __decpt, int * __sign) noexcept(true) __attribute((__nonnull__(3, 4))) __attribute((__warn_unused_result__)); 
+# 1018
+extern char *fcvt(double __value, int __ndigit, int * __decpt, int * __sign) noexcept(true) __attribute((__nonnull__(3, 4))) __attribute((__warn_unused_result__)); 
+# 1024
+extern char *gcvt(double __value, int __ndigit, char * __buf) noexcept(true) __attribute((__nonnull__(3))) __attribute((__warn_unused_result__)); 
+# 1030
+extern char *qecvt(long double __value, int __ndigit, int * __decpt, int * __sign) noexcept(true) __attribute((__nonnull__(3, 4))) __attribute((__warn_unused_result__)); 
+
+
+extern char *qfcvt(long double __value, int __ndigit, int * __decpt, int * __sign) noexcept(true) __attribute((__nonnull__(3, 4))) __attribute((__warn_unused_result__)); 
+
+
+extern char *qgcvt(long double __value, int __ndigit, char * __buf) noexcept(true) __attribute((__nonnull__(3))) __attribute((__warn_unused_result__)); 
+# 1042
+extern int ecvt_r(double __value, int __ndigit, int * __decpt, int * __sign, char * __buf, size_t __len) noexcept(true) __attribute((__nonnull__(3, 4, 5))); 
+
+
+extern int fcvt_r(double __value, int __ndigit, int * __decpt, int * __sign, char * __buf, size_t __len) noexcept(true) __attribute((__nonnull__(3, 4, 5))); 
+
+
+
+extern int qecvt_r(long double __value, int __ndigit, int * __decpt, int * __sign, char * __buf, size_t __len) noexcept(true) __attribute((__nonnull__(3, 4, 5))); 
+
+
+
+extern int qfcvt_r(long double __value, int __ndigit, int * __decpt, int * __sign, char * __buf, size_t __len) noexcept(true) __attribute((__nonnull__(3, 4, 5))); 
+# 1062
+extern int mblen(const char * __s, size_t __n) noexcept(true); 
+
+
+extern int mbtowc(wchar_t * __pwc, const char * __s, size_t __n) noexcept(true); 
+
+
+
+extern __attribute((gnu_inline)) inline int wctomb(char * __s, wchar_t __wchar) noexcept(true); 
+
+
+
+extern __attribute((gnu_inline)) inline size_t mbstowcs(wchar_t * __pwcs, const char * __s, size_t __n) noexcept(true) __attribute((__access__(__read_only__ , 2 ))); 
+
+
+
+extern __attribute((gnu_inline)) inline size_t wcstombs(char * __s, const wchar_t * __pwcs, size_t __n) noexcept(true) __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__access__(__read_only__ , 2 ))); 
+# 1088
+extern int rpmatch(const char * __response) noexcept(true) __attribute((__nonnull__(1))) __attribute((__warn_unused_result__)); 
+# 1099 "/usr/include/stdlib.h" 3
+extern int getsubopt(char ** __optionp, char *const * __tokens, char ** __valuep) noexcept(true) __attribute((__nonnull__(1, 2, 3))) __attribute((__warn_unused_result__)); 
+# 1110
+extern int posix_openpt(int __oflag) __attribute((__warn_unused_result__)); 
+# 1118
+extern int grantpt(int __fd) noexcept(true); 
+
+
+
+extern int unlockpt(int __fd) noexcept(true); 
+
+
+
+
+extern char *ptsname(int __fd) noexcept(true) __attribute((__warn_unused_result__)); 
+# 1134
+extern __attribute((gnu_inline)) inline int ptsname_r(int __fd, char * __buf, size_t __buflen) noexcept(true) __attribute((__nonnull__(2))) __attribute((__access__(__write_only__ , 2 , 3 ))); 
+
+
+
+extern int getpt(); 
+# 1145
+extern int getloadavg(double  __loadavg[], int __nelem) noexcept(true) __attribute((__nonnull__(1))); 
+# 25 "/usr/include/x86_64-linux-gnu/bits/stdlib-float.h" 3
+__attribute((__gnu_inline__)) extern inline double  __attribute((__leaf__)) atof(const char *__nptr) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 12);cpptestCoverageStmt(1U, 27 + 0, __CPTR_cui, 12);
+return strtod(__nptr, (char **)__null); 
+} 
+# 23 "/usr/include/x86_64-linux-gnu/bits/stdlib.h" 3
+extern char *__realpath_chk(const char * __name, char * __resolved, size_t __resolvedlen) noexcept(true) __attribute((__warn_unused_result__)); 
+
+
+extern char *__realpath_alias(const char * __name, char * __resolved) noexcept(true) __asm__("realpath") __attribute((__warn_unused_result__)); 
+
+
+extern char *__realpath_chk_warn(const char * __name, char * __resolved, size_t __resolvedlen) noexcept(true) __asm__("__realpath_chk") __attribute((__warn_unused_result__)) __attribute((__warning__("second argument of realpath must be either NULL or at least PATH_MAX bytes long buffer"))); 
+# 37
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) __attribute((__leaf__)) extern inline char *realpath(const char *__name, char *__resolved) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 13);cpptestCoverageStmt(1U, 28 + 0, __CPTR_cui, 13);
+size_t sz = __builtin_object_size(__resolved, 2 > 1); 
+
+if (((void)cpptestCoverageStmt(2U, 28 + 0, __CPTR_cui, 13), sz == (size_t)(-1))) {cpptestCoverageStmt(3U, 28 + 0, __CPTR_cui, 13);
+return __realpath_alias(__name, __resolved); }  cpptestCoverageStmt(4U, 28 + 0, __CPTR_cui, 13);
+# 48
+return __realpath_chk(__name, __resolved, sz); 
+} 
+
+
+extern int __ptsname_r_chk(int __fd, char * __buf, size_t __buflen, size_t __nreal) noexcept(true) __attribute((__nonnull__(2))) __attribute((__access__(__write_only__ , 2 , 3 ))); 
+
+
+extern int __ptsname_r_alias(int __fd, char * __buf, size_t __buflen) noexcept(true) __asm__("ptsname_r") __attribute((__nonnull__(2))) __attribute((__access__(__write_only__ , 2 , 3 ))); 
+
+
+extern int __ptsname_r_chk_warn(int __fd, char * __buf, size_t __buflen, size_t __nreal) noexcept(true) __asm__("__ptsname_r_chk") __attribute((__nonnull__(2))) __attribute((__warning__("ptsname_r called with buflen bigger than size of buf"))); 
+# 65
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) ptsname_r(int __fd, char *__buf, size_t __buflen) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 14);cpptestCoverageStmt(1U, 32 + 0, __CPTR_cui, 14);
+return (((__builtin_constant_p(__builtin_object_size(__buf, 2 > 1)) && (__builtin_object_size(__buf, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__buflen)))0 < (__typeof__((__buflen)))(-1) || (__builtin_constant_p(__buflen) && (__buflen) > 0)) && __builtin_constant_p((((unsigned long)(__buflen)) <= ((__builtin_object_size(__buf, 2 > 1))) / ((sizeof(char)))))) && (((unsigned long)(__buflen)) <= ((__builtin_object_size(__buf, 2 > 1))) / ((sizeof(char)))))) ? __ptsname_r_alias(__fd, __buf, __buflen) : (((((__typeof__((__buflen)))0 < (__typeof__((__buflen)))(-1) || (__builtin_constant_p(__buflen) && (__buflen) > 0)) && __builtin_constant_p((((unsigned long)(__buflen)) <= (__builtin_object_size(__buf, 2 > 1)) / (sizeof(char))))) && !(((unsigned long)(__buflen)) <= (__builtin_object_size(__buf, 2 > 1)) / (sizeof(char)))) ? __ptsname_r_chk_warn(__fd, __buf, __buflen, __builtin_object_size(__buf, 2 > 1)) : __ptsname_r_chk(__fd, __buf, __buflen, __builtin_object_size(__buf, 2 > 1)))); 
+
+
+} 
+
+
+extern int __wctomb_chk(char * __s, wchar_t __wchar, size_t __buflen) noexcept(true) __attribute((__warn_unused_result__)); 
+
+extern int __wctomb_alias(char * __s, wchar_t __wchar) noexcept(true) __asm__("wctomb") __attribute((__warn_unused_result__)); 
+
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) extern inline int  __attribute((__leaf__)) wctomb(char *__s, wchar_t __wchar) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 15);
+# 88
+if (((void)cpptestCoverageStmt(1U, 33 + 0, __CPTR_cui, 15), __builtin_object_size(__s, 2 > 1) != (size_t)(-1) && 16 > __builtin_object_size(__s, 2 > 1))) {cpptestCoverageStmt(2U, 33 + 0, __CPTR_cui, 15);
+
+return __wctomb_chk(__s, __wchar, __builtin_object_size(__s, 2 > 1)); }  cpptestCoverageStmt(3U, 33 + 0, __CPTR_cui, 15);
+return __wctomb_alias(__s, __wchar); 
+} 
+
+
+extern size_t __mbstowcs_chk(wchar_t * __dst, const char * __src, size_t __len, size_t __dstlen) noexcept(true) __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__access__(__read_only__ , 2 ))); 
+
+
+
+extern size_t __mbstowcs_nulldst(wchar_t * __dst, const char * __src, size_t __len) noexcept(true) __asm__("mbstowcs") __attribute((__access__(__read_only__ , 2 ))); 
+
+
+
+
+extern size_t __mbstowcs_alias(wchar_t * __dst, const char * __src, size_t __len) noexcept(true) __asm__("mbstowcs") __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__access__(__read_only__ , 2 ))); 
+
+
+
+
+extern size_t __mbstowcs_chk_warn(wchar_t * __dst, const char * __src, size_t __len, size_t __dstlen) noexcept(true) __asm__("__mbstowcs_chk") __attribute((__warning__("mbstowcs called with dst buffer smaller than len * sizeof (wchar_t)"))); 
+# 117
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline size_t  __attribute((__leaf__)) mbstowcs(wchar_t *__dst, const char *__src, size_t __len) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 16);
+if (((void)cpptestCoverageStmt(1U, 36 + 0, __CPTR_cui, 16), __builtin_constant_p(__dst == __null) && __dst == __null)) {cpptestCoverageStmt(2U, 36 + 0, __CPTR_cui, 16);
+return __mbstowcs_nulldst(__dst, __src, __len); } else {cpptestCoverageStmt(3U, 36 + 0, __CPTR_cui, 16);
+
+return (((__builtin_constant_p(__builtin_object_size(__dst, 2 > 1)) && (__builtin_object_size(__dst, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(wchar_t)))))) && (((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(wchar_t)))))) ? __mbstowcs_alias(__dst, __src, __len) : (((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))))) && !(((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t)))) ? __mbstowcs_chk_warn(__dst, __src, __len, (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))) : __mbstowcs_chk(__dst, __src, __len, (__builtin_object_size(__dst, 2 > 1)) / (sizeof(wchar_t))))); }  
+
+} 
+
+extern size_t __wcstombs_chk(char * __dst, const wchar_t * __src, size_t __len, size_t __dstlen) noexcept(true) __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__access__(__read_only__ , 2 ))); 
+
+
+
+extern size_t __wcstombs_alias(char * __dst, const wchar_t * __src, size_t __len) noexcept(true) __asm__("wcstombs") __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__access__(__read_only__ , 2 ))); 
+
+
+
+
+extern size_t __wcstombs_chk_warn(char * __dst, const wchar_t * __src, size_t __len, size_t __dstlen) noexcept(true) __asm__("__wcstombs_chk") __attribute((__warning__("wcstombs called with dst buffer smaller than len"))); 
+# 143
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline size_t  __attribute((__leaf__)) wcstombs(char *__dst, const wchar_t *__src, size_t __len) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 17);cpptestCoverageStmt(1U, 39 + 0, __CPTR_cui, 17);
+return (((__builtin_constant_p(__builtin_object_size(__dst, 2 > 1)) && (__builtin_object_size(__dst, 2 > 1)) == (unsigned long)(-1)) || ((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(char)))))) && (((unsigned long)(__len)) <= ((__builtin_object_size(__dst, 2 > 1))) / ((sizeof(char)))))) ? __wcstombs_alias(__dst, __src, __len) : (((((__typeof__((__len)))0 < (__typeof__((__len)))(-1) || (__builtin_constant_p(__len) && (__len) > 0)) && __builtin_constant_p((((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(char))))) && !(((unsigned long)(__len)) <= (__builtin_object_size(__dst, 2 > 1)) / (sizeof(char)))) ? __wcstombs_chk_warn(__dst, __src, __len, __builtin_object_size(__dst, 2 > 1)) : __wcstombs_chk(__dst, __src, __len, __builtin_object_size(__dst, 2 > 1)))); 
+
+
+} 
+# 1167 "/usr/include/stdlib.h" 3
+}
+# 46 "/usr/include/c++/13/bits/std_abs.h" 3
+extern "C++" {
+
+namespace std __attribute((__visibility__("default"))) { 
+
+
+
+using ::abs;
+
+
+
+inline long abs(long __i) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 18);cpptestCoverageStmt(1U, 40 + 0, __CPTR_cui, 18);return __builtin_labs(__i); } 
+
+
+
+
+inline long long abs(long long __x) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 19);cpptestCoverageStmt(1U, 41 + 0, __CPTR_cui, 19);return __builtin_llabs(__x); } 
+# 71 "/usr/include/c++/13/bits/std_abs.h" 3
+constexpr double abs(double __x) 
+{ return __builtin_fabs(__x); } 
+
+
+constexpr float abs(float __x) 
+{ return __builtin_fabsf(__x); } 
+
+
+constexpr long double abs(long double __x) 
+{ return __builtin_fabsl(__x); } 
+# 151 "/usr/include/c++/13/bits/std_abs.h" 3
+}
+}
+# 125 "/usr/include/c++/13/cstdlib" 3
+extern "C++" {
+
+namespace std __attribute((__visibility__("default"))) { 
+
+
+
+using ::div_t;
+using ::ldiv_t;
+
+using ::abort;
+
+using ::aligned_alloc;
+
+using ::atexit;
+
+
+using ::at_quick_exit;
+
+
+using ::atof;
+using ::atoi;
+using ::atol;
+using ::bsearch;
+using ::calloc;
+using ::div;
+using ::exit;
+using ::free;
+using ::getenv;
+using ::labs;
+using ::ldiv;
+using ::malloc;
+
+using ::mblen;
+using ::mbstowcs;
+using ::mbtowc;
+
+using ::qsort;
+
+
+using ::quick_exit;
+
+
+using ::rand;
+using ::realloc;
+using ::srand;
+using ::strtod;
+using ::strtol;
+using ::strtoul;
+using ::system;
+
+using ::wcstombs;
+using ::wctomb;
+
+
+
+
+inline ldiv_t div(long __i, long __j) noexcept { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 20);cpptestCoverageStmt(1U, 42 + 0, __CPTR_cui, 20);return ldiv(__i, __j); } 
+
+
+
+
+}
+# 199 "/usr/include/c++/13/cstdlib" 3
+namespace __gnu_cxx __attribute((__visibility__("default"))) { 
+
+
+
+
+using ::lldiv_t;
+# 210
+using ::_Exit;
+
+
+
+using ::llabs;
+
+
+inline lldiv_t div(long long __n, long long __d) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 21);cpptestCoverageStmt(1U, 43 + 0, __CPTR_cui, 21);lldiv_t __q; cpptestCoverageStmt(2U, 43 + 0, __CPTR_cui, 21);__q.quot = __n / __d; cpptestCoverageStmt(3U, 43 + 0, __CPTR_cui, 21);__q.rem = __n % __d; cpptestCoverageStmt(4U, 43 + 0, __CPTR_cui, 21);return __q; } 
+
+using ::lldiv;
+# 231 "/usr/include/c++/13/cstdlib" 3
+using ::atoll;
+using ::strtoll;
+using ::strtoull;
+
+using ::strtof;
+using ::strtold;
+
+
+}
+
+namespace std { 
+
+
+using __gnu_cxx::lldiv_t;
+
+using __gnu_cxx::_Exit;
+
+using __gnu_cxx::llabs;
+using __gnu_cxx::div;
+using __gnu_cxx::lldiv;
+
+using __gnu_cxx::atoll;
+using __gnu_cxx::strtof;
+using __gnu_cxx::strtoll;
+using __gnu_cxx::strtoull;
+using __gnu_cxx::strtold;
+}
+
+
+
+}
+# 4 "misc/BD-PB-NORETURN.cpp"
+[[noreturn]] void example(int n) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 22);
+if (((void)cpptestCoverageStmt(1U, 47 + 0, __CPTR_cui, 22), n > 0)) { cpptestCoverageStmt(2U, 47 + 0, __CPTR_cui, 22);
+throw "Received positive input"; 
+} else if (((void)cpptestCoverageStmt(3U, 47 + 0, __CPTR_cui, 22), n < 0)) { cpptestCoverageStmt(4U, 47 + 0, __CPTR_cui, 22);
+std::exit(0); 
+}    
+} 
+#line 1 "__TEST_HARNESS__"
+;
+
+
+#if CPPTEST_USE_GLOBAL_AUTO_FINALIZER
+static __CPTR_Finalizer_2013370073_482375_208421361 __CPTR_finalizer;
+#endif
+
+

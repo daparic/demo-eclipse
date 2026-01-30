@@ -1,0 +1,237 @@
+Diagnostics file initialized on Fri Jan 30 20:14:06 PST 2026
+
+================================================================================================
+SERVICE: com.parasoft.xtest.lic.client.internal.service.LicenseService@77b14724
+CONTEXT: com.parasoft.cpptest.coverage.common.services.ServiceContextWithConsole@5d9b7a8a
+LICENSE ENABLED: 
+================================================================================================
+LOCAL SETTINGS:
+    _dtp.user.default=true
+    cpptestct.license.enabled=true
+    cpptestct.license.local.password=>>hidden<<
+    cpptestct.license.network.edition=compliance_edition
+    cpptestct.license.network.type=ls
+    cpptestct.license.use_network=false
+    dtp.context.path=
+    dtp.port=8443
+    dtp.user=dx
+    license.start_deactivated=false
+    parasoft.user=dx
+    use.default.user.name=true
+
+DIAGNOSTICS INFO:
+Registered license definition providers:
+    com.parasoft.cpptest.coverage.license.CpptestLicenseDefinitionProvider
+
+License requirements statuses:
++ ---------------------------------- + ------------- +
+| Requirement                        | Enabled/Limit |
++ ---------------------------------- + ------------- +
+| Max-Parallel-Jobs-Value            | 0             |
+| Max-Testables-Value                | 0             |
+| Source-Control                     | true          |
+| LLM-Integration                    | true          |
+| Bug-Detective                      | true          |
+| Embedded-Testing                   | true          |
+| Concerto-Access                    | true          |
+| Code-Review                        | true          |
+| Security                           | true          |
+| Parameterization                   | true          |
+| Mass-Creation                      | true          |
+| Enforce-Max-Errors                 | true          |
+| XML-Report-Generation              | true          |
+| Change-Based-Testing               | true          |
+| API-Test-Creation                  | true          |
+| Quick-Fix                          | true          |
+| Generate-Recommendations           | true          |
+| Unit-Testing                       | true          |
+| Automation                         | true          |
+| Application-Monitoring             | true          |
+| DTP-Access                         | true          |
+| Rule-Wizard                        | true          |
+| Coverage                           | true          |
+| Sniffer                            | true          |
+| Email-Reports                      | true          |
+| Max-Unit-Test-Bulk-Testables-Value | true          |
+| Performance-Benchmarking           | true          |
+| Team-Share-Edit                    | true          |
+| Command-Line-Execution             | true          |
+| Team-Share-Access                  | true          |
+| Runtime-Error-Detection            | true          |
+| Spring-Framework                   | true          |
+| Self-Healing                       | true          |
+| Team-Share-Results-Upload          | true          |
+| Native-Tests-Import                | true          |
+| Flow-Analysis-Data                 | true          |
+| Coding-Standards                   | true          |
+| Main                               | true          |
+| Flow-Analysis                      | true          |
++ ---------------------------------- + ------------- +
+
+
+================================================================================================
+SERVICE: com.parasoft.xtest.common.telemetry.TelemetryReporter@6e1bb020
+CONTEXT: com.parasoft.cpptest.coverage.common.services.ServiceContextWithConsole@5d9b7a8a
+LICENSE ENABLED: 
+================================================================================================
+LOCAL SETTINGS:
+    usage.reporting.enabled=false
+
+DIAGNOSTICS INFO:
+Settings from TelemetryReporter:
+Connection string: not empty
+PARASOFT_TELEMETRY_CONNECTION_STRING: empty
+PARASOFT_TELEMETRY_DISABLED: null
+Disabled permanently: false
+================================================================================================
+SERVICES PROFILER
+================================================================================================
+Services provider profiler (COUNT > 1):
++ -------------------------------------- + ----- + --------- +
+| NAME                                   | COUNT | TOTAL [s] |
++ -------------------------------------- + ----- + --------- +
+| getService(IProfilerStatisticsService) | 3     | 0.0       |
+| getService(IProfilerService)           | 3     | 0.0       |
+| getService(ITelemetryReporter$Factory) | 2     | 0.0       |
+| getService(IApplication)               | 48    | 0.002     |
+| getService(ILicenseService)            | 4     | 0.024     |
+| getService(ISystemService)             | 3     | 0.039     |
+| getServices(IPreferences)              | 3     | 0.067     |
+| getService(ITelemetryReporter)         | 3     | 0.306     |
++ -------------------------------------- + ----- + --------- +
+TOTAL: 0.438
+================================================================================================
+SERVICES INSTANCES COUNT
+================================================================================================
+
++ ---------------------------------------------------------------------- + ----- +
+| Class                                                                  | Count |
++ ---------------------------------------------------------------------- + ----- +
+| com.parasoft.cpptest.coverage.common.telemetry.TelemetryConfiguration  | 1     |
+| com.parasoft.cpptest.coverage.license.CpptestLicenseDefinitionProvider | 1     |
+| com.parasoft.xtest.common.SystemService                                | 1     |
+| com.parasoft.xtest.common.dtp.DtpPreferences                           | 1     |
+| com.parasoft.xtest.common.preferences.GeneralPreferences               | 1     |
+| com.parasoft.xtest.common.profiler.ProfilerStatisticsService           | 1     |
+| com.parasoft.xtest.common.telemetry.TelemetryReporter                  | 1     |
+| com.parasoft.xtest.common.telemetry.TelemetryReporterFactory           | 1     |
+| com.parasoft.xtest.common.variables.DynamicVariablesResolver           | 1     |
+| com.parasoft.xtest.common.variables.EnvironmentVariablesResolver       | 1     |
+| com.parasoft.xtest.lic.client.LicensePreferences                       | 1     |
+| com.parasoft.xtest.lic.client.internal.service.LicenseService          | 1     |
+| com.parasoft.xtest.telemetry.appinsights.TelemetryClientCreator        | 1     |
++ ---------------------------------------------------------------------- + ----- +
+================================================================================================
+PROFILER RESULTS
+================================================================================================
+
+License Profiler
++ ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
+| NAME                                                         | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
+| LicenseModule.initializeModule                               | 1     | 0.203     | 0.203   | 0.203   | 0.203   |
+| IntLicManager.getState[C++Test]                              | 38    | 0.181     | 0.0     | 0.09    | 0.004   |
+| LicenseService.isEnabled[Main]                               | 2     | 0.176     | 0.084   | 0.092   | 0.088   |
+| IntLicManager.activateLicense                                | 1     | 0.091     | 0.091   | 0.091   | 0.091   |
+| IntLicManager.WAIT[main]                                     | 1     | 0.087     | 0.087   | 0.087   | 0.087   |
+| IntLicManager.WAIT[ServiceDiagnosticCollector Thread]        | 1     | 0.082     | 0.082   | 0.082   | 0.082   |
+| IntLicManager.activateFinished                               | 1     | 0.01      | 0.01    | 0.01    | 0.01    |
+| IntLicManager.checkFinished                                  | 1     | 0.007     | 0.007   | 0.007   | 0.007   |
+| LicenseService.isEnabled[Flow-Analysis]                      | 1     | 0.002     | 0.002   | 0.002   | 0.002   |
+| LicenseService.isEnabled[Mass-Creation]                      | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseService.isEnabled[Automation]                         | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseService.isEnabled[API-Test-Creation]                  | 1     | 0.001     | 0.001   | 0.001   | 0.001   |
+| LicenseService.isEnabled[CT-Extended-Coverage]               | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Security]                           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Command-Line-Execution]             | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Team-Share-Edit]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Team-Share-Access]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Performance-Benchmarking]           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Native-Tests-Import]                | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Embedded-Testing]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Runtime-Error-Detection]            | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Code-Review]                        | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Coverage]                           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Spring-Framework]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Concerto-Access]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Enforce-Max-Errors]                 | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Rule-Wizard]                        | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| IntLicManager.getState[C++Test CT Core]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Email-Reports]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Quick-Fix]                          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Unit-Testing]                       | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Max-Unit-Test-Bulk-Testables-Value] | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[LLM-Integration]                    | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[DTP-Access]                         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Flow-Analysis-Data]                 | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[XML-Report-Generation]              | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Team-Share-Results-Upload]          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Application-Monitoring]             | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseServiceModules .statusChanged                         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Coding-Standards]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Change-Based-Testing]               | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Sniffer]                            | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Bug-Detective]                      | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Generate-Recommendations]           | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Source-Control]                     | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| IntLicManager.invokeAsyncCallsQueue                          | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Parameterization]                   | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| IntLicManager.getState[C++Test CT Extended Coverage]         | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[CT-Basic-Coverage]                  | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| LicenseService.isEnabled[Self-Healing]                       | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
++ ------------------------------------------------------------ + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.842s
+
+Async Call Profiler
++ ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
+| NAME                                        | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
+| InternalLicenseManager.activateLicense:428  | 1     | 0.102     | 0.102   | 0.102   | 0.102   |
+| AsyncCallHandler.startThread                | 1     | 0.0       | 0.0     | 0.0     | 0.0     |
+| InternalLicenseManager.invokeAsyncCall:1247 | 40    | 0.0       | 0.0     | 0.0     | 0.0     |
++ ------------------------------------------- + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.102s
+
+VM Info Profiler
++ ------ + ----- + --------- + ------- + ------- + ------- +
+| NAME   | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------ + ----- + --------- + ------- + ------- + ------- +
+| Docker | 1     | 0.042     | 0.042   | 0.042   | 0.042   |
+| Azure  | 1     | 0.006     | 0.006   | 0.006   | 0.006   |
++ ------ + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.048s
+
+Default Profiler
++ ------------------------- + ----- + --------- + ------- + ------- + ------- +
+| NAME                      | COUNT | TOTAL [s] | MIN [s] | MAX [s] | AVG [s] |
++ ------------------------- + ----- + --------- + ------- + ------- + ------- +
+| CryptUtil.decryptPassword | 1     | 0.003     | 0.003   | 0.003   | 0.003   |
+| CryptUtil.encryptPassword | 2     | 0.0       | 0.0     | 0.0     | 0.0     |
++ ------------------------- + ----- + --------- + ------- + ------- + ------- +
+TOTAL: 0.003s
+================================================================================================
+MEMORY STATISTICS
+================================================================================================
+
++ -------------- + --------- +
+| Memory Metric  | Size [MB] |
++ -------------- + --------- +
+| Current memory | 27        |
+| Max memory     | 4167      |
+| Total memory   | 27        |
++ -------------- + --------- +
+================================================================================================
+LOG ISSUES
+================================================================================================
+
++ ------------- + ----- +
+| Logging Level | Count |
++ ------------- + ----- +
+| TRACE         | 0     |
+| TIME          | 0     |
+| DEBUG         | 473   |
+| INFO          | 73    |
+| WARN          | 7     |
+| ERROR         | 0     |
+| FATAL         | 0     |
++ ------------- + ----- +

@@ -1,0 +1,15 @@
+{
+	"servers": {
+		"cpptest-sa-mcp": {
+			"type": "stdio",
+			"command": "/opt/parasoft/cpptest_standard-2025.2.0-linux.x86_64/integration/mcp/cpptestmcp",
+			"args": []
+		},
+		"cpptest-ct-mcp": {
+			"type": "stdio",
+			"command": "/opt/parasoft/cpptest_ct-2025.2.0-linux.x86_64/integration/mcp/cpptestmcp",
+			"args": []
+		}
+	},
+	"inputs": []
+}

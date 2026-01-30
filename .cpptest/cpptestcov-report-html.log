@@ -1,0 +1,6 @@
+2026-01-30 20:14:09,059 [INFO] Starting cpptestcov-report-html 2025.2.0 (10.7.3.20251120B1193)...
+2026-01-30 20:14:09,059 [INFO] Arguments: ['-out', 'report/index.html', '-coverage', 'LC', '.coverage']
+2026-01-30 20:14:09,059 [INFO] Working dir: /home/dx/src/demo-eclipse
+2026-01-30 20:14:09,059 [INFO] Python version: 3.12.3
+2026-01-30 20:14:09,060 [INFO] OS arch: x86_64
+2026-01-30 20:14:09,060 [INFO] OS name: Linux

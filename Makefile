@@ -60,7 +60,7 @@ $(OBJ_DIR)/%.o: misc/my/%.c
 	$(CC) -std=c99 $(CFLAGS) $(INCLUDE_FLAGS) -o $@ -c $^ 
 
 main: main.cpp $(OBJ)
-	$(CXX) $(CXXFLAGS) $(INCLUDE_FLAGS) -o $@ $^ 
+	$(CXX) $(CXXFLAGS) $(INCLUDE_FLAGS) -o $@ $^ $(LDFLAGS) 
 
 clean:
 	rm -rf $(OBJ_DIR) main *.o

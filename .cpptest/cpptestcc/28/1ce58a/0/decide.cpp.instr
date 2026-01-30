@@ -1,0 +1,85 @@
+# 1 "decide.cpp"
+
+#define CPPTEST_INSTRUMENTATION
+
+#include <cpptest/instrumentation.h>
+
+
+
+struct __CPTR_Dummy_Type {
+    char nonEmpty;
+};
+
+
+
+
+struct __CPTR_Finalizer_2055008797_482357_208420753
+{
+    __CPTR_Finalizer_2055008797_482357_208420753()
+    {
+        cpptestAutoFinalizerConstructor();
+    }
+
+    ~__CPTR_Finalizer_2055008797_482357_208420753()
+    {
+        cpptestAutoFinalizerDestructor();
+    }
+};
+
+
+
+
+
+#define _coverage_data_unit_size 0
+    
+
+
+#define _coverage_code_size (1 + (5) / (sizeof(unsigned char) * 8))
+#define _coverage_func_data_offset 4
+
+static unsigned char _coverage_code[_coverage_code_size];
+
+EXTERN_C_LINKAGE_START
+CppTestCoverageInfo __CPTR_cui_2055008797_482357_208420753 = 
+{
+    /*id=*/0U,
+    /*externalId=*/{29, 242, 53, 92, 12, 0, 0, 0}, 
+    /*idAssociationWasSent=*/0,
+    /*prev=*/0, 
+    /*covDataUnitSize=*/_coverage_data_unit_size,
+    /*data=*/(unsigned char*)_coverage_code,
+    /*size=*/_coverage_code_size * sizeof(char), 
+    /*funcDataOffset=*/_coverage_func_data_offset,
+    /*flags=*/0
+    | CPPTEST_COVERAGE_INITIALIZE_BUFFERS_FLAG
+};
+EXTERN_C_LINKAGE_END
+
+#define __CPTR_cui &__CPTR_cui_2055008797_482357_208420753
+
+
+#define _cpptest_strdata_var(id, bogus) _cpptest_strdata[id]
+static 
+const char* _cpptest_strdata[] = {
+    0,
+    "",
+    0
+};
+#undef unix
+#undef __unix
+# 2 "decide.cpp"
+bool decide2(bool a, bool b, bool c) { unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 1);
+if (((void)cpptestCoverageStmt(1U, 1 + 0, __CPTR_cui, 1), a && (b || c))) { cpptestCoverageStmt(2U, 1 + 0, __CPTR_cui, 1);
+return true; 
+}  cpptestCoverageStmt(3U, 1 + 0, __CPTR_cui, 1);
+return false; 
+} 
+#line 1 "__TEST_HARNESS__"
+;
+
+
+#if CPPTEST_USE_GLOBAL_AUTO_FINALIZER
+static __CPTR_Finalizer_2055008797_482357_208420753 __CPTR_finalizer;
+#endif
+
+

@@ -1,0 +1,1036 @@
+# 1 "misc/bbb/CODSTA-MCPP-04.cpp"
+
+#define CPPTEST_INSTRUMENTATION
+
+#include <cpptest/instrumentation.h>
+
+
+
+struct __CPTR_Dummy_Type {
+    char nonEmpty;
+};
+
+
+
+
+struct __CPTR_Finalizer_3991070011_482456_208426101
+{
+    __CPTR_Finalizer_3991070011_482456_208426101()
+    {
+        cpptestAutoFinalizerConstructor();
+    }
+
+    ~__CPTR_Finalizer_3991070011_482456_208426101()
+    {
+        cpptestAutoFinalizerDestructor();
+    }
+};
+
+
+
+
+
+#define _coverage_data_unit_size 0
+    
+
+
+#define _coverage_code_size (1 + (103) / (sizeof(unsigned char) * 8))
+#define _coverage_func_data_offset 70
+
+static unsigned char _coverage_code[_coverage_code_size];
+
+EXTERN_C_LINKAGE_START
+CppTestCoverageInfo __CPTR_cui_3991070011_482456_208426101 = 
+{
+    /*id=*/0U,
+    /*externalId=*/{59, 229, 152, 92, 12, 0, 0, 0}, 
+    /*idAssociationWasSent=*/0,
+    /*prev=*/0, 
+    /*covDataUnitSize=*/_coverage_data_unit_size,
+    /*data=*/(unsigned char*)_coverage_code,
+    /*size=*/_coverage_code_size * sizeof(char), 
+    /*funcDataOffset=*/_coverage_func_data_offset,
+    /*flags=*/0
+    | CPPTEST_COVERAGE_INITIALIZE_BUFFERS_FLAG
+};
+EXTERN_C_LINKAGE_END
+
+#define __CPTR_cui &__CPTR_cui_3991070011_482456_208426101
+
+
+#define _cpptest_strdata_var(id, bogus) _cpptest_strdata[id]
+static 
+const char* _cpptest_strdata[] = {
+    0,
+    "",
+    0
+};
+#undef unix
+#undef __unix
+# 306 "/usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h" 3
+namespace std { 
+
+typedef unsigned long size_t; 
+typedef long ptrdiff_t; 
+
+
+typedef __decltype((nullptr)) nullptr_t; 
+
+
+#pragma GCC visibility push ( default )
+
+
+
+__attribute((__noreturn__, __always_inline__)) inline void __terminate() noexcept 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 1);cpptestCoverageStmt(1U, 1 + 0, __CPTR_cui, 1);
+void terminate() noexcept __attribute((__noreturn__)); cpptestCoverageStmt(2U, 1 + 0, __CPTR_cui, 1);
+terminate(); 
+} 
+#pragma GCC visibility pop
+}
+# 339 "/usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h" 3
+namespace std { 
+
+inline namespace __cxx11 __attribute((__abi_tag__("cxx11"))) { }
+}
+namespace __gnu_cxx { 
+
+inline namespace __cxx11 __attribute((__abi_tag__("cxx11"))) { }
+}
+# 532 "/usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h" 3
+namespace std { 
+
+#pragma GCC visibility push ( default )
+
+
+
+
+
+constexpr bool __is_constant_evaluated() noexcept 
+{ 
+# 547
+return __builtin_is_constant_evaluated(); 
+
+
+
+} 
+#pragma GCC visibility pop
+}
+# 30 "/usr/include/stdio.h" 3
+extern "C" {
+# 214 "/usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h" 3
+typedef unsigned long size_t; 
+# 40 "/usr/lib/gcc/x86_64-linux-gnu/13/include/stdarg.h" 3
+typedef __builtin_va_list __gnuc_va_list; 
+# 31 "/usr/include/x86_64-linux-gnu/bits/types.h" 3
+typedef unsigned char __u_char; 
+typedef unsigned short __u_short; 
+typedef unsigned __u_int; 
+typedef unsigned long __u_long; 
+
+
+typedef signed char __int8_t; 
+typedef unsigned char __uint8_t; 
+typedef signed short __int16_t; 
+typedef unsigned short __uint16_t; 
+typedef signed int __int32_t; 
+typedef unsigned __uint32_t; 
+
+typedef signed long __int64_t; 
+typedef unsigned long __uint64_t; 
+# 52
+typedef __int8_t __int_least8_t; 
+typedef __uint8_t __uint_least8_t; 
+typedef __int16_t __int_least16_t; 
+typedef __uint16_t __uint_least16_t; 
+typedef __int32_t __int_least32_t; 
+typedef __uint32_t __uint_least32_t; 
+typedef __int64_t __int_least64_t; 
+typedef __uint64_t __uint_least64_t; 
+
+
+
+typedef long __quad_t; 
+typedef unsigned long __u_quad_t; 
+# 72
+typedef long __intmax_t; 
+typedef unsigned long __uintmax_t; 
+# 145 "/usr/include/x86_64-linux-gnu/bits/types.h" 3
+typedef unsigned long __dev_t; 
+typedef unsigned __uid_t; 
+typedef unsigned __gid_t; 
+typedef unsigned long __ino_t; 
+typedef unsigned long __ino64_t; 
+typedef unsigned __mode_t; 
+typedef unsigned long __nlink_t; 
+typedef long __off_t; 
+typedef long __off64_t; 
+typedef int __pid_t; 
+typedef struct { int __val[2]; } __fsid_t; 
+typedef long __clock_t; 
+typedef unsigned long __rlim_t; 
+typedef unsigned long __rlim64_t; 
+typedef unsigned __id_t; 
+typedef long __time_t; 
+typedef unsigned __useconds_t; 
+typedef long __suseconds_t; 
+typedef long __suseconds64_t; 
+
+typedef int __daddr_t; 
+typedef int __key_t; 
+
+
+typedef int __clockid_t; 
+
+
+typedef void *__timer_t; 
+
+
+typedef long __blksize_t; 
+
+
+
+
+typedef long __blkcnt_t; 
+typedef long __blkcnt64_t; 
+
+
+typedef unsigned long __fsblkcnt_t; 
+typedef unsigned long __fsblkcnt64_t; 
+
+
+typedef unsigned long __fsfilcnt_t; 
+typedef unsigned long __fsfilcnt64_t; 
+
+
+typedef long __fsword_t; 
+
+typedef long __ssize_t; 
+
+
+typedef long __syscall_slong_t; 
+
+typedef unsigned long __syscall_ulong_t; 
+
+
+
+typedef __off64_t __loff_t; 
+typedef char *__caddr_t; 
+
+
+typedef long __intptr_t; 
+
+
+typedef unsigned __socklen_t; 
+
+
+
+
+typedef int __sig_atomic_t; 
+# 21 "/usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h" 3
+typedef 
+# 14
+struct { 
+int __count; 
+
+union { 
+unsigned __wch; 
+char __wchb[4]; 
+} __value; 
+} __mbstate_t; 
+# 14 "/usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h" 3
+typedef 
+# 10
+struct _G_fpos_t { 
+
+__off_t __pos; 
+__mbstate_t __state; 
+} __fpos_t; 
+# 14 "/usr/include/x86_64-linux-gnu/bits/types/__fpos64_t.h" 3
+typedef 
+# 10
+struct _G_fpos64_t { 
+
+__off64_t __pos; 
+__mbstate_t __state; 
+} __fpos64_t; 
+# 4 "/usr/include/x86_64-linux-gnu/bits/types/__FILE.h" 3
+struct _IO_FILE; 
+typedef _IO_FILE __FILE; 
+# 4 "/usr/include/x86_64-linux-gnu/bits/types/FILE.h" 3
+struct _IO_FILE; 
+
+
+typedef _IO_FILE FILE; 
+# 35 "/usr/include/x86_64-linux-gnu/bits/types/struct_FILE.h" 3
+struct _IO_FILE; 
+struct _IO_marker; 
+struct _IO_codecvt; 
+struct _IO_wide_data; 
+
+
+
+
+typedef void _IO_lock_t; 
+# 49
+struct _IO_FILE { 
+
+int _flags; 
+
+
+char *_IO_read_ptr; 
+char *_IO_read_end; 
+char *_IO_read_base; 
+char *_IO_write_base; 
+char *_IO_write_ptr; 
+char *_IO_write_end; 
+char *_IO_buf_base; 
+char *_IO_buf_end; 
+
+
+char *_IO_save_base; 
+char *_IO_backup_base; 
+char *_IO_save_end; 
+
+_IO_marker *_markers; 
+
+_IO_FILE *_chain; 
+
+int _fileno; 
+int _flags2; 
+__off_t _old_offset; 
+
+
+unsigned short _cur_column; 
+signed char _vtable_offset; 
+char _shortbuf[1]; 
+
+_IO_lock_t *_lock; 
+# 89
+__off64_t _offset; 
+
+_IO_codecvt *_codecvt; 
+_IO_wide_data *_wide_data; 
+_IO_FILE *_freeres_list; 
+void *_freeres_buf; 
+size_t __pad5; 
+int _mode; 
+
+char _unused2[(15 * sizeof(int) - 4 * sizeof(void *)) - sizeof(size_t)]; 
+}; 
+# 27 "/usr/include/x86_64-linux-gnu/bits/types/cookie_io_functions_t.h" 3
+typedef __ssize_t cookie_read_function_t(void * __cookie, char * __buf, size_t __nbytes); 
+# 36
+typedef __ssize_t cookie_write_function_t(void * __cookie, const char * __buf, size_t __nbytes); 
+# 45
+typedef int cookie_seek_function_t(void * __cookie, __off64_t * __pos, int __w); 
+
+
+typedef int cookie_close_function_t(void * __cookie); 
+# 61
+typedef 
+# 55
+struct _IO_cookie_io_functions_t { 
+
+cookie_read_function_t *read; 
+cookie_write_function_t *write; 
+cookie_seek_function_t *seek; 
+cookie_close_function_t *close; 
+} cookie_io_functions_t; 
+# 53 "/usr/include/stdio.h" 3
+typedef __gnuc_va_list va_list; 
+# 64 "/usr/include/stdio.h" 3
+typedef __off_t off_t; 
+# 71
+typedef __off64_t off64_t; 
+# 78
+typedef __ssize_t ssize_t; 
+# 85
+typedef __fpos_t fpos_t; 
+
+
+
+
+typedef __fpos64_t fpos64_t; 
+# 149 "/usr/include/stdio.h" 3
+extern FILE *stdin; 
+extern FILE *stdout; 
+extern FILE *stderr; 
+# 158
+extern int remove(const char * __filename) noexcept(true); 
+
+extern int rename(const char * __old, const char * __new) noexcept(true); 
+
+
+
+extern int renameat(int __oldfd, const char * __old, int __newfd, const char * __new) noexcept(true); 
+# 176 "/usr/include/stdio.h" 3
+extern int renameat2(int __oldfd, const char * __old, int __newfd, const char * __new, unsigned __flags) noexcept(true); 
+# 184
+extern int fclose(FILE * __stream) __attribute((__nonnull__(1))); 
+# 194 "/usr/include/stdio.h" 3
+extern FILE *tmpfile() __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+# 206 "/usr/include/stdio.h" 3
+extern FILE *tmpfile64() __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+
+
+
+
+extern char *tmpnam(char [20]) noexcept(true) __attribute((__warn_unused_result__)); 
+
+
+
+
+extern char *tmpnam_r(char  __s[20]) noexcept(true) __attribute((__warn_unused_result__)); 
+# 228 "/usr/include/stdio.h" 3
+extern char *tempnam(const char * __dir, const char * __pfx) noexcept(true) __attribute((__malloc__)) __attribute((__warn_unused_result__)) __attribute((__malloc__(__builtin_free, 1))); 
+# 236
+extern int fflush(FILE * __stream); 
+# 245 "/usr/include/stdio.h" 3
+extern int fflush_unlocked(FILE * __stream); 
+# 255 "/usr/include/stdio.h" 3
+extern int fcloseall(); 
+# 264 "/usr/include/stdio.h" 3
+extern FILE *fopen(const char * __filename, const char * __modes) __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+# 271
+extern FILE *freopen(const char * __filename, const char * __modes, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(3))); 
+# 289 "/usr/include/stdio.h" 3
+extern FILE *fopen64(const char * __filename, const char * __modes) __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+
+
+extern FILE *freopen64(const char * __filename, const char * __modes, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(3))); 
+# 299
+extern FILE *fdopen(int __fd, const char * __modes) noexcept(true) __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+# 306
+extern FILE *fopencookie(void * __magic_cookie, const char * __modes, cookie_io_functions_t __io_funcs) noexcept(true) __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+# 314
+extern FILE *fmemopen(void * __s, size_t __len, const char * __modes) noexcept(true) __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+# 320
+extern FILE *open_memstream(char ** __bufloc, size_t * __sizeloc) noexcept(true) __attribute((__malloc__)) __attribute((__malloc__(fclose, 1))) __attribute((__warn_unused_result__)); 
+# 334 "/usr/include/stdio.h" 3
+extern void setbuf(FILE * __stream, char * __buf) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+
+extern int setvbuf(FILE * __stream, char * __buf, int __modes, size_t __n) noexcept(true) __attribute((__nonnull__(1))); 
+# 345
+extern void setbuffer(FILE * __stream, char * __buf, size_t __size) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+extern void setlinebuf(FILE * __stream) noexcept(true) __attribute((__nonnull__(1))); 
+# 357
+extern __attribute((gnu_inline)) inline int fprintf(FILE * __stream, const char * __format, ...) __attribute((__nonnull__(1))); 
+# 363
+extern __attribute((gnu_inline)) inline int printf(const char * __format, ...); 
+
+extern __attribute((gnu_inline)) inline int sprintf(char * __s, const char * __format, ...) noexcept(true); 
+# 372
+extern __attribute((gnu_inline)) inline int vfprintf(FILE * __s, const char * __format, __gnuc_va_list __arg) __attribute((__nonnull__(1))); 
+# 378
+extern __attribute((gnu_inline)) inline int vprintf(const char * __format, __gnuc_va_list __arg); 
+
+extern __attribute((gnu_inline)) inline int vsprintf(char * __s, const char * __format, __gnuc_va_list __arg) noexcept(true); 
+
+
+
+
+extern __attribute((gnu_inline)) inline int snprintf(char * __s, size_t __maxlen, const char * __format, ...) noexcept(true) __attribute((__format__(__printf__, 3, 4))); 
+
+
+
+extern __attribute((gnu_inline)) inline int vsnprintf(char * __s, size_t __maxlen, const char * __format, __gnuc_va_list __arg) noexcept(true) __attribute((__format__(__printf__, 3, 0))); 
+# 397
+extern __attribute((gnu_inline)) inline int vasprintf(char ** __ptr, const char * __f, __gnuc_va_list __arg) noexcept(true) __attribute((__format__(__printf__, 2, 0))) __attribute((__warn_unused_result__)); 
+
+
+extern __attribute((gnu_inline)) inline int __asprintf(char ** __ptr, const char * __fmt, ...) noexcept(true) __attribute((__format__(__printf__, 2, 3))) __attribute((__warn_unused_result__)); 
+
+
+extern __attribute((gnu_inline)) inline int asprintf(char ** __ptr, const char * __fmt, ...) noexcept(true) __attribute((__format__(__printf__, 2, 3))) __attribute((__warn_unused_result__)); 
+# 410
+extern __attribute((gnu_inline)) inline int vdprintf(int __fd, const char * __fmt, __gnuc_va_list __arg) __attribute((__format__(__printf__, 2, 0))); 
+
+
+extern __attribute((gnu_inline)) inline int dprintf(int __fd, const char * __fmt, ...) __attribute((__format__(__printf__, 2, 3))); 
+# 422
+extern int fscanf(FILE * __stream, const char * __format, ...) __asm__("__isoc23_fscanf") __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+# 428
+extern int scanf(const char * __format, ...) __asm__("__isoc23_scanf") __attribute((__warn_unused_result__)); 
+
+extern int sscanf(const char * __s, const char * __format, ...) noexcept(true) __asm__("__isoc23_sscanf"); 
+# 442 "/usr/include/stdio.h" 3
+extern int fscanf(FILE * __stream, const char * __format, ...) __asm__("__isoc23_fscanf") __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+
+extern int scanf(const char * __format, ...) __asm__("__isoc23_scanf") __attribute((__warn_unused_result__)); 
+
+extern int sscanf(const char * __s, const char * __format, ...) noexcept(true) __asm__("__isoc23_sscanf"); 
+# 490 "/usr/include/stdio.h" 3
+extern int vfscanf(FILE * __s, const char * __format, __gnuc_va_list __arg) __asm__("__isoc23_vfscanf") __attribute((__format__(__scanf__, 2, 0))) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+# 498
+extern int vscanf(const char * __format, __gnuc_va_list __arg) __asm__("__isoc23_vscanf") __attribute((__format__(__scanf__, 1, 0))) __attribute((__warn_unused_result__)); 
+
+
+
+extern int vsscanf(const char * __s, const char * __format, __gnuc_va_list __arg) noexcept(true) __asm__("__isoc23_vsscanf") __attribute((__format__(__scanf__, 2, 0))); 
+# 511
+extern int vfscanf(FILE * __s, const char * __format, __gnuc_va_list __arg) __asm__("__isoc23_vfscanf") __attribute((__format__(__scanf__, 2, 0))) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+
+
+
+extern int vscanf(const char * __format, __gnuc_va_list __arg) __asm__("__isoc23_vscanf") __attribute((__format__(__scanf__, 1, 0))) __attribute((__warn_unused_result__)); 
+
+
+extern int vsscanf(const char * __s, const char * __format, __gnuc_va_list __arg) noexcept(true) __asm__("__isoc23_vsscanf") __attribute((__format__(__scanf__, 2, 0))); 
+# 575 "/usr/include/stdio.h" 3
+extern int fgetc(FILE * __stream) __attribute((__nonnull__(1))); 
+extern int getc(FILE * __stream) __attribute((__nonnull__(1))); 
+# 582
+extern __attribute((gnu_inline)) inline int getchar(); 
+# 589
+extern __attribute((gnu_inline)) inline int getc_unlocked(FILE * __stream) __attribute((__nonnull__(1))); 
+extern __attribute((gnu_inline)) inline int getchar_unlocked(); 
+# 600 "/usr/include/stdio.h" 3
+extern __attribute((gnu_inline)) inline int fgetc_unlocked(FILE * __stream) __attribute((__nonnull__(1))); 
+# 611 "/usr/include/stdio.h" 3
+extern int fputc(int __c, FILE * __stream) __attribute((__nonnull__(2))); 
+extern int putc(int __c, FILE * __stream) __attribute((__nonnull__(2))); 
+# 618
+extern __attribute((gnu_inline)) inline int putchar(int __c); 
+# 627 "/usr/include/stdio.h" 3
+extern __attribute((gnu_inline)) inline int fputc_unlocked(int __c, FILE * __stream) __attribute((__nonnull__(2))); 
+# 635
+extern __attribute((gnu_inline)) inline int putc_unlocked(int __c, FILE * __stream) __attribute((__nonnull__(2))); 
+extern __attribute((gnu_inline)) inline int putchar_unlocked(int __c); 
+# 643
+extern int getw(FILE * __stream) __attribute((__nonnull__(1))); 
+
+
+extern int putw(int __w, FILE * __stream) __attribute((__nonnull__(2))); 
+# 654
+extern __attribute((gnu_inline)) inline char *fgets(char * __s, int __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__access__(__write_only__ , 1 , 2 ))) __attribute((__nonnull__(3))); 
+# 677 "/usr/include/stdio.h" 3
+extern __attribute((gnu_inline)) inline char *fgets_unlocked(char * __s, int __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__access__(__write_only__ , 1 , 2 ))) __attribute((__nonnull__(3))); 
+# 694 "/usr/include/stdio.h" 3
+extern __ssize_t __getdelim(char ** __lineptr, size_t * __n, int __delimiter, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(4))); 
+
+
+extern __ssize_t getdelim(char ** __lineptr, size_t * __n, int __delimiter, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(4))); 
+# 707
+extern __attribute((gnu_inline)) inline __ssize_t getline(char ** __lineptr, size_t * __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(3))); 
+# 717
+extern int fputs(const char * __s, FILE * __stream) __attribute((__nonnull__(2))); 
+# 724
+extern int puts(const char * __s); 
+# 731
+extern int ungetc(int __c, FILE * __stream) __attribute((__nonnull__(2))); 
+# 738
+extern __attribute((gnu_inline)) inline size_t fread(void * __ptr, size_t __size, size_t __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(4))); 
+# 745
+extern size_t fwrite(const void * __ptr, size_t __size, size_t __n, FILE * __s) __attribute((__nonnull__(4))); 
+# 755 "/usr/include/stdio.h" 3
+extern int fputs_unlocked(const char * __s, FILE * __stream) __attribute((__nonnull__(2))); 
+# 766 "/usr/include/stdio.h" 3
+extern __attribute((gnu_inline)) inline size_t fread_unlocked(void * __ptr, size_t __size, size_t __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(4))); 
+
+
+extern size_t fwrite_unlocked(const void * __ptr, size_t __size, size_t __n, FILE * __stream) __attribute((__nonnull__(4))); 
+# 779
+extern int fseek(FILE * __stream, long __off, int __whence) __attribute((__nonnull__(1))); 
+# 785
+extern long ftell(FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+
+
+
+extern void rewind(FILE * __stream) __attribute((__nonnull__(1))); 
+# 803 "/usr/include/stdio.h" 3
+extern int fseeko(FILE * __stream, __off_t __off, int __whence) __attribute((__nonnull__(1))); 
+# 809
+extern __off_t ftello(FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+# 829 "/usr/include/stdio.h" 3
+extern int fgetpos(FILE * __stream, fpos_t * __pos) __attribute((__nonnull__(1))); 
+# 835
+extern int fsetpos(FILE * __stream, const fpos_t * __pos) __attribute((__nonnull__(1))); 
+# 851 "/usr/include/stdio.h" 3
+extern int fseeko64(FILE * __stream, __off64_t __off, int __whence) __attribute((__nonnull__(1))); 
+
+extern __off64_t ftello64(FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+extern int fgetpos64(FILE * __stream, fpos64_t * __pos) __attribute((__nonnull__(1))); 
+
+extern int fsetpos64(FILE * __stream, const fpos64_t * __pos) __attribute((__nonnull__(1))); 
+
+
+
+extern void clearerr(FILE * __stream) noexcept(true) __attribute((__nonnull__(1))); 
+
+extern int feof(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+extern int ferror(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+
+
+extern void clearerr_unlocked(FILE * __stream) noexcept(true) __attribute((__nonnull__(1))); 
+extern __attribute((gnu_inline)) inline int feof_unlocked(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+extern __attribute((gnu_inline)) inline int ferror_unlocked(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+# 878
+extern void perror(const char * __s) __attribute((__cold__)); 
+
+
+
+
+extern int fileno(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+
+
+
+extern int fileno_unlocked(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+# 897 "/usr/include/stdio.h" 3
+extern int pclose(FILE * __stream) __attribute((__nonnull__(1))); 
+# 903
+extern FILE *popen(const char * __command, const char * __modes) __attribute((__malloc__)) __attribute((__malloc__(pclose, 1))) __attribute((__warn_unused_result__)); 
+# 911
+extern char *ctermid(char * __s) noexcept(true) __attribute((__access__(__write_only__ , 1 ))); 
+# 918
+extern char *cuserid(char * __s) __attribute((__access__(__write_only__ , 1 ))); 
+# 924
+struct obstack; 
+
+
+extern __attribute((gnu_inline)) inline int obstack_printf(obstack * __obstack, const char * __format, ...) noexcept(true) __attribute((__format__(__printf__, 2, 3))); 
+
+
+extern __attribute((gnu_inline)) inline int obstack_vprintf(obstack * __obstack, const char * __format, __gnuc_va_list __args) noexcept(true) __attribute((__format__(__printf__, 2, 0))); 
+# 941
+extern void flockfile(FILE * __stream) noexcept(true) __attribute((__nonnull__(1))); 
+
+
+
+extern int ftrylockfile(FILE * __stream) noexcept(true) __attribute((__warn_unused_result__)) __attribute((__nonnull__(1))); 
+
+
+extern void funlockfile(FILE * __stream) noexcept(true) __attribute((__nonnull__(1))); 
+# 959 "/usr/include/stdio.h" 3
+extern int __uflow(FILE *); 
+extern int __overflow(FILE *, int); 
+# 26 "/usr/include/x86_64-linux-gnu/bits/stdio2-decl.h" 3
+extern int __sprintf_chk(char * __s, int __flag, size_t __slen, const char * __format, ...) noexcept(true) __attribute((__access__(__write_only__ , 1 , 3 ))); 
+
+
+extern int __vsprintf_chk(char * __s, int __flag, size_t __slen, const char * __format, __gnuc_va_list __ap) noexcept(true) __attribute((__access__(__write_only__ , 1 , 3 ))); 
+# 36
+extern int __snprintf_chk(char * __s, size_t __n, int __flag, size_t __slen, const char * __format, ...) noexcept(true) __attribute((__access__(__write_only__ , 1 , 2 ))); 
+
+
+
+extern int __vsnprintf_chk(char * __s, size_t __n, int __flag, size_t __slen, const char * __format, __gnuc_va_list __ap) noexcept(true) __attribute((__access__(__write_only__ , 1 , 2 ))); 
+# 49
+extern int __fprintf_chk(FILE * __stream, int __flag, const char * __format, ...) __attribute((__nonnull__(1))); 
+
+
+extern int __printf_chk(int __flag, const char * __format, ...); 
+extern int __vfprintf_chk(FILE * __stream, int __flag, const char * __format, __gnuc_va_list __ap) __attribute((__nonnull__(1))); 
+
+
+extern int __vprintf_chk(int __flag, const char * __format, __gnuc_va_list __ap); 
+
+
+
+extern int __dprintf_chk(int __fd, int __flag, const char * __fmt, ...) __attribute((__format__(__printf__, 3, 4))); 
+
+extern int __vdprintf_chk(int __fd, int __flag, const char * __fmt, __gnuc_va_list __arg) __attribute((__format__(__printf__, 3, 0))); 
+# 69
+extern int __asprintf_chk(char ** __ptr, int __flag, const char * __fmt, ...) noexcept(true) __attribute((__format__(__printf__, 3, 4))) __attribute((__warn_unused_result__)); 
+
+
+extern int __vasprintf_chk(char ** __ptr, int __flag, const char * __fmt, __gnuc_va_list __arg) noexcept(true) __attribute((__format__(__printf__, 3, 0))) __attribute((__warn_unused_result__)); 
+
+
+extern int __obstack_printf_chk(obstack * __obstack, int __flag, const char * __format, ...) noexcept(true) __attribute((__format__(__printf__, 3, 4))); 
+
+
+
+extern int __obstack_vprintf_chk(obstack * __obstack, int __flag, const char * __format, __gnuc_va_list __args) noexcept(true) __attribute((__format__(__printf__, 3, 0))); 
+# 96 "/usr/include/x86_64-linux-gnu/bits/stdio2-decl.h" 3
+extern char *__fgets_alias(char * __s, int __n, FILE * __stream) __asm__("fgets") __attribute((__warn_unused_result__)) __attribute((__access__(__write_only__ , 1 , 2 ))); 
+
+
+
+extern char *__fgets_chk_warn(char * __s, size_t __size, int __n, FILE * __stream) __asm__("__fgets_chk") __attribute((__warn_unused_result__)) __attribute((__warning__("fgets called with bigger size than length of destination buffer"))); 
+# 106
+extern char *__fgets_chk(char * __s, size_t __size, int __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__nonnull__(4))); 
+
+
+
+extern size_t __fread_alias(void * __ptr, size_t __size, size_t __n, FILE * __stream) __asm__("fread") __attribute((__warn_unused_result__)); 
+
+
+
+extern size_t __fread_chk_warn(void * __ptr, size_t __ptrlen, size_t __size, size_t __n, FILE * __stream) __asm__("__fread_chk") __attribute((__warn_unused_result__)) __attribute((__warning__("fread called with bigger size * nmemb than length of destination buffer"))); 
+# 122
+extern size_t __fread_chk(void * __ptr, size_t __ptrlen, size_t __size, size_t __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(5))); 
+
+
+
+
+extern char *__fgets_unlocked_alias(char * __s, int __n, FILE * __stream) __asm__("fgets_unlocked") __attribute((__warn_unused_result__)) __attribute((__access__(__write_only__ , 1 , 2 ))); 
+
+
+
+extern char *__fgets_unlocked_chk_warn(char * __s, size_t __size, int __n, FILE * __stream) __asm__("__fgets_unlocked_chk") __attribute((__warn_unused_result__)) __attribute((__warning__("fgets_unlocked called with bigger size than length of destination buffer"))); 
+# 138
+extern char *__fgets_unlocked_chk(char * __s, size_t __size, int __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__access__(__write_only__ , 1 , 3 ))) __attribute((__nonnull__(4))); 
+# 145
+extern size_t __fread_unlocked_alias(void * __ptr, size_t __size, size_t __n, FILE * __stream) __asm__("fread_unlocked") __attribute((__warn_unused_result__)); 
+
+
+
+extern size_t __fread_unlocked_chk_warn(void * __ptr, size_t __ptrlen, size_t __size, size_t __n, FILE * __stream) __asm__("__fread_unlocked_chk") __attribute((__warn_unused_result__)) __attribute((__warning__("fread_unlocked called with bigger size * nmemb than length of destination buffer"))); 
+# 157
+extern size_t __fread_unlocked_chk(void * __ptr, size_t __ptrlen, size_t __size, size_t __n, FILE * __stream) __attribute((__warn_unused_result__)) __attribute((__nonnull__(5))); 
+# 47 "/usr/include/x86_64-linux-gnu/bits/stdio.h" 3
+__attribute((__gnu_inline__)) extern inline int getchar() 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 2);cpptestCoverageStmt(1U, 3 + 0, __CPTR_cui, 2);
+return getc(stdin); 
+} 
+# 56
+__attribute((__gnu_inline__)) extern inline int fgetc_unlocked(FILE *__fp) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 3);cpptestCoverageStmt(1U, 4 + 0, __CPTR_cui, 3);
+return ((__builtin_expect(((__fp)->_IO_read_ptr >= (__fp)->_IO_read_end), 0)) ? __uflow(__fp) : (*((unsigned char *)(((__fp)->_IO_read_ptr)++)))); 
+} 
+# 66
+__attribute((__gnu_inline__)) extern inline int getc_unlocked(FILE *__fp) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 4);cpptestCoverageStmt(1U, 5 + 0, __CPTR_cui, 4);
+return ((__builtin_expect(((__fp)->_IO_read_ptr >= (__fp)->_IO_read_end), 0)) ? __uflow(__fp) : (*((unsigned char *)(((__fp)->_IO_read_ptr)++)))); 
+} 
+
+
+
+__attribute((__gnu_inline__)) extern inline int getchar_unlocked() 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 5);cpptestCoverageStmt(1U, 6 + 0, __CPTR_cui, 5);
+return ((__builtin_expect(((stdin)->_IO_read_ptr >= (stdin)->_IO_read_end), 0)) ? __uflow(stdin) : (*((unsigned char *)(((stdin)->_IO_read_ptr)++)))); 
+} 
+# 82
+__attribute((__gnu_inline__)) extern inline int putchar(int __c) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 6);cpptestCoverageStmt(1U, 7 + 0, __CPTR_cui, 6);
+return putc(__c, stdout); 
+} 
+# 91
+__attribute((__gnu_inline__)) extern inline int fputc_unlocked(int __c, FILE *__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 7);cpptestCoverageStmt(1U, 8 + 0, __CPTR_cui, 7);
+return ((__builtin_expect(((__stream)->_IO_write_ptr >= (__stream)->_IO_write_end), 0)) ? __overflow(__stream, (unsigned char)(__c)) : ((unsigned char)(*(((__stream)->_IO_write_ptr)++) = (__c)))); 
+} 
+# 101
+__attribute((__gnu_inline__)) extern inline int putc_unlocked(int __c, FILE *__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 8);cpptestCoverageStmt(1U, 9 + 0, __CPTR_cui, 8);
+return ((__builtin_expect(((__stream)->_IO_write_ptr >= (__stream)->_IO_write_end), 0)) ? __overflow(__stream, (unsigned char)(__c)) : ((unsigned char)(*(((__stream)->_IO_write_ptr)++) = (__c)))); 
+} 
+
+
+
+__attribute((__gnu_inline__)) extern inline int putchar_unlocked(int __c) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 9);cpptestCoverageStmt(1U, 10 + 0, __CPTR_cui, 9);
+return ((__builtin_expect(((stdout)->_IO_write_ptr >= (stdout)->_IO_write_end), 0)) ? __overflow(stdout, (unsigned char)(__c)) : ((unsigned char)(*(((stdout)->_IO_write_ptr)++) = (__c)))); 
+} 
+# 118
+__attribute((__gnu_inline__)) extern inline __ssize_t getline(char **__lineptr, size_t *__n, FILE *__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 10);cpptestCoverageStmt(1U, 11 + 0, __CPTR_cui, 10);
+return __getdelim(__lineptr, __n, '\n', __stream); 
+} 
+# 128
+__attribute((__gnu_inline__)) extern inline int  __attribute((__leaf__)) feof_unlocked(FILE *__stream) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 11);cpptestCoverageStmt(1U, 12 + 0, __CPTR_cui, 11);
+return ((((__stream)->_flags & 0x10) != 0)); 
+} 
+
+
+
+__attribute((__gnu_inline__)) extern inline int  __attribute((__leaf__)) ferror_unlocked(FILE *__stream) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 12);cpptestCoverageStmt(1U, 13 + 0, __CPTR_cui, 12);
+return ((((__stream)->_flags & 0x20) != 0)); 
+} 
+# 28 "/usr/include/x86_64-linux-gnu/bits/stdio2.h" 3
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) sprintf(char *__s, const char *__fmt, ...) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 13);cpptestCoverageStmt(1U, 14 + 0, __CPTR_cui, 13);
+return __builtin___sprintf_chk(__s, 2 - 1, __builtin_object_size(__s, 2 > 1), __fmt, __builtin_va_arg_pack()); 
+
+
+} 
+# 41
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) vsprintf(char *__s, const char *__fmt, __gnuc_va_list __ap) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 14);cpptestCoverageStmt(1U, 15 + 0, __CPTR_cui, 14);
+return __builtin___vsprintf_chk(__s, 2 - 1, __builtin_object_size(__s, 2 > 1), __fmt, __ap); 
+
+} 
+
+
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) snprintf(char *__s, size_t __n, const char *__fmt, ...) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 15);cpptestCoverageStmt(1U, 16 + 0, __CPTR_cui, 15);
+return __builtin___snprintf_chk(__s, __n, 2 - 1, __builtin_object_size(__s, 2 > 1), __fmt, __builtin_va_arg_pack()); 
+
+
+} 
+# 65
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) vsnprintf(char *__s, size_t __n, const char *__fmt, __gnuc_va_list __ap) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 16);cpptestCoverageStmt(1U, 17 + 0, __CPTR_cui, 16);
+return __builtin___vsnprintf_chk(__s, __n, 2 - 1, __builtin_object_size(__s, 2 > 1), __fmt, __ap); 
+
+} 
+# 77
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__nonnull__(1))) extern inline int fprintf(FILE *__stream, const char *__fmt, ...) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 17);cpptestCoverageStmt(1U, 18 + 0, __CPTR_cui, 17);
+return __fprintf_chk(__stream, 2 - 1, __fmt, __builtin_va_arg_pack()); 
+
+} 
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int printf(const char *__fmt, ...) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 18);cpptestCoverageStmt(1U, 19 + 0, __CPTR_cui, 18);
+return __printf_chk(2 - 1, __fmt, __builtin_va_arg_pack()); 
+} 
+# 96
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int vprintf(const char *__fmt, __gnuc_va_list __ap) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 19);cpptestCoverageStmt(1U, 20 + 0, __CPTR_cui, 19);
+
+return __vfprintf_chk(stdout, 2 - 1, __fmt, __ap); 
+
+
+
+} 
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__nonnull__(1))) extern inline int vfprintf(FILE *__stream, const char *
+__fmt, __gnuc_va_list __ap) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 20);cpptestCoverageStmt(1U, 21 + 0, __CPTR_cui, 20);
+return __vfprintf_chk(__stream, 2 - 1, __fmt, __ap); 
+} 
+
+
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int dprintf(int __fd, const char *__fmt, ...) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 21);cpptestCoverageStmt(1U, 22 + 0, __CPTR_cui, 21);
+return __dprintf_chk(__fd, 2 - 1, __fmt, __builtin_va_arg_pack()); 
+
+} 
+# 126
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int vdprintf(int __fd, const char *__fmt, __gnuc_va_list __ap) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 22);cpptestCoverageStmt(1U, 23 + 0, __CPTR_cui, 22);
+return __vdprintf_chk(__fd, 2 - 1, __fmt, __ap); 
+} 
+# 135
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) asprintf(char **__ptr, const char *__fmt, ...) noexcept(true) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 23);cpptestCoverageStmt(1U, 24 + 0, __CPTR_cui, 23);
+return __asprintf_chk(__ptr, 2 - 1, __fmt, __builtin_va_arg_pack()); 
+
+} 
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) __asprintf(char **__ptr, const char *__fmt, ...) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 24);cpptestCoverageStmt(1U, 25 + 0, __CPTR_cui, 24);
+return __asprintf_chk(__ptr, 2 - 1, __fmt, __builtin_va_arg_pack()); 
+
+} 
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) obstack_printf(obstack *__obstack, const char *__fmt, ...) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 25);cpptestCoverageStmt(1U, 26 + 0, __CPTR_cui, 25);
+return __obstack_printf_chk(__obstack, 2 - 1, __fmt, __builtin_va_arg_pack()); 
+
+} 
+# 166 "/usr/include/x86_64-linux-gnu/bits/stdio2.h" 3
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) vasprintf(char **__ptr, const char *__fmt, __gnuc_va_list __ap) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 26);cpptestCoverageStmt(1U, 27 + 0, __CPTR_cui, 26);
+return __vasprintf_chk(__ptr, 2 - 1, __fmt, __ap); 
+} 
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) extern inline int  __attribute((__leaf__)) obstack_vprintf(obstack *__obstack, const char *__fmt, __gnuc_va_list __ap) noexcept(true) 
+
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 27);cpptestCoverageStmt(1U, 28 + 0, __CPTR_cui, 27);
+return __obstack_vprintf_chk(__obstack, 2 - 1, __fmt, __ap); 
+
+} 
+# 196 "/usr/include/x86_64-linux-gnu/bits/stdio2.h" 3
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) __attribute((__nonnull__(3))) extern inline char  __attribute((__access__(__write_only__ , 1 , 2 ))) *fgets(char *__s, int __n, FILE *__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 28);cpptestCoverageStmt(1U, 29 + 0, __CPTR_cui, 28);
+size_t sz = __builtin_object_size(__s, 2 > 1); 
+if (((void)cpptestCoverageStmt(2U, 29 + 0, __CPTR_cui, 28), ((__builtin_constant_p(sz) && (sz) == (unsigned long)(-1)) || ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= ((sz)) / ((sizeof(char)))))) && (((unsigned long)(__n)) <= ((sz)) / ((sizeof(char)))))))) {cpptestCoverageStmt(3U, 29 + 0, __CPTR_cui, 28);
+return __fgets_alias(__s, __n, __stream); }  
+if (((void)cpptestCoverageStmt(4U, 29 + 0, __CPTR_cui, 28), ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= (sz) / (sizeof(char))))) && !(((unsigned long)(__n)) <= (sz) / (sizeof(char)))))) {cpptestCoverageStmt(5U, 29 + 0, __CPTR_cui, 28);
+return __fgets_chk_warn(__s, sz, __n, __stream); }  cpptestCoverageStmt(6U, 29 + 0, __CPTR_cui, 28);
+return __fgets_chk(__s, sz, __n, __stream); 
+} 
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) __attribute((__nonnull__(4))) extern inline size_t fread(void *__ptr, size_t __size, size_t __n, FILE *
+__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 29);cpptestCoverageStmt(1U, 35 + 0, __CPTR_cui, 29);
+size_t sz = __builtin_object_size(__ptr, 0); 
+if (((void)cpptestCoverageStmt(2U, 35 + 0, __CPTR_cui, 29), ((__builtin_constant_p(sz) && (sz) == (unsigned long)(-1)) || ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= ((sz)) / ((__size))))) && (((unsigned long)(__n)) <= ((sz)) / ((__size))))))) {cpptestCoverageStmt(3U, 35 + 0, __CPTR_cui, 29);
+return __fread_alias(__ptr, __size, __n, __stream); }  
+if (((void)cpptestCoverageStmt(4U, 35 + 0, __CPTR_cui, 29), ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= (sz) / (__size)))) && !(((unsigned long)(__n)) <= (sz) / (__size))))) {cpptestCoverageStmt(5U, 35 + 0, __CPTR_cui, 29);
+return __fread_chk_warn(__ptr, sz, __size, __n, __stream); }  cpptestCoverageStmt(6U, 35 + 0, __CPTR_cui, 29);
+return __fread_chk(__ptr, sz, __size, __n, __stream); 
+} 
+
+
+
+
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) __attribute((__nonnull__(3))) extern inline char  __attribute((__access__(__write_only__ , 1 , 2 ))) *fgets_unlocked(char *__s, int __n, FILE *__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 30);cpptestCoverageStmt(1U, 41 + 0, __CPTR_cui, 30);
+size_t sz = __builtin_object_size(__s, 2 > 1); 
+if (((void)cpptestCoverageStmt(2U, 41 + 0, __CPTR_cui, 30), ((__builtin_constant_p(sz) && (sz) == (unsigned long)(-1)) || ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= ((sz)) / ((sizeof(char)))))) && (((unsigned long)(__n)) <= ((sz)) / ((sizeof(char)))))))) {cpptestCoverageStmt(3U, 41 + 0, __CPTR_cui, 30);
+return __fgets_unlocked_alias(__s, __n, __stream); }  
+if (((void)cpptestCoverageStmt(4U, 41 + 0, __CPTR_cui, 30), ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= (sz) / (sizeof(char))))) && !(((unsigned long)(__n)) <= (sz) / (sizeof(char)))))) {cpptestCoverageStmt(5U, 41 + 0, __CPTR_cui, 30);
+return __fgets_unlocked_chk_warn(__s, sz, __n, __stream); }  cpptestCoverageStmt(6U, 41 + 0, __CPTR_cui, 30);
+return __fgets_unlocked_chk(__s, sz, __n, __stream); 
+} 
+# 235
+__attribute((__always_inline__)) __attribute((__gnu_inline__)) __attribute((__artificial__)) __attribute((__warn_unused_result__)) __attribute((__nonnull__(4))) extern inline size_t fread_unlocked(void *__ptr, size_t __size, size_t __n, FILE *
+__stream) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 31);cpptestCoverageStmt(1U, 47 + 0, __CPTR_cui, 31);
+size_t sz = __builtin_object_size(__ptr, 0); 
+if (((void)cpptestCoverageStmt(2U, 47 + 0, __CPTR_cui, 31), ((__builtin_constant_p(sz) && (sz) == (unsigned long)(-1)) || ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= ((sz)) / ((__size))))) && (((unsigned long)(__n)) <= ((sz)) / ((__size))))))) 
+{ 
+
+if (((void)cpptestCoverageStmt(3U, 47 + 0, __CPTR_cui, 31), ((__builtin_constant_p(__size) && __builtin_constant_p(__n)) && (__size | __n) < (((size_t)1) << ((8 * sizeof(size_t)) / 2))) && __size * __n <= 8)) 
+
+
+
+{ cpptestCoverageStmt(4U, 47 + 0, __CPTR_cui, 31);
+size_t __cnt = __size * __n; cpptestCoverageStmt(5U, 47 + 0, __CPTR_cui, 31);
+char *__cptr = (char *)__ptr; 
+if (((void)cpptestCoverageStmt(6U, 47 + 0, __CPTR_cui, 31), __cnt == 0)) {cpptestCoverageStmt(7U, 47 + 0, __CPTR_cui, 31);
+return 0; }  
+
+for (; ((void)cpptestCoverageStmt(8U, 47 + 0, __CPTR_cui, 31), __cnt > 0); ((void)cpptestCoverageStmt(9U, 47 + 0, __CPTR_cui, 31), --__cnt)) 
+{ cpptestCoverageStmt(10U, 47 + 0, __CPTR_cui, 31);
+int __c = getc_unlocked(__stream); 
+if (((void)cpptestCoverageStmt(11U, 47 + 0, __CPTR_cui, 31), __c == (-1))) {cpptestCoverageStmt(12U, 47 + 0, __CPTR_cui, 31);
+break; }  cpptestCoverageStmt(13U, 47 + 0, __CPTR_cui, 31);
+*(__cptr++) = __c; 
+}  cpptestCoverageStmt(14U, 47 + 0, __CPTR_cui, 31);
+return (__cptr - (char *)__ptr) / __size; 
+}  cpptestCoverageStmt(15U, 47 + 0, __CPTR_cui, 31);
+
+return __fread_unlocked_alias(__ptr, __size, __n, __stream); 
+}  
+if (((void)cpptestCoverageStmt(16U, 47 + 0, __CPTR_cui, 31), ((((__typeof__((__n)))0 < (__typeof__((__n)))(-1) || (__builtin_constant_p(__n) && (__n) > 0)) && __builtin_constant_p((((unsigned long)(__n)) <= (sz) / (__size)))) && !(((unsigned long)(__n)) <= (sz) / (__size))))) {cpptestCoverageStmt(17U, 47 + 0, __CPTR_cui, 31);
+return __fread_unlocked_chk_warn(__ptr, sz, __size, __n, __stream); }  cpptestCoverageStmt(18U, 47 + 0, __CPTR_cui, 31);
+return __fread_unlocked_chk(__ptr, sz, __size, __n, __stream); 
+
+} 
+# 983 "/usr/include/stdio.h" 3
+}
+# 96 "/usr/include/c++/13/cstdio" 3
+namespace std { 
+
+using ::FILE;
+using ::fpos_t;
+
+using ::clearerr;
+using ::fclose;
+using ::feof;
+using ::ferror;
+using ::fflush;
+using ::fgetc;
+using ::fgetpos;
+using ::fgets;
+using ::fopen;
+using ::fprintf;
+using ::fputc;
+using ::fputs;
+using ::fread;
+using ::freopen;
+using ::fscanf;
+using ::fseek;
+using ::fsetpos;
+using ::ftell;
+using ::fwrite;
+using ::getc;
+using ::getchar;
+
+
+
+
+using ::perror;
+using ::printf;
+using ::putc;
+using ::putchar;
+using ::puts;
+using ::remove;
+using ::rename;
+using ::rewind;
+using ::scanf;
+using ::setbuf;
+using ::setvbuf;
+using ::sprintf;
+using ::sscanf;
+using ::tmpfile;
+
+using ::tmpnam;
+
+using ::ungetc;
+using ::vfprintf;
+using ::vprintf;
+using ::vsprintf;
+}
+# 157 "/usr/include/c++/13/cstdio" 3
+namespace __gnu_cxx { 
+# 175 "/usr/include/c++/13/cstdio" 3
+using ::snprintf;
+using ::vfscanf;
+using ::vscanf;
+using ::vsnprintf;
+using ::vsscanf;
+
+}
+
+namespace std { 
+
+using __gnu_cxx::snprintf;
+using __gnu_cxx::vfscanf;
+using __gnu_cxx::vscanf;
+using __gnu_cxx::vsnprintf;
+using __gnu_cxx::vsscanf;
+}
+# 3 "misc/bbb/CODSTA-MCPP-04.cpp"
+void bar(const char *p) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 32);cpptestCoverageStmt(1U, 65 + 0, __CPTR_cui, 32);
+
+} 
+
+void goo(const char *p) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 33);
+if (((void)cpptestCoverageStmt(1U, 66 + 0, __CPTR_cui, 33), p != (const char *)__null)) 
+# 11 "misc/bbb/CODSTA-MCPP-04.cpp"
+{ cpptestCoverageStmt(2U, 66 + 0, __CPTR_cui, 33);
+p = __null; 
+# 13 "misc/bbb/CODSTA-MCPP-04.cpp"
+} else 
+{ cpptestCoverageStmt(3U, 66 + 0, __CPTR_cui, 33);
+bar(0); 
+}  cpptestCoverageStmt(4U, 66 + 0, __CPTR_cui, 33);
+p = (const char *)0x0L; 
+} 
+#line 1 "__TEST_HARNESS__"
+;
+
+
+#if CPPTEST_USE_GLOBAL_AUTO_FINALIZER
+static __CPTR_Finalizer_3991070011_482456_208426101 __CPTR_finalizer;
+#endif
+
+

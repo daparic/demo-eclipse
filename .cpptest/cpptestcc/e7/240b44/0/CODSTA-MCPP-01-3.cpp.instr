@@ -1,0 +1,90 @@
+# 1 "misc/CODSTA-MCPP-01-3.cpp"
+
+#define CPPTEST_INSTRUMENTATION
+
+#include <cpptest/instrumentation.h>
+
+
+
+struct __CPTR_Dummy_Type {
+    char nonEmpty;
+};
+
+
+
+
+struct __CPTR_Finalizer_3857507921_482383_208421582
+{
+    __CPTR_Finalizer_3857507921_482383_208421582()
+    {
+        cpptestAutoFinalizerConstructor();
+    }
+
+    ~__CPTR_Finalizer_3857507921_482383_208421582()
+    {
+        cpptestAutoFinalizerDestructor();
+    }
+};
+
+
+
+
+
+#define _coverage_data_unit_size 0
+    
+
+
+#define _coverage_code_size (1 + (3) / (sizeof(unsigned char) * 8))
+#define _coverage_func_data_offset 2
+
+static unsigned char _coverage_code[_coverage_code_size];
+
+EXTERN_C_LINKAGE_START
+CppTestCoverageInfo __CPTR_cui_3857507921_482383_208421582 = 
+{
+    /*id=*/0U,
+    /*externalId=*/{81, 230, 79, 92, 12, 0, 0, 0}, 
+    /*idAssociationWasSent=*/0,
+    /*prev=*/0, 
+    /*covDataUnitSize=*/_coverage_data_unit_size,
+    /*data=*/(unsigned char*)_coverage_code,
+    /*size=*/_coverage_code_size * sizeof(char), 
+    /*funcDataOffset=*/_coverage_func_data_offset,
+    /*flags=*/0
+    | CPPTEST_COVERAGE_INITIALIZE_BUFFERS_FLAG
+};
+EXTERN_C_LINKAGE_END
+
+#define __CPTR_cui &__CPTR_cui_3857507921_482383_208421582
+
+
+#define _cpptest_strdata_var(id, bogus) _cpptest_strdata[id]
+static 
+const char* _cpptest_strdata[] = {
+    0,
+    "",
+    0
+};
+#undef unix
+#undef __unix
+# 2 "misc/../include/CODSTA-MCPP-01-3.h"
+class Foo { 
+
+
+public: int addnum(int, int); 
+
+}; 
+# 3 "misc/CODSTA-MCPP-01-3.cpp"
+int Foo::addnum(int a, int b) 
+{ unsigned int _CppTest_funcId = cpptestCoverageFunction(__CPTR_cui, 1);cpptestCoverageStmt(1U, 1 + 0, __CPTR_cui, 1);
+return a + b; 
+} 
+#line 1 "__TEST_HARNESS__"
+;
+
+
+#if CPPTEST_USE_GLOBAL_AUTO_FINALIZER
+static __CPTR_Finalizer_3857507921_482383_208421582 __CPTR_finalizer;
+#endif
+
+

@@ -1,0 +1,14 @@
+xharness.parseFile true
+xharness.addCoverage true
+xharness.reconstruct true
+edgtk.keepDependencyGenerationOptions true
+xharness.useStatementCoverage true
+xharness.useDecisionCoverage false
+xharness.useBlockCoverage false
+xharness.useMcDcCoverage false
+xharness.useSimpleConditionCoverage false
+xharness.useFunctionCoverage false
+xharness.usePathCoverage false
+xharness.useCallCoverage false
+xharness.addRuntimeAutoFinalization true
+xharness.coverageMapFile ./.cpptest/cpptestcc/1769775237555_482508/0/Account.cpp.map

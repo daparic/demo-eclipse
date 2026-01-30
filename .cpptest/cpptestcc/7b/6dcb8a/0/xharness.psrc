@@ -1,0 +1,14 @@
+xharness.parseFile true
+xharness.addCoverage true
+xharness.reconstruct true
+edgtk.keepDependencyGenerationOptions true
+xharness.useStatementCoverage true
+xharness.useDecisionCoverage false
+xharness.useBlockCoverage false
+xharness.useMcDcCoverage false
+xharness.useSimpleConditionCoverage false
+xharness.useFunctionCoverage false
+xharness.usePathCoverage false
+xharness.useCallCoverage false
+xharness.addRuntimeAutoFinalization true
+xharness.coverageMapFile ./.cpptest/cpptestcc/1769775230996_482400/0/CODSTA-MCPP-11_a_cpp11-4.cpp.map
